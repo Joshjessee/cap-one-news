@@ -1,12 +1,13 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-11-28T02:44:47.988Z",
+  "updatedAt": "2026-11-28T20:55:20.324Z",
   "briefing": [
-    "Capital One is pursuing payments modernization, reportedly updating its payments technology and infrastructure, in routine business news with no regulatory angle noted. (Payments Dive)",
-    "CNBC is promoting a Capital One Venture card welcome bonus worth $1,050 or more in travel that is ending soon. (CNBC)",
-    "Capital One may appear in CNBC roundups of the best free checking accounts, credit cards for military members, and virtual credit cards, but only headlines are available and mentions are likely passing. (CNBC)"
+    "Capital One is pursuing a payments modernization effort, apparently updating its payments technology and infrastructure, per Payments Dive; details are limited to the headline and summary. (Payments Dive)",
+    "CNBC is promoting the Capital One Venture card welcome bonus, worth $1,050 or more in travel, as ending soon. (CNBC)",
+    "Reuters has a Capital One Financial Corp (COF.Z) stock quote and news page, but no specific event is described. (Reuters)",
+    "Capital One may appear in CNBC consumer roundups on free checking accounts, military credit cards and virtual credit cards, though only headlines were available and nothing indicates policy relevance. (CNBC)"
   ],
-  "briefingUpdatedAt": "2026-11-27T19:29:47.920Z",
+  "briefingUpdatedAt": "2026-11-28T20:55:20.324Z",
   "articles": [
     {
       "id": "f9968b6e80aa96bc",
@@ -42,6 +43,23 @@
       "storyId": "f9968b6e80aa96bc",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-28T02:44:47.988Z"
+    },
+    {
+      "id": "ea4295915833bb55",
+      "title": "Capital One Financial Corp (COF.Z) | Stock Price & Latest News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VSG54RkRWRlFCMm42S2RZbUROR3FKTFU1QWlIUllWa3d6QWJJanpVd3NGYzlXSy1ycmVXd3NuMEhyMjZnSjh1RnRkMlN3WjVvcG9sVkpfdXh1bm1fN0NwT0FfNENudEtfRGFJRQ?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-11-27T11:28:50.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-11-28T20:55:20.324Z",
+      "relevant": true,
+      "summary": "This is a Reuters stock quote and news aggregation page for Capital One Financial Corp (ticker COF.Z), not a specific news story. Only the headline was available, so no particular event is described.",
+      "whyItMatters": "It is a generic market-data page with no specific policy or business development, so it needs little attention.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-11-28T20:55:20.324Z"
     },
     {
       "id": "f9056260b14500e6",
@@ -1173,23 +1191,6 @@
       "storyId": "6f5341c2a00fd3a5",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-15T19:22:42.129Z"
-    },
-    {
-      "id": "28a85df572604704",
-      "title": "Maryland can’t sustain first-half brilliance and succumbs to No. 6 Virginia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmpzZDdzTHZhVXF6RFVDaWFtRjNndmJzQ082d1lJWG5hVFh1UXI3dGxGaTd1aDJxRGpiVTZ5ZWYtRDBEY0NwSXMwVmhTT3dlZU5hWEwxZER0SnBseEVtRHJZNUNJNzB0cVY1OVkxcXJORTBncTVLekNDV2xtV1VCeHVzcWtoU2NRbDlEZHFYSWxPWlU2MmdpNXM4SEx4ODlsYUMtZ1NLUDU4cUk?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-11-14T13:56:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-14T18:44:20.625Z",
-      "relevant": false,
-      "summary": "A sports story about Maryland losing to No. 6 Virginia after a strong first half. The headline gives no sign of any connection to Capital One the company.",
-      "whyItMatters": "It is a sports result, not company news, so the policy team can skip it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-14T18:44:20.625Z"
     }
   ]
 }
