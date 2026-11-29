@@ -1,14 +1,12 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-11-28T20:55:26.447Z",
+  "updatedAt": "2026-11-29T02:04:37.106Z",
   "briefing": [
-    "Commerce's International Trade Administration published a Federal Register notice creating an On-Demand Consortia pathway under the American AI Exports Program, implementing Executive Order 14320 on exporting the U.S. AI technology stack. The notice also covers re-designation and de-designation of packages selected under the April 2026 call for proposals. (Federal Register)",
-    "The New York Times reports that despite bipartisan appetite to regulate AI, efforts in Congress face significant obstacles to advancing legislation. (The New York Times)",
-    "Controversy over China chip access is intensifying: Nvidia GPU buyers are reportedly being told to rule out Chinese entities renting the chips as a condition of purchase, tightening limits on China's access to AI compute. (CNBC)",
-    "The Washington Post reports Hegseth and Pentagon officials floated using a wartime law to reappoint Nvidia's CEO, while the WSJ examines the political cost to Trump of standing by Jensen Huang amid the China chip debate. (The Washington Post, The Wall Street Journal)",
-    "The FCC reportedly approved SpaceX's plan for up to 1 million orbital data centers aimed at AI computing infrastructure, drawing objections from astronomers over night-sky effects. (The Washington Post)"
+    "Commerce's International Trade Administration published a Federal Register notice creating an On-Demand Consortia pathway under the American SI (AI) Exports Program, implementing Executive Order 14320 on exporting the American AI technology stack. The notice also provides for re-designation and de-designation of packages designated under the April 2026 call for proposals. (Federal Register)",
+    "Trump says SEC Chair Paul Atkins will make use of the term 'SI' mandatory, apparently tied to the 'SI' terminology in the American SI Exports Program. Scope and mechanism are unclear from the reporting available, so it is worth watching for any SEC follow-up. (The Hill)",
+    "The WSJ reports on the political cost to Trump of standing by Nvidia CEO Jensen Huang amid the controversy over China chip access, a signal for where AI chip export policy may head. (The Wall Street Journal)"
   ],
-  "briefingUpdatedAt": "2026-11-28T02:44:51.731Z",
+  "briefingUpdatedAt": "2026-11-29T02:04:37.106Z",
   "articles": [
     {
       "id": "fbe9aa62a7f2c8b3",
@@ -26,6 +24,23 @@
       "category": "Treasury",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-28T20:55:26.447Z"
+    },
+    {
+      "id": "daf67d6ea738a157",
+      "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVjRlV2s1a1ZodFl4M0o5blVaTVJGYmVvLUdwWTlhUFBQWVlTamtCT3VUeTlqMDEzRjhSekpSTnJDOUN0R19mS2xDMDRtMHl6UXdnVzFva2FJaUJhS1dIdEJ4R05rRHJLUVZfMVVhbkszc1pvd0M0emZFYldpdWk0Z3hxR1hNZ9IBiwFBVV95cUxQQ2xNSFk2U1lkUzJnNS1UV3lCdEVpY1hxVTRER0VfT2puS1B0SE9IblBvNFpUUGtMS0ZYRjFhaC1uZVgtb2g5WGVCZW0zcDhHZFFRT2NkR25TRXN0QkdFZzlaMFZLb0Q4cHdIdWt0YlQ1ZDNvSWFFTV9SeGZMTktwOFo5VzAwRmpTV2Nz?oc=5",
+      "source": "The Hill",
+      "paywalled": false,
+      "publishedAt": "2026-11-28T21:38:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-11-29T02:04:37.106Z",
+      "relevant": true,
+      "summary": "Trump says SEC Chair Paul Atkins will make use of the term 'SI' mandatory. Based on the headline alone, details of the scope and mechanism are unclear, though it appears tied to the 'SI' terminology seen in the American SI Exports Program.",
+      "whyItMatters": "A possible SEC action on terminology could affect financial-services disclosures and AI-related compliance, so it is worth monitoring.",
+      "priority": "high",
+      "category": "Financial Regulators",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-11-29T02:04:37.106Z"
     },
     {
       "id": "e26497fd4483eacc",
@@ -165,6 +180,23 @@
       "analyzedAt": "2026-11-28T20:55:26.447Z"
     },
     {
+      "id": "29327835c7be5319",
+      "title": "Louisiana U.S. Senate Election 2026: Latest Polls",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVVFb2tnMUp0UHlUTVpoV0dGU0FLMGxUaWxVTjJsYmJHS2VlX1hha1J4bzEzSUZLRXVLd25BV0Q0ZXNSUTVtWkNESi1Bc25KTF8zVE5IdTIzeHg4UUNfNU9Vd2xnRlZOcnJLdjVTOXhpczlWRXNQMXdiVzlGSWphdndqcGFfd2VBRUlFa256bw?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-11-26T10:25:24.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-11-29T02:04:37.106Z",
+      "relevant": false,
+      "summary": "A polling roundup for the 2026 Louisiana U.S. Senate election.",
+      "whyItMatters": "It has no apparent connection to AI policy.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-11-29T02:04:37.106Z"
+    },
+    {
       "id": "364c37213c8e37fe",
       "title": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdm5vVlNYSU1RdnJub1pDc2hpOHhGZWNRWDBubnlHTURaQ3FHSEdXcjFyVkdkLTJyeWJWWHNzU3F0ckdTcHBqcUhtR2tyd3ZXSDVVWHlEVUctRThyLUFmS1FtWnpUYTlKWF9LOGRhR2VobFVVQy0xY0szVEpheHBhZm9kVHhvTjNW?oc=5",
@@ -197,6 +229,23 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-27T12:47:03.535Z"
+    },
+    {
+      "id": "cd11c1873c9c2c6c",
+      "title": "Dollar steady as sliding yields temper safe-haven bid",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYTJZRTgtVktLT1QyVGljZXZUWTlTeGdrcDFNbkhTLWpDeHVYSDg3V250dW1BRS0xb1IyM3VqRWdhSjhZU0lMTVdfOHdqekRIY2FkWkVNQXZuSmpDN09kTzlpOER3azl5YV9lajFGZ3ZQeG51clM5R1BYUnpMNDZ1X1BVemt6SC1IWlFqTVFyaHnSAZYBQVVfeXFMT2xDQ3k1MXE0LTJHdW12V09fMHBBVzlydC1ib0pSaWFkcDVFMXdHYkM5V3RrUG5vSmd3aDVid0tmLUpSaDlBUm9wMngwV2J3Y3ZVV1BqcXlpQTVpUFJ5WlFLSHhKNmFPZXR4QkdXajREcFo2SDJzd09HOXJwRlllYWJhWmJOLWdvZm9sMDFuWWktb2xaWG93?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-11-26T04:45:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-11-29T02:04:37.106Z",
+      "relevant": false,
+      "summary": "Currency markets report: the dollar is steady as falling yields temper safe-haven demand.",
+      "whyItMatters": "It is general market news with no AI policy angle.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-11-29T02:04:37.106Z"
     },
     {
       "id": "9123f7333fffcab3",
