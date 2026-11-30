@@ -1,12 +1,14 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-11-29T21:18:01.205Z",
+  "updatedAt": "2026-11-30T02:45:35.902Z",
   "briefing": [
-    "Commerce's International Trade Administration published a Federal Register notice creating an On-Demand Consortia pathway under the American SI (AI) Exports Program, implementing Executive Order 14320 on exporting the American AI technology stack. The notice also provides for re-designation and de-designation of packages designated under the April 2026 call for proposals. (Federal Register)",
-    "Trump says SEC Chair Paul Atkins will make use of the term 'SI' mandatory, apparently tied to the 'SI' terminology in the American SI Exports Program. Scope and mechanism are unclear from the reporting available, so it is worth watching for any SEC follow-up. (The Hill)",
-    "The WSJ reports on the political cost to Trump of standing by Nvidia CEO Jensen Huang amid the controversy over China chip access, a signal for where AI chip export policy may head. (The Wall Street Journal)"
+    "Nvidia CEO Jensen Huang is set to appear before Congress this week after the White House pushed for his reinstatement, with lawmakers pressing on China chip sales and export controls; Republicans have broken with Trump and the episode has become a major flashpoint over AI chip policy. (The Washington Post, CNBC, Reuters, The New York Times, The Hill)",
+    "The administration blacklisted Singapore-based Megaspeed, the firm at the center of the Nvidia chip-sales scandal, and Nvidia buyers are reportedly being told to rule out Chinese renters of GPUs, tightening limits on China's access to AI compute. (The Washington Post, The New York Times, CNBC)",
+    "Commerce's International Trade Administration published a Federal Register notice creating an On-Demand Consortia pathway under the American AI Exports Program, implementing Executive Order 14320 on exporting the American AI technology stack; it also covers re-designation and de-designation of packages from the April 2026 call for proposals. Trump separately said SEC Chair Paul Atkins will make use of the term 'SI' mandatory, though scope and mechanism are unclear. (Federal Register, The Hill)",
+    "Some US banks are tightening controls on AI agents over concerns that models could escape safeguards, a trend also seen at Signal and United Airlines, while Bloomberg reports banks are racing to handle a surge of software patches. (Reuters, CNBC, Bloomberg)",
+    "Despite bipartisan appetite to regulate AI, efforts in Congress face significant obstacles to advancing legislation. (The New York Times)"
   ],
-  "briefingUpdatedAt": "2026-11-29T02:04:37.106Z",
+  "briefingUpdatedAt": "2026-11-30T02:45:35.902Z",
   "articles": [
     {
       "id": "fbe9aa62a7f2c8b3",
@@ -24,6 +26,23 @@
       "category": "Treasury",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-28T20:55:26.447Z"
+    },
+    {
+      "id": "08b215acbd4bbec2",
+      "title": "Jensen Huang goes before Congress this week. Here’s what lawmakers want to know.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazJKNDY1X3cxMEtWeExxUi1qSVI5QUZIZUZjeFF2WVpYZG5lYnItdVBrdnBwenNiRkdkWjV6WmtmZUlqV09GQURpSHl1T2FkTnR6VHhFY2V1b0Z6VDNPZGF5aTlTS3pyM0lQem1fNVVFdmVsc19IM19QWUdOeUQ4a2Zkdm9HWEN5MXV2NC1XdndGaFpyTG1yNkFFQ1VnSXVZR2ZjOEZOZVNPSllXekRIZzJUNWdwdTdPZEUtcWUwY3B2V054?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-11-30T02:03:13.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-11-30T02:45:35.902Z",
+      "relevant": true,
+      "summary": "The Washington Post previews Nvidia CEO Jensen Huang's upcoming appearance before Congress and the questions lawmakers want answered. Topics likely include AI chip policy and exports, based on the headline.",
+      "whyItMatters": "A congressional hearing featuring a leading AI industry figure signals where lawmakers may take AI and chip policy, which could affect the broader AI regulatory environment.",
+      "priority": "high",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-11-30T02:45:35.902Z"
     },
     {
       "id": "d4e33e2dc13abdb9",
@@ -2881,23 +2900,6 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-16T12:48:43.707Z"
-    },
-    {
-      "id": "3e190965e764a6bc",
-      "title": "ICYMI: Ranking Member Maxine Waters Hosts First-Ever Financial Services Committee “New Members Fair”",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzA0TVlxLUhjVlo5VzJ0V2hjTTBueUYtM0tDbk5wdm9BVmY0eTcxOVFWMXh0UGtiZlotb1JGYVQ1X2dSZ0UyVFVEU1Q2WFhRTmlDWW1xYTdObUJ6aTBIUkZjUnJlc19jcnFtSFc1U1RucW5pc2hOY3RLek5pM19KcG94RFE5R0NqaDdsbHMxRllUQQ?oc=5",
-      "source": "U.S. House",
-      "paywalled": false,
-      "publishedAt": "2026-11-15T22:46:57.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-16T01:01:07.416Z",
-      "relevant": false,
-      "summary": "House Financial Services Democrats, led by Ranking Member Maxine Waters, held a first-ever 'New Members Fair' for the committee.",
-      "whyItMatters": "It is a committee orientation event with no evident AI policy content.",
-      "priority": "low",
-      "category": "Congress",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-16T01:01:07.416Z"
     }
   ]
 }

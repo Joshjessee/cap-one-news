@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-11-29T21:17:55.224Z",
+  "updatedAt": "2026-11-30T02:45:35.576Z",
   "briefing": [
     "Capital One is pursuing a payments modernization effort, apparently updating its payments technology and infrastructure, per Payments Dive; details were limited in the summary. (Payments Dive)",
     "CNBC is promoting the Capital One Venture card welcome bonus, worth $1,050 or more in travel, which is ending soon. This is routine product marketing, with no policy angle. (CNBC)",
@@ -1157,23 +1157,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-16T12:48:35.826Z"
-    },
-    {
-      "id": "4ecb537c057b5a81",
-      "title": "Intel sued by shareholders following 29% stock plunge",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHB2RXZCbUwzeDlxQl9pSlRsWi1UUFZ4TkNWb1JEOXlqZDJHUjFVU0pway1BWmw5dHRuclY1MGNPbERVQThaOUZQTDR3MTFqLTBJakxoYVBRNzVJZlFNOEhXakxrM0JzRllCbm8yYU9PbkJ0TEwyaWdiYU9EWng3cm11SjlhSGljbHg4WXV1NEV1bHBudWZPYmVtU0pBZw?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-11-15T23:05:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-17T04:31:11.934Z",
-      "relevant": false,
-      "summary": "Intel sued by shareholders after a 29% stock plunge.",
-      "whyItMatters": "Unrelated to Capital One.",
-      "priority": "low",
-      "category": "Legal",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-17T04:31:11.934Z"
     }
   ]
 }
