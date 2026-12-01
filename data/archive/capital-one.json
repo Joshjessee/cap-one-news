@@ -2,6 +2,24 @@
   "topic": "capital-one",
   "articles": [
     {
+      "id": "3c77e0c48bc86066",
+      "title": "A technical issue at JPMorgan Chase triggers online banking delays for major US banks",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSTFFb3RqSTl2eDBJa0Q3MjNkTTdWRWNsTkFlZnRrUURRcUdUQlJaOXFQYkZLVC1KMkJ3ZzZ3RlhFbmFXRlkwdGZFYkJZMTlrcUpEdmZHY21aMUVLMEVDclcxaUlQbUxRSHJlajU3WHpXN2toWEFIT1JJR0locm1wdFRkeUxlRVl6X241SDU5ektxTi1tQ190TWkweGJBM1U5OWVfeEpKd0tEQzFISktkS0lNMWtYZHp5UDM1ZDhuUGxlLWo4ekpiUDlsWFB5Zm5q?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-11-17T03:27:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-11-19T12:47:46.184Z",
+      "relevant": true,
+      "summary": "A technical issue at JPMorgan Chase caused online banking delays and access problems for customers of several major US banks. The headline does not say how Capital One was affected, but it appears to be among the banks impacted.",
+      "whyItMatters": "A multi-bank outage could draw regulator attention to operational resilience and third-party dependencies, so the team should be aware of it.",
+      "priority": "medium",
+      "category": "Other",
+      "storyId": "46e06fbe7002475a",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-11-19T12:47:46.184Z"
+    },
+    {
       "id": "2a3a13790560d83e",
       "title": "Berkshire lowers Bank of America, Capital One stakes, adds to Delta",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0NWRXlPMk11MUZ5Y2l0N0t6NEl4NTdVdzVZN04xN1dpQWJPZ1UyNkE1VGtMTkxkYm1GWklFQlRWY0FXOVNHcnRHZFZJSXhWUmFJUlNJWmxaZHNNVUtwRVZhOW1JQzNWSkU2V2hmR0RHRlFfZ1Bmbm9udEFJNm9oOGZjYW5UeUFvVmktUGR0R3BVVWRONnZyZFR3REFqVFpDQ2ZfQTlpOA?oc=5",
