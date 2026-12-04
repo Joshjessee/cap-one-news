@@ -1,13 +1,63 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-04T08:39:08.636Z",
+  "updatedAt": "2026-12-04T19:08:16.466Z",
   "briefing": [
-    "No substantive Capital One developments in today's articles: Reuters published only stock quote and news aggregation pages for the company's preferred shares (COF_pl), with no specific event described. (Reuters)",
-    "A second Reuters quote page (COF.Z) likewise has no particular story, only price data and headline listings, so nothing here needs policy team action. (Reuters)",
-    "Suggest checking primary sources for regulatory, litigation, or Discover integration updates, since these pages did not surface any. (Reuters)"
+    "No substantive Capital One news in today's articles: Reuters published only stock quote and news aggregation pages for Capital One's preferred shares (COF.A and COF_pl), with no specific events, regulatory actions, or Discover integration developments reported. (Reuters)",
+    "Nothing here requires policy team action today; both items are low-priority market data pages, so check back for regulatory, legal, or Discover-related updates. (Reuters)"
   ],
-  "briefingUpdatedAt": "2026-12-03T12:38:59.694Z",
+  "briefingUpdatedAt": "2026-12-04T19:08:16.466Z",
   "articles": [
+    {
+      "id": "a1d753cc5bc09468",
+      "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xcTV1cTFwbHJxWlUyYU50UWNSUEI1RHdaQkU3bWU3UWttUGI3T194b1pHUXlZam5jdHd2NldiTHFrelhuWXk5TWxVX3pCbmtVQmpwbnhXSUd0Y2hqbXdqUFRveFFHQnpmWTV3Rk5nZk5ENnZXT1RyRFB3?oc=5",
+      "source": "Axios",
+      "paywalled": false,
+      "publishedAt": "2026-12-04T18:33:35.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-04T19:08:16.466Z",
+      "relevant": false,
+      "summary": "Axios reports that Trump can proceed with closing the Kennedy Center but not with renaming it. The headline gives no sign of any Capital One connection.",
+      "whyItMatters": "Capital One does not appear to be a subject of this story, so the team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-04T19:08:16.466Z"
+    },
+    {
+      "id": "1c9a06ba6db4fd01",
+      "title": "Trump’s dealmaker is on the ropes",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNm96VlF5VGpkeVFsb2p6S29wSVNETFUwTWdqSm5Fbkh2dmxIaFhtQVExRUt1YzNzY18tZTF2dllmOFdXSU90TVVjU29zcjhiV05YYXhTbWdrLUhmN0VnOEtrMVFRcmNXdTRmSzlJS3NpaW9SVE8xbXQ2Ul9LY1h4UDg2c2VvemVXZE1OZDl1UVpuRGcwZDZ2c21TUGVHRWtoNnFPd01jRkZ0c21nU2JraUN2WnJKc0E?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-04T19:08:16.466Z",
+      "relevant": false,
+      "summary": "Politico piece about Trump's dealmaker facing trouble. The headline gives no sign of a Capital One connection.",
+      "whyItMatters": "Nothing indicates it concerns Capital One, so it is likely not needed reading.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-04T19:08:16.466Z"
+    },
+    {
+      "id": "8e91bc4c022cc636",
+      "title": "Capital One Financial Corp (COF.A) | Stock Price & Latest News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnTkVwR2Z5X3JmeXFVcGNnY01PRkpLWlR2ZGozdHVHQnRoUWVjWUd2d3Z5bTUweE9VM1lKTmtpRlZYUDBkc19PR1RTc3laVldqeWtTT0hLakRmT2E4Q0dlTzUzRC1zT3B6dlhoMQ?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-04T11:50:18.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-04T19:08:16.466Z",
+      "relevant": true,
+      "summary": "Reuters stock quote and news page for Capital One Financial Corp (ticker COF.A). It is a market data page, not a specific news event.",
+      "whyItMatters": "It is a general stock and news feed for the company, so it is routine and not a specific development.",
+      "priority": "low",
+      "category": "Business & Earnings",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-04T19:08:16.466Z"
+    },
     {
       "id": "99b4411fbb1a65ba",
       "title": "Devils' Jesper Bratt out vs. Senators, rest of road trip",
