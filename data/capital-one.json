@@ -1,12 +1,46 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-04T19:08:16.466Z",
+  "updatedAt": "2026-12-05T02:28:31.612Z",
   "briefing": [
     "No substantive Capital One news in today's articles: Reuters published only stock quote and news aggregation pages for Capital One's preferred shares (COF.A and COF_pl), with no specific events, regulatory actions, or Discover integration developments reported. (Reuters)",
     "Nothing here requires policy team action today; both items are low-priority market data pages, so check back for regulatory, legal, or Discover-related updates. (Reuters)"
   ],
   "briefingUpdatedAt": "2026-12-04T19:08:16.466Z",
   "articles": [
+    {
+      "id": "2f1875af8388ca32",
+      "title": "Trump's sweeping makeover of Washington",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUZLT2Rjb2VKUG0yOUhjd0sxLWdQLWZOQ0N4VWpRRE9hSnktalFzRXZSWkdXY251LVRZNTR2dE15TnIycTVVaHN6SlJzRW5OeXFQWnBRMUE3T3JuQXp6eU5iNExlM0RMYU1ZTXlucHpFUGRiR2NGUFZLSXNNVFB4QUFtQ0NmZVRQM3dPMDAybXFXNktUY0NjUW9YaDhmRzZoQjlPcA?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-04T21:24:38.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-05T02:28:31.612Z",
+      "relevant": false,
+      "summary": "Reuters piece on Trump's broad changes to Washington; the headline gives no indication Capital One is involved.",
+      "whyItMatters": "No evident Capital One connection, so no action needed.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-05T02:28:31.612Z"
+    },
+    {
+      "id": "71b86324082d303c",
+      "title": "Trump’s Reagan test",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUwtbnlfanRRSkpPM1JtckYtMTZTNFZxeVhoSlZ1R3phN2tqd3JJRkE4dFYwN2lxSFFpd0IzckNmTnJvTnpNbExPb2YzQWlSN0NzUU42SFRRUUpHRWhXYnhuQ0ZRUnR6aWkwVldpT01NcFBNeEpiaGVJbkVCd3M0amVGWXpUa1JiNWRPTjNDS1ZDQWVkcThST1pmeGczZnM2?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-04T21:00:58.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-05T02:28:31.612Z",
+      "relevant": false,
+      "summary": "Politico article titled 'Trump's Reagan test', evidently a political analysis piece with no visible link to Capital One.",
+      "whyItMatters": "No evident Capital One connection.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-05T02:28:31.612Z"
+    },
     {
       "id": "a1d753cc5bc09468",
       "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
@@ -23,6 +57,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-04T19:08:16.466Z"
+    },
+    {
+      "id": "5f910e6529dbd3ec",
+      "title": "The Toronto-Dominion Bank (TD.Z) | Stock Price & Latest News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05cko3WnVjQkNOeS1yUDh1T1hnc245WFJ6a3FncDRJLW5udjlCcFU1RXNuM0hXWklucGNacEluOF9RNE5LME9IMUc2SUxUN1pocmpkc3E1R05KRmVXamZVTXdQZnZjQ180b0xv?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-04T17:41:40.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-05T02:28:31.612Z",
+      "relevant": false,
+      "summary": "Reuters stock quote page for Toronto-Dominion Bank, with no sign of a Capital One focus.",
+      "whyItMatters": "A different bank's stock page; not about Capital One.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-05T02:28:31.612Z"
     },
     {
       "id": "1c9a06ba6db4fd01",
