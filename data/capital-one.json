@@ -1,12 +1,48 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-05T02:28:31.612Z",
+  "updatedAt": "2026-12-05T21:17:49.625Z",
   "briefing": [
-    "No substantive Capital One news in today's articles: Reuters published only stock quote and news aggregation pages for Capital One's preferred shares (COF.A and COF_pl), with no specific events, regulatory actions, or Discover integration developments reported. (Reuters)",
-    "Nothing here requires policy team action today; both items are low-priority market data pages, so check back for regulatory, legal, or Discover-related updates. (Reuters)"
+    "No substantive Capital One developments in today's articles; both items are Reuters market data pages rather than news events, with nothing on regulators, Congress, courts, the Discover integration, or executives. (Reuters)",
+    "Reuters published a stock quote and news aggregation page for Capital One common-class shares (COF.A), dated Dec. 4, which only lists price data and links to headlines. (Reuters)",
+    "Reuters also published a similar quote page for Capital One preferred shares (COF_pl), dated Dec. 2, with no specific event reported. (Reuters)",
+    "Recommend checking primary sources and regulatory feeds for any fresh policy-relevant items, as this batch contains no actionable news."
   ],
-  "briefingUpdatedAt": "2026-12-04T19:08:16.466Z",
+  "briefingUpdatedAt": "2026-12-05T21:17:49.625Z",
   "articles": [
+    {
+      "id": "eda570018a26bb43",
+      "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR3pNTWdZalBlRFR5YzhxV1RoZDRXX2d3VVprMHBGdW9ZOTZyQ0dsaVRudkNBX1Q3VXh4TVRGNWFGdFg4UTZSUk5RN1pyU1lkNHdkazhJV0QwZ1JYMnZ2LUZmSm1Lc0ZQYzV0WlVKSnl4a1lHbVVNTVhpTERSNUxjV3EyeFQtdk14YW4yQWY3VGNXTi1VNmhMZFF2NEVGRlRCYzZlMWZYd1JFdUJNeGpFcWRvRnpROWJUYUd5YnB1bHFVS2xj?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-05T04:58:52.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-05T21:17:49.625Z",
+      "relevant": false,
+      "summary": "A judge ruled that Trump can close the Kennedy Center but not immediately demolish it. The headline gives no sign of any connection to Capital One.",
+      "whyItMatters": "Nothing in the headline connects this story to Capital One, so the team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-05T21:17:49.625Z"
+    },
+    {
+      "id": "98e613d90eeeeab1",
+      "title": "The Toronto-Dominion Bank (TD.P) | Stock Price & Latest News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lV0Y4dTJWMG1EWjdNOVc3bU9NZFBmSjhsOEdycmFLdVpTWlM5Qko2dHN6UWdQWWFZN1J6Ujh1Yi1pa2lBU3ZSbUt0UXNsUWVxVzJUa0FWaDlwaXlHVVpZbGxKU3ZuTXo0cHVF?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-04T23:33:25.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-05T21:17:49.625Z",
+      "relevant": false,
+      "summary": "A Reuters stock quote and news page for Toronto-Dominion Bank preferred shares (TD.P). Capital One is not mentioned in the headline.",
+      "whyItMatters": "It is a generic quote page about a different bank, so it has no evident bearing on Capital One policy work.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-05T21:17:49.625Z"
+    },
     {
       "id": "2f1875af8388ca32",
       "title": "Trump's sweeping makeover of Washington",
