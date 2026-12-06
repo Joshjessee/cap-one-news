@@ -8,7 +8,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { TOPICS, type TopicConfig } from "@/config/sources";
-import { fetchTopicArticles, normalizeTitle } from "@/lib/feeds";
+import { fetchTopicArticles, isQuotePage, normalizeTitle } from "@/lib/feeds";
 import { analyzeArticles, writeBriefing, type Analysis } from "@/lib/claude";
 import type { ArchiveData, Article, TopicData, TopicId } from "@/lib/types";
 
@@ -65,9 +65,11 @@ async function refreshTopic(topic: TopicConfig, useAi: boolean): Promise<boolean
 
   // 2. Merge. Stored articles that are now too old move to the archive (off-topic ones are
   //    simply dropped); brand-new articles that are already too old are skipped.
+  //    Stock-quote pages saved before we started filtering them out are dropped too.
   const isCurrent = (a: Article) => hoursSince(a.publishedAt) <= KEEP_DAYS * 24;
-  const expired = data.articles.filter((a) => !isCurrent(a) && a.relevant !== false);
-  let articles = [...data.articles, ...fresh].filter(isCurrent);
+  const stored = data.articles.filter((a) => !isQuotePage(a.title));
+  const expired = stored.filter((a) => !isCurrent(a) && a.relevant !== false);
+  let articles = [...stored, ...fresh].filter(isCurrent);
 
   // 3. Ask Claude about anything not analyzed (with the current prompt) yet, newest first.
   let newlyRelevant = 0;
