@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-05T21:17:49.625Z",
+  "updatedAt": "2026-12-06T21:17:20.462Z",
   "briefing": [
     "No substantive Capital One developments in today's articles; both items are Reuters market data pages rather than news events, with nothing on regulators, Congress, courts, the Discover integration, or executives. (Reuters)",
     "Reuters published a stock quote and news aggregation page for Capital One common-class shares (COF.A), dated Dec. 4, which only lists price data and links to headlines. (Reuters)",
@@ -9,6 +9,23 @@
   ],
   "briefingUpdatedAt": "2026-12-05T21:17:49.625Z",
   "articles": [
+    {
+      "id": "bfdc1c1c4811c07f",
+      "title": "Opinion | Cheap credit is no good if you can’t get it",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGk1WW9Pb3pzallHbFUxY2RrVUxjYjhJWnBQX0hwLWJMdnFKLUs0MjVqN0FDa0JhSDFLQkttZ0VNekh5QzJ1c3gtVGZlR2Jnc2FHZ29MdlYzenNJMnIycmtMbWVOMUlMVWZraV9mRDdsRUFkSUVFd0RtM3BENWRqVjJvcGItbm9hazQ1aEE5QlRZZWNoQ3NveW9BOThUdVdsOTJYamZQNkFLZnB1TkxpNVpONU1CS3hv?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-06T13:32:49.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-06T21:17:20.462Z",
+      "relevant": true,
+      "summary": "A Washington Post opinion piece titled 'Cheap credit is no good if you can't get it' appears to discuss access to credit. The headline and outlet are all we have, and nothing here shows how Capital One figures in it.",
+      "whyItMatters": "Capital One's connection is unclear and may be a passing mention, so the policy team can skim it for credit-access themes, such as debates on credit card rates.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-06T21:17:20.462Z"
+    },
     {
       "id": "eda570018a26bb43",
       "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
