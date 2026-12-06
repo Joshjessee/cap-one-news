@@ -1,14 +1,14 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-05T21:17:56.344Z",
+  "updatedAt": "2026-12-06T02:25:39.384Z",
   "briefing": [
-    "The SEC published notice of a Long-Term Stock Exchange proposed rule change to create a voluntary listing segment with standards for operating companies that build or rely on AI systems, a direct financial markets angle for AI governance and disclosure. (Federal Register)",
-    "Congress is moving closer to adopting tougher curbs on AI chip exports to China, as senators from both parties grilled Nvidia CEO Jensen Huang at a hearing on the company's China ties. (Bloomberg, The Washington Post)",
-    "Commerce Secretary Lutnick agreed to a public hearing on Nvidia chip policy after backlash from GOP senators, while Sen. Elizabeth Warren is using the scandal to push for stricter export controls. (The Washington Post, Axios)",
-    "The Nvidia episode is emboldening China hawks and testing Trump's trade truce with Beijing, even as Trump defends Huang and touts U.S. chipmaking; CNBC outlines possible further oversight ahead. (The Wall Street Journal, The Washington Post, CNBC)",
-    "The Trump AI task force set a year-end deadline for external auditors, and Bill Gates urged that AI be the next Congress' highest priority. (Bloomberg, Politico)"
+    "The SEC published notice of a Long-Term Stock Exchange proposed rule change creating a voluntary listing segment with standards for operating companies that build or rely on AI systems, a possible new market-based disclosure and governance benchmark relevant to financial services. (Federal Register)",
+    "Senators from both parties grilled Nvidia CEO Jensen Huang at a hearing on the company's China ties, and CNBC says further oversight and policy consequences may follow. (The Washington Post, CNBC)",
+    "The Nvidia scandal is emboldening China hawks in Washington and testing Trump's trade truce with Beijing, while Trump publicly defended Huang and touted U.S. chipmaking, which signals possible tension over AI chip export policy. (The Wall Street Journal, The Washington Post)",
+    "The Trump AI task force set a year-end deadline for external auditors, though details on scope were limited in the summary. (Bloomberg)",
+    "Bill Gates said AI should be the next Congress' highest priority, adding to the outside pressure for legislative action. (Politico)"
   ],
-  "briefingUpdatedAt": "2026-12-05T21:17:56.344Z",
+  "briefingUpdatedAt": "2026-12-06T02:25:39.384Z",
   "articles": [
     {
       "id": "61cd7dd4a61f6eec",
@@ -251,6 +251,24 @@
       "analyzedAt": "2026-12-04T08:39:13.220Z"
     },
     {
+      "id": "ad60e433e7a9857d",
+      "title": "Sen. Banks Presses NVIDIA CEO Jensen Huang at Senate Banking Committee Hearing on AI Export Controls",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeHdlRE5qM2E1QlFBOVhFaGpWaVJzRTZVaDVtckRXZmRYUUVNTFJ4SEk5ZWpIWWoteThFLV9CQXh4RjNDeW85anphVS03SVUyUnRsZkp1OFUtdzNnSVcwTms2M1dORlJsNWYyU25NS0RrZFd0MzNLX0RzT0tLVWZBcC12YVZoU1R4OHRBM0cxTWdhanJyZ3l3dERNdjU3dmliM0hScXRXTzdoSHVicTNCLXZCbGtfLUZrWkI2NGZMUjJMR1llMW1jaVZ4Snp2YXlVVXJxVGJIajFWOWh1LUg0QmNIcw?oc=5",
+      "source": "U.S. Senate",
+      "paywalled": false,
+      "publishedAt": "2026-12-03T20:06:03.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-06T02:25:39.384Z",
+      "relevant": true,
+      "summary": "Sen. Banks questioned Nvidia CEO Jensen Huang at a Senate Banking Committee hearing on AI chip export controls and Nvidia's China ties.",
+      "whyItMatters": "A Senate Banking hearing on AI export controls signals where Congress may take chip and AI policy, and it is the committee with jurisdiction over financial services.",
+      "priority": "high",
+      "category": "Congress",
+      "storyId": "9302fd83bf2bde2e",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-06T02:25:39.384Z"
+    },
+    {
       "id": "f1a7664c76549dc4",
       "title": "Hearing Wrap Up: Federal Government Must Adapt to Evolving AI-Enabled Cyber Incidents",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnkyZVdMWUxUYW15cjJ6Q2FoUVV3UVl2OWhvcC02Z3p5LVJ2R09CN0dnNno4X3Z4MEl0UWNkS0RKeWpsZUNkX1V5LVIzU2ZIcmVqcE5SQnozRkJwNVdhb0I3dEE4N09ManF2NUF3TUFxNHRuY2xMN1dNOWJYcldWYTN2NmZ6dGlsT2JNdUxaMlM4am5vdWZoNXhQVGZjekRLOFZ2WFgydVhYRTRqQXdIekVNLVFDNDdmcERLaU93?oc=5",
@@ -266,6 +284,24 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-05T21:17:56.344Z"
+    },
+    {
+      "id": "411e029ec7fc5e00",
+      "title": "A Humbling Moment for Silicon Valley’s Most Powerful Man",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRVprMFBzSWdYZENZUWoxaTVYaFhMYVE3ckNCOVlzck1fOFd4ZlZfVWxLSWtWcWhPVDN4VTlmZmV0bmp3UUZiZmVVM0d4Vjk4bmpZQkpBbnlyZ05ibUE4TmNCdVlsMkYxMHB5b3BzRDZYeVdFN3cwSm1PRXFHUW9lWlB5bw?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-03T16:50:01.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-06T02:25:39.384Z",
+      "relevant": true,
+      "summary": "The New York Times profiles Jensen Huang's difficult appearance before senators over Nvidia's China ties and export controls.",
+      "whyItMatters": "It adds context on the political pressure behind possible tougher AI chip export rules, though it is mostly commentary.",
+      "priority": "low",
+      "category": "Congress",
+      "storyId": "9302fd83bf2bde2e",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-06T02:25:39.384Z"
     },
     {
       "id": "f63d398e31f5dc41",
@@ -2072,23 +2108,6 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-23T01:42:26.976Z"
-    },
-    {
-      "id": "42c8864c2a8ccb5d",
-      "title": "Howard Lutnick Is the Ultimate Survivor in the Trump Administration",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWdaT2Rsd3FHbFF3cjhUMXZpTDQ5X0MydDhvUTNaa2doWGtScV85RVJETVBnRGgwZTRLSm5XeVluV2xoN1dHc1cwWXF1ZmN1akwwSGRmLWxMTDFxaC1kcVVRMzFoa3hncWN5U0tHZmJsVW9mQzVrRDZEVlRWeW9rdl9FRHhyMGMwdS1yRWNIalpjSkQxQ01tTnNyUFdLZE1oeFpfS1diVnBsWHFialRiVXZn?oc=5",
-      "source": "The Wall Street Journal",
-      "paywalled": true,
-      "publishedAt": "2026-11-22T00:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-22T01:17:39.169Z",
-      "relevant": false,
-      "summary": "Profile of Commerce Secretary Howard Lutnick and his staying power in the Trump administration.",
-      "whyItMatters": "Personality-focused piece with no evident AI policy action, though Commerce oversees some AI and chip policy.",
-      "priority": "low",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-22T01:17:39.169Z"
     }
   ]
 }
