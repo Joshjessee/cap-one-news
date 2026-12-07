@@ -1,12 +1,12 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-07T02:37:06.691Z",
+  "updatedAt": "2026-12-07T12:46:53.623Z",
   "briefing": [
-    "The SEC published notice of a Long-Term Stock Exchange proposed rule change creating a voluntary listing segment with standards for operating companies that build or rely on AI systems, a market-oriented disclosure and governance signal relevant to financial services. (Federal Register)",
-    "A senator says legislation tightening exports of chipmaking equipment, tied to curbs on China, could slip into next year rather than pass this session. (Politico)",
-    "The Nvidia scandal is emboldening China hawks in Washington and testing President Trump's trade truce with China, raising the odds of pressure for tougher AI chip export controls. (The Wall Street Journal)"
+    "The SEC published notice of a Long-Term Stock Exchange proposed rule change creating a voluntary listing segment with standards for operating companies that build or rely on AI systems, a capital-markets disclosure and governance angle for financial firms to watch. (Federal Register)",
+    "Republican lawmakers are pressing Commerce Secretary Howard Lutnick to explain Nvidia AI chip exports to China, keeping export-control oversight of the Commerce Department in the spotlight. (The New York Times)",
+    "Legislation restricting exports of chipmaking equipment to China could slip into next year rather than pass this session, a senator said. (Politico)"
   ],
-  "briefingUpdatedAt": "2026-12-06T21:17:24.494Z",
+  "briefingUpdatedAt": "2026-12-07T12:46:53.623Z",
   "articles": [
     {
       "id": "61cd7dd4a61f6eec",
@@ -26,6 +26,40 @@
       "analyzedAt": "2026-12-05T21:17:56.344Z"
     },
     {
+      "id": "8811daa4d2e6e584",
+      "title": "StanChart Restores Mobile Banking Services After Major Outage",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekE3RFFTTnRabE40bjNNTGNwWklQMThEZzlIUHFWVkpIb2M0ZzM2d2VFT2llTFFfZk55V25Id2lYc0s3eW9zVWVpZS1RTVgyUWRLOFNRRUR3ME5udFBIbV8wOEZHZGtNR0I0LVhuLVZHT1RPcHl1TjlLVXQ0eW90bkZGVWc4anZDOEViNWVXaWdYYk1Ob0lxTndoUXFVTkhVdDRSSDA1X0VYWVc0VWtmUklB?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2026-12-07T09:51:33.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-07T12:46:53.623Z",
+      "relevant": false,
+      "summary": "Standard Chartered restored its mobile banking services after a major outage. The headline gives no sign of an AI or government policy angle.",
+      "whyItMatters": "It is a bank operations story with no evident federal AI policy relevance.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-07T12:46:53.623Z"
+    },
+    {
+      "id": "b444e2b08ff388e2",
+      "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU5XN3hWT25BN2JxSGc4eXJXUVV5RjFfN2lINGh5V3FOa2FqQnVJRWY0b09WUGlRaXZJUmFPWW1UbkpldmxvNEZtVHVTV0pwTy1uX0wyYmhBQzZZQm9YdGtGT0gxVlQ5dXZnTzFKak02WUNPNWZfdVROZnR1VlN1MWtSdHEtaVN1aDIwRFgxcXBtLXJ1eUhMLS1wMVpyX3EwRUI4MlBHN2tGUFlMeWJTb3Vna2g?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2026-12-07T06:43:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-07T12:46:53.623Z",
+      "relevant": false,
+      "summary": "Bloomberg reports that AI computing 'neocloud' providers are expected to spend about 40% less on data center problems. This is industry and market coverage.",
+      "whyItMatters": "It has no clear government or policy action, so it is of limited use to the policy team.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-07T12:46:53.623Z"
+    },
+    {
       "id": "428b901f942618d7",
       "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX0piTzd1NGFSdzhCYzhSeUJxZTJYRC1kakM2b2hnZ3NPY1RPUlNMSGozdC1GNDVyU3hjX2VqODlGcDlyeTFjRUJUbVE4ZXFyejd3LW9UMkpYaVBwYm40RXFVSDZybG9EeDFsMzdmbUlDOWhYdllGRWcyS0JPbWlJME9MQkVkTlVXb19jaXZXN1JIQUFxWUxfZy11NWVZUGZPT19NME53R0xjVXFFalo0UmhtWHZyTTlaT3oxSzVZb3Z0LXc?oc=5",
@@ -41,6 +75,24 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-06T21:17:24.494Z"
+    },
+    {
+      "id": "71a23c5f339749e1",
+      "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-06T16:41:43.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-07T12:46:53.623Z",
+      "relevant": true,
+      "summary": "Republican lawmakers are pressing Commerce Secretary Howard Lutnick to explain Nvidia AI chip exports to China. The pressure follows the Nvidia controversy covered in other outlets.",
+      "whyItMatters": "Congressional scrutiny of Commerce over AI chip export controls could shape AI trade and national security policy.",
+      "priority": "medium",
+      "category": "Congress",
+      "storyId": "e5dc572e5a047740",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-07T12:46:53.623Z"
     },
     {
       "id": "d84eaa304efd72b9",
@@ -1984,75 +2036,6 @@
       "category": "Financial Regulators",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-23T22:04:31.359Z"
-    },
-    {
-      "id": "4e368948b10fb294",
-      "title": "How Nvidia fought for years in Washington to sell its prized chips to China",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ01rTDUyQUlHbDdURmstWlM2VWZFTkk3OTBNWWdOUWpfM3BKeE5yMXpEbUlzNGxLZUx2b0pOZWZZUm53WDFSUjhCMjJDTHdfbGJ3SmVGVG1wNzhRV1YwVnVYNkFtRG42LTVSVUNjZUw4UU5LdXRaZktCUzF6ZndpUFdFM2lZdmh5OTFVcG9BYkRZUEdyMC02T0RvNTJQcnJGUjZxMHgxaERRT0t1NFRIYk91OVZBdVU?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-11-23T11:33:12.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-23T12:48:08.106Z",
-      "relevant": true,
-      "summary": "The Washington Post looks back at Nvidia's multi-year lobbying effort in Washington to win approval to sell its advanced AI chips to China.",
-      "whyItMatters": "It shows how chip export policy is shaped, which matters for AI and trade policy tracking.",
-      "priority": "medium",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-23T12:48:08.106Z"
-    },
-    {
-      "id": "2db2e4776ebe33b8",
-      "title": "EXCLUSIVE: Some US banks tighten AI-agent controls on concern about models escaping safeguards",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb0pELTVieEVteWV5TWE5cU80T1M4MmNHVmxQVjNmb0tkQ3diUHRFSTg0X1NJTnhEMGZHcS1CaFZfRHUyeWUyQ0RSMWVOa2drMEY0VG1Ba3puU0FmamtxdzF3dFFLaXl0TGloeVIteHFxMkNiRlFLMU5Yc0FUeDNvVzJZS0lLS2t1TWo5Tmk1RWJjMGlHQ2Q2eXlwc1NRU0lXNEFxODVLZ1FmQm4xLUR0QWFoRTRTS1FqSE5FRGVfUzNPaFZGUlNJREtSb0ZjUQ?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-11-23T10:30:15.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-23T12:48:08.106Z",
-      "relevant": true,
-      "summary": "Reuters reports that some US banks are tightening controls on AI agents because they worry the models could escape safeguards.",
-      "whyItMatters": "It bears directly on AI risk management in banking and could shape regulator expectations for financial institutions.",
-      "priority": "high",
-      "category": "Financial Regulators",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-23T12:48:08.106Z"
-    },
-    {
-      "id": "4a0a0854b875dd29",
-      "title": "Sen. Kennedy urges scrutiny of Lutnick over China’s access to Nvidia chips",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXlzS2hncUlPV3pvdVdLNUM1am4wVDIwSGRkUkhqTW56bzF3UXVmWFlnWjlDSFdvVUo2ZkdnOF9zeWJxR0lhemx5NG1YVldLWWtTWlpFcGtqY1c1b1ZrbUdjM1A0blVtZkpyTjNSSFBROTVKSUxGRmx4TzJDM2NBUzRXN2N2b3RhUHZYeHFpdWo0NHZzTnItaEI5QjNQZkdhQ29FY200dHBUY2ZhaDNqSl9GNlluakxLdHc?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-11-23T05:39:42.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-24T12:47:55.799Z",
-      "relevant": true,
-      "summary": "Sen. Kennedy urges scrutiny of Commerce Secretary Lutnick over China's access to Nvidia chips.",
-      "whyItMatters": "Adds to congressional oversight of Commerce's chip export enforcement.",
-      "priority": "medium",
-      "category": "Congress",
-      "storyId": "395d0a0accc64fde",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-24T12:47:55.799Z"
-    },
-    {
-      "id": "7a7f6f17d3266ca9",
-      "title": "Bessent Says Fed Risks Jeopardizing Economy by Overtightening",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXh5Rm5oX0xZaXpqczkwRTFfM2gzWGFGQzNsOWZlVVFuOTU1dHgwN1YwektGRmFBOW5LWUltcUE2Q0d2YThXTFQtSHctaFZmcUFWWTRsX0dMaWpKRUtnd2cyUFViMGt6b2N1RGJRMmdmUjF4aUlJR1J2dDF5c2lTZXd4dlFyVG5IQ2hFR2VyTG8zTWZvQ09Oc25Cd2x1Q2pFMFQtOW9FMjV4RnR1Vmc?oc=5",
-      "source": "Bloomberg",
-      "paywalled": true,
-      "publishedAt": "2026-11-23T03:29:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-25T19:58:15.910Z",
-      "relevant": false,
-      "summary": "Treasury Secretary Bessent says the Fed risks harming the economy by tightening too much.",
-      "whyItMatters": "Monetary policy commentary, not about AI policy.",
-      "priority": "low",
-      "category": "Treasury",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-25T19:58:15.910Z"
     }
   ]
 }
