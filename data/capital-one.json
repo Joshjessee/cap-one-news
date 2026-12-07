@@ -1,13 +1,13 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-06T21:17:20.462Z",
+  "updatedAt": "2026-12-07T02:36:59.509Z",
   "briefing": [
-    "No substantive Capital One developments in today's articles; both items are Reuters market data pages rather than news events, with nothing on regulators, Congress, courts, the Discover integration, or executives. (Reuters)",
-    "Reuters published a stock quote and news aggregation page for Capital One common-class shares (COF.A), dated Dec. 4, which only lists price data and links to headlines. (Reuters)",
-    "Reuters also published a similar quote page for Capital One preferred shares (COF_pl), dated Dec. 2, with no specific event reported. (Reuters)",
-    "Recommend checking primary sources and regulatory feeds for any fresh policy-relevant items, as this batch contains no actionable news."
+    "Light news day for Capital One: no regulatory, legal, or merger developments appear in the articles provided, and all items are low priority. (Washington Post, Politico, Reuters)",
+    "A Washington Post opinion piece, 'Cheap credit is no good if you can't get it,' discusses access to credit. The summary does not show how Capital One figures in it, so check the full text for relevance to credit policy debates. (The Washington Post)",
+    "Politico's Morning Money newsletter for Dec. 4 may mention Capital One, but the available detail does not say how. Policy staff may want to scan it for finance-policy context. (Politico)",
+    "Reuters stock quote pages for Capital One common-class and preferred shares (COF.A, COF_pl) were updated Dec. 2 and Dec. 4. They are market-data aggregators and report no specific news event. (Reuters)"
   ],
-  "briefingUpdatedAt": "2026-12-05T21:17:49.625Z",
+  "briefingUpdatedAt": "2026-12-07T02:36:59.509Z",
   "articles": [
     {
       "id": "bfdc1c1c4811c07f",
@@ -144,6 +144,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-04T19:08:16.466Z"
+    },
+    {
+      "id": "501f0a7a807f1e3d",
+      "title": "Morning Money",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3czNvUXFTeEZ4SlNLb0k3Y000TTBsNEMtX1Q0R20yODJNQy1QSlF5ZHFBN3UyemUtUXhXX0ZfMS0yNmtYQ1AxZlE3LWxObEhoYmFoSW5hY1hSZlp5NDFn?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-07T02:36:59.509Z",
+      "relevant": true,
+      "summary": "Politico's Morning Money is a daily newsletter on finance and economic policy. The headline gives no detail on how Capital One appears in this edition.",
+      "whyItMatters": "The newsletter may touch on Capital One or financial policy topics, but the headline alone doesn't show how prominently the company features.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-07T02:36:59.509Z"
     },
     {
       "id": "8e91bc4c022cc636",

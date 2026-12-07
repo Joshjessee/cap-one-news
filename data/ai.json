@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-06T21:17:24.494Z",
+  "updatedAt": "2026-12-07T02:37:06.691Z",
   "briefing": [
     "The SEC published notice of a Long-Term Stock Exchange proposed rule change creating a voluntary listing segment with standards for operating companies that build or rely on AI systems, a market-oriented disclosure and governance signal relevant to financial services. (Federal Register)",
     "A senator says legislation tightening exports of chipmaking equipment, tied to curbs on China, could slip into next year rather than pass this session. (Politico)",
@@ -2053,23 +2053,6 @@
       "category": "Treasury",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-25T19:58:15.910Z"
-    },
-    {
-      "id": "8c052127bd67c15c",
-      "title": "Scoop: DeSantis' secret book project fuels 2028 speculation",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQTV6N09EbG5TaGdwUDcyZ3ZFSmE2dkkxZ0Y3Nm5VREd4VF9ybjl1LWJ5Mjg4aWxoV2JlQi1HblB1MTVQTHI3SUZvZDlaRGNUbWVNQmxEY1NRQVBCN3ZHTGt4WTJael9YZTdDMEV4b3Rva3BiWFpUaF93dktqQzZhd0c4TmFJVWVfd1FFVnYwWGc2ekJk?oc=5",
-      "source": "Axios",
-      "paywalled": false,
-      "publishedAt": "2026-11-22T22:40:07.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-23T01:42:26.976Z",
-      "relevant": false,
-      "summary": "Axios reports on a secret book project by Florida Gov. Ron DeSantis that is feeding speculation about a 2028 presidential run.",
-      "whyItMatters": "It is political news with no evident AI policy angle, so the team can skip it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-23T01:42:26.976Z"
     }
   ]
 }
