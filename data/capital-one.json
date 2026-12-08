@@ -1,13 +1,47 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-08T12:46:48.385Z",
+  "updatedAt": "2026-12-08T21:57:58.870Z",
   "briefing": [
-    "Mastercard is holding onto Capital One's cards, a sign of how the network arrangement for Capital One cards is playing out, possibly tied to the Discover acquisition; the summary offers few details, so confirm specifics before relying on it. (Payments Dive)",
-    "Politico's Morning Money newsletter and a Washington Post opinion piece on access to cheap credit may touch on Capital One, but the summaries do not show how the company figures in either, so treat them as background reading. (Politico, The Washington Post)",
-    "Reuters stock and news pages for Capital One common and preferred shares (COF.A, COF_pl) were updated, but these are market data pages and not a specific news event. (Reuters)"
+    "Mastercard is holding onto Capital One's cards, a sign of how the network arrangement for Capital One cards is shaping up, possibly tied to the Discover acquisition; details are limited, so the policy team may want to follow up. (Payments Dive)",
+    "A Washington Post opinion piece on access to credit ('Cheap credit is no good if you can't get it') may touch on Capital One, but the available summary does not say how, so treat it as low-priority context on the credit debate. (The Washington Post)",
+    "Politico's Morning Money newsletter on finance and economic policy included a Capital One mention on Dec. 4, but the summary gives no detail on the context. (Politico)"
   ],
-  "briefingUpdatedAt": "2026-12-07T23:51:24.461Z",
+  "briefingUpdatedAt": "2026-12-08T21:57:58.870Z",
   "articles": [
+    {
+      "id": "8af4d3da04a108fb",
+      "title": "Video: Trump Celebrates Kennedy Center Honors at Capital One Arena",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkx5dGsyZ05jUEMwNllmODZPajVHOUdyZFZCSWFST3JaUUJQczNoUDd0U21MQTB2c25ia3lLdG85WXRBRENiRDNoOHJMWG9iZkNfWXVockdCdTJfNGJnT002aGlGS1VOcWJtX0txa2xMZHkyOER4V29DUFdvVjFCbUIzczNLNEVC?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-08T20:04:53.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-08T21:57:58.870Z",
+      "relevant": false,
+      "summary": "A video about Trump celebrating the Kennedy Center Honors at Capital One Arena. The company appears only as the venue name.",
+      "whyItMatters": "Capital One is only a venue name here, so there is no policy relevance.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-08T21:57:58.870Z"
+    },
+    {
+      "id": "d1235d592e3d94d6",
+      "title": "Pictures of the Day | December 8, 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YN1hSbHQ2S0o1SDFWVEN1UWVfWkNvR1h5Y2JCazRudzVrSGdmRm9mRkVOVmV2S3NEQll6aEJnZ1RYcE1DS1k1RUJ6VzRzay1JeXJJRHRDZWxSQjVmamNuSmdtb3o3MXNQOTVBTVJDQVJRUzlfTnFoS3psTWlkZw?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-08T14:19:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-08T21:57:58.870Z",
+      "relevant": false,
+      "summary": "A Reuters photo roundup for December 8, 2026. Nothing in the headline indicates any link to Capital One.",
+      "whyItMatters": "No evident connection to Capital One or its policy interests.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-08T21:57:58.870Z"
+    },
     {
       "id": "423b4de027b3a1d6",
       "title": "A year after hosting Kennedy Center Honors, Trump takes a seat",
@@ -319,23 +353,6 @@
       "analyzedAt": "2026-12-05T21:17:49.625Z"
     },
     {
-      "id": "98e613d90eeeeab1",
-      "title": "The Toronto-Dominion Bank (TD.P) | Stock Price & Latest News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lV0Y4dTJWMG1EWjdNOVc3bU9NZFBmSjhsOEdycmFLdVpTWlM5Qko2dHN6UWdQWWFZN1J6Ujh1Yi1pa2lBU3ZSbUt0UXNsUWVxVzJUa0FWaDlwaXlHVVpZbGxKU3ZuTXo0cHVF?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-04T23:33:25.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T21:17:49.625Z",
-      "relevant": false,
-      "summary": "A Reuters stock quote and news page for Toronto-Dominion Bank preferred shares (TD.P). Capital One is not mentioned in the headline.",
-      "whyItMatters": "It is a generic quote page about a different bank, so it has no evident bearing on Capital One policy work.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T21:17:49.625Z"
-    },
-    {
       "id": "2f1875af8388ca32",
       "title": "Trump's sweeping makeover of Washington",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUZLT2Rjb2VKUG0yOUhjd0sxLWdQLWZOQ0N4VWpRRE9hSnktalFzRXZSWkdXY251LVRZNTR2dE15TnIycTVVaHN6SlJzRW5OeXFQWnBRMUE3T3JuQXp6eU5iNExlM0RMYU1ZTXlucHpFUGRiR2NGUFZLSXNNVFB4QUFtQ0NmZVRQM3dPMDAybXFXNktUY0NjUW9YaDhmRzZoQjlPcA?oc=5",
@@ -387,23 +404,6 @@
       "analyzedAt": "2026-12-04T19:08:16.466Z"
     },
     {
-      "id": "5f910e6529dbd3ec",
-      "title": "The Toronto-Dominion Bank (TD.Z) | Stock Price & Latest News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05cko3WnVjQkNOeS1yUDh1T1hnc245WFJ6a3FncDRJLW5udjlCcFU1RXNuM0hXWklucGNacEluOF9RNE5LME9IMUc2SUxUN1pocmpkc3E1R05KRmVXamZVTXdQZnZjQ180b0xv?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-04T17:41:40.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T02:28:31.612Z",
-      "relevant": false,
-      "summary": "Reuters stock quote page for Toronto-Dominion Bank, with no sign of a Capital One focus.",
-      "whyItMatters": "A different bank's stock page; not about Capital One.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T02:28:31.612Z"
-    },
-    {
       "id": "1c9a06ba6db4fd01",
       "title": "Trump’s dealmaker is on the ropes",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNm96VlF5VGpkeVFsb2p6S29wSVNETFUwTWdqSm5Fbkh2dmxIaFhtQVExRUt1YzNzY18tZTF2dllmOFdXSU90TVVjU29zcjhiV05YYXhTbWdrLUhmN0VnOEtrMVFRcmNXdTRmSzlJS3NpaW9SVE8xbXQ2Ul9LY1h4UDg2c2VvemVXZE1OZDl1UVpuRGcwZDZ2c21TUGVHRWtoNnFPd01jRkZ0c21nU2JraUN2WnJKc0E?oc=5",
@@ -436,23 +436,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-07T02:36:59.509Z"
-    },
-    {
-      "id": "8e91bc4c022cc636",
-      "title": "Capital One Financial Corp (COF.A) | Stock Price & Latest News",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnTkVwR2Z5X3JmeXFVcGNnY01PRkpLWlR2ZGozdHVHQnRoUWVjWUd2d3Z5bTUweE9VM1lKTmtpRlZYUDBkc19PR1RTc3laVldqeWtTT0hLakRmT2E4Q0dlTzUzRC1zT3B6dlhoMQ?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-04T11:50:18.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-04T19:08:16.466Z",
-      "relevant": true,
-      "summary": "Reuters stock quote and news page for Capital One Financial Corp (ticker COF.A). It is a market data page, not a specific news event.",
-      "whyItMatters": "It is a general stock and news feed for the company, so it is routine and not a specific development.",
-      "priority": "low",
-      "category": "Business & Earnings",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T19:08:16.466Z"
     },
     {
       "id": "99b4411fbb1a65ba",
@@ -573,23 +556,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-02T08:00:57.017Z"
-    },
-    {
-      "id": "e1beee1739d353b1",
-      "title": "Capital One Financial Corp (COF_pl) | Stock Price & Latest News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsR3NVNUF0ZWttTDBtd3Q3aVJBZmpqM3VCVENtNUNIOVFqeGVFN0g5a09WbnZZald6U1hYa0dseXVFRERXNk5GQy02OE9uMnJkUkRMNFdFUFU1YXpTa3ktakZnQldmSENNUzZxMVB3?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-02T05:19:21.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-03T12:38:59.694Z",
-      "relevant": true,
-      "summary": "A Reuters stock quote and news page for Capital One Financial Corp's preferred shares (COF_pl), aggregating price data and latest headlines.",
-      "whyItMatters": "It is a generic market data page with no specific news event, so it is of minimal use for the policy team.",
-      "priority": "low",
-      "category": "Business & Earnings",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-03T12:38:59.694Z"
     },
     {
       "id": "717ff50d9b34fd8f",
@@ -766,23 +732,6 @@
       "analyzedAt": "2026-11-28T02:44:47.988Z"
     },
     {
-      "id": "ea4295915833bb55",
-      "title": "Capital One Financial Corp (COF.Z) | Stock Price & Latest News",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VSG54RkRWRlFCMm42S2RZbUROR3FKTFU1QWlIUllWa3d6QWJJanpVd3NGYzlXSy1ycmVXd3NuMEhyMjZnSjh1RnRkMlN3WjVvcG9sVkpfdXh1bm1fN0NwT0FfNENudEtfRGFJRQ?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-11-27T11:28:50.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-28T20:55:20.324Z",
-      "relevant": true,
-      "summary": "This is a Reuters stock quote and news aggregation page for Capital One Financial Corp (ticker COF.Z), not a specific news story. Only the headline was available, so no particular event is described.",
-      "whyItMatters": "It is a generic market-data page with no specific policy or business development, so it needs little attention.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-28T20:55:20.324Z"
-    },
-    {
       "id": "f9056260b14500e6",
       "title": "Capitals get it together and end five-game skid with win over Flyers",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUEMtV2g1RVJpa083N1pIeTY5clFOcGo5dFlQRUJ5MDdSdkItdDRaYm5iU3JET1BZTmEwN2NaS2kxZi1NajFObl83eVpNRGRabkxHWDY4WlVNVEVraEZpSlp0UGxXM1hRbjJFVkd2eFIzT1FoX19HREhyTTJIWi1lT1ViTXFKZG5SQTlIY0ZUMGd4WW9ySG9mWU1UZ2ZrRHlYRUxqNjVoWGVpcDF6REp6eDNsUFU?oc=5",
@@ -936,40 +885,6 @@
       "category": "Products & Technology",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-25T04:54:53.577Z"
-    },
-    {
-      "id": "449ef8f32e9f444c",
-      "title": "Why PNC’s president is getting a one-time equity award",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVJFU2JDZHpIY0tPMERYUzEzaTFOd1JJdHBVcmttbnRZZXp4RGhfcXQwdWotQ1JmNnR6cnJ3Wk9mLUFTa3pfMEd3eUNWa1FQQWpjUjh6SFQzbjFMdWZ3ZnY1UDBXUENlT241WVhBdGkzUENXR2tNbmxKaEVjRnlnX09fWk5ZT0Y2UzZueV9jRzYwc0ZE?oc=5",
-      "source": "American Banker",
-      "paywalled": true,
-      "publishedAt": "2026-11-24T21:30:17.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-25T04:54:53.577Z",
-      "relevant": false,
-      "summary": "American Banker explains why PNC's president is receiving a one-time equity award.",
-      "whyItMatters": "About PNC executive compensation; no evident Capital One connection from the headline.",
-      "priority": "low",
-      "category": "Leadership & People",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-25T04:54:53.577Z"
-    },
-    {
-      "id": "fad5dd440be4ac2e",
-      "title": "This painter has crafted 11 portraits of Alex Ovechkin — and counting",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWFIQ0hRLXFLRHl0NXJzc1ZVMDlGXzlNWkQ1QUVUa1NOWnZVNGpybUdOUHVmWHRWMkpaOEpRVUVlYVpWMHVRSDYtRlg0Y3BmcFE3TEhUaGlhbVpfOFVJRjZhU3U4a3hzNURXS09ORFl2SW45Ti1Mcm1XQ3dUTE0yU2V4cFlCdGhHczJZa2xxRDZOYzlRYXM0bHB4WFp0Skc2Q0VsVUx1Ym01WW52UjJF?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-11-24T20:02:57.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-24T20:41:02.795Z",
-      "relevant": false,
-      "summary": "A Washington Post feature about a painter who has made 11 portraits of hockey star Alex Ovechkin. The headline gives no sign of Capital One being involved.",
-      "whyItMatters": "Capital One does not appear to be a subject of this story, so the policy team can skip it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-24T20:41:02.795Z"
     }
   ]
 }
