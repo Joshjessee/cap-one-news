@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-07T23:51:24.461Z",
+  "updatedAt": "2026-12-08T12:46:48.385Z",
   "briefing": [
     "Mastercard is holding onto Capital One's cards, a sign of how the network arrangement for Capital One cards is playing out, possibly tied to the Discover acquisition; the summary offers few details, so confirm specifics before relying on it. (Payments Dive)",
     "Politico's Morning Money newsletter and a Washington Post opinion piece on access to cheap credit may touch on Capital One, but the summaries do not show how the company figures in either, so treat them as background reading. (Politico, The Washington Post)",
@@ -8,6 +8,75 @@
   ],
   "briefingUpdatedAt": "2026-12-07T23:51:24.461Z",
   "articles": [
+    {
+      "id": "423b4de027b3a1d6",
+      "title": "A year after hosting Kennedy Center Honors, Trump takes a seat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelk0V1ZxdnR1YWNaS1A2NG52QTJUenJoelRlWkxueHU3SnlrVUN4S28ydUU4ckZVSGJWNVhtcWZ0eFRZSHc2cWs0RHE4Uk5oYU1EUkRFSVh6OVc1Tmo4OHBhd2ttN1lxMG9nTVlUemE2V1BhZkJlcTU0S3h1WUgyZ1BFNWs2djFwenBMbWhyaFQtT1VzR1F5bzNVNllER2EzMXRyMU4wc2hBTkRRTm5WdmMybEs?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-08T12:07:45.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-08T12:46:48.385Z",
+      "relevant": false,
+      "summary": "Coverage of Trump attending the Kennedy Center Honors a year after hosting. The headline does not mention Capital One.",
+      "whyItMatters": "No evident connection to Capital One; likely only a passing or name-only mention.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-08T12:46:48.385Z"
+    },
+    {
+      "id": "f1c60a5dc2230d45",
+      "title": "Trump celebrates Kennedy Center Honors that was moved across town with the venue closed for repairs",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMnd1dWh0UmxFbFc3eVBDa1M2UXlVVlZrWDlhUkNmQnNmaEp3cDZEa3d0UDcxUEpjWFhoZmxhVGlWNnVNQWRDNzJyNkxqV2RReFdoTGt3RzNYYWFwcmgtRWVKMC05UU5lcmR0aUliYThpWVRldkNEczRXc3RsZVVuMmZNcnFIMmx5bGN0UkJyVEtTTWh1aTlxei1xZUM5OEljZUpXcnExc1I2dWo3U1FDNFVoTnNnWEpYUFhIWHdLN2YyYUk?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-08T11:07:07.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-08T12:46:48.385Z",
+      "relevant": false,
+      "summary": "Trump celebrates the Kennedy Center Honors, held at another venue because the Kennedy Center is closed for repairs.",
+      "whyItMatters": "No evident Capital One link; probably a name-only mention such as Capital One Arena.",
+      "priority": "low",
+      "category": "Other",
+      "storyId": "423b4de027b3a1d6",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-08T12:46:48.385Z"
+    },
+    {
+      "id": "782d5e9fdb7b9c04",
+      "title": "Trump says Kennedy Center with neoclassical columns just one concept under consideration",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR1FCcDhWS1dLMGV1bXlCNTFoSHVaOURBeEctRkM2ZTBycmNPUHUtUWJPdmszMDM2QkxhdVV4VUdFWU9PYlNMLW9TWHJIc3FpMHNyUnF0MW5vWlhuTi0zYlRRWDIxQWRGbFdPRnpnT2FXSkFJOVhKTHcyRDNUR0Jvb3hxLXhJZUNBeGYwcVNIYXB0Z2pHeHRCNm4waXZJY1BNMEh5YW12SGFLaHdmY0JKdmU0OC1QOTFxMEJZ?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-08T05:20:59.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-08T12:46:48.385Z",
+      "relevant": false,
+      "summary": "Trump says a Kennedy Center design with neoclassical columns is just one concept under consideration.",
+      "whyItMatters": "Not about Capital One; no apparent relevance to the policy team.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-08T12:46:48.385Z"
+    },
+    {
+      "id": "1af13439c4fb0f50",
+      "title": "The Latest: Supreme Court declines to review case of Illinois politician convicted of corruption",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMnYwczZtMWFSYnVkSHRoNFh6SXNhbmdGeTlWU3pzZkdaMzdxaE5NdUJ3ekdoQXVlX24xZHFubzhwN1VweUUwUkRWX1ZiVkpZWWhNWWxhZUQtbHlrUVp6eTVmeXNSYlV3NFJXRHJoT0FNRkhPNUNVejRyRU16b3hZUngxWGVhbWE3RUxEZUUwQXlzNTNBMXIxV1Y1Y1FLZ3hhLWN6LXc2aF9nOF9RUjFMRjVMYW9NWnM5WW9KVDYtdE9WaXZpeXVIMkY4Y2pmT3FHcl9hZA?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-08T02:04:36.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-08T12:46:48.385Z",
+      "relevant": false,
+      "summary": "Live updates noting the Supreme Court declined to review the corruption conviction of an Illinois politician.",
+      "whyItMatters": "Capital One is not evidently a subject; likely a passing mention in a live roundup, if at all.",
+      "priority": "low",
+      "category": "Legal",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-08T12:46:48.385Z"
+    },
     {
       "id": "79b71e86f9d8aa6d",
       "title": "Trump will attend Kennedy Center Honors, White House confirms",
@@ -58,6 +127,24 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-07T23:51:24.461Z"
+    },
+    {
+      "id": "54ea8d93fb839fc5",
+      "title": "Watch live: Trump hosts Kennedy Center medallion ceremony",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX1cxVWE3RVpQWXVucGU4VzB6ODdZa0pLMGRrWWhzN0w3QVhKSzdhZWlMQWd2aThSaWhiQ3lYS05SRTVvelZ0S1lYQlhRVmswU3BOTy0wTmpPY3lycG5TSGEteDJfMnRhVGZOVFdRTjgyLTdYTWs3eThqV0pKdHg1eFVLZzdrbl9BQ0VJVlBYcmQyLUJfbmJIZ2RBNkw2VFAxQXNuMkNWYVVMUdIBqgFBVV95cUxNX1cxVWE3RVpQWXVucGU4VzB6ODdZa0pLMGRrWWhzN0w3QVhKSzdhZWlMQWd2aThSaWhiQ3lYS05SRTVvelZ0S1lYQlhRVmswU3BOTy0wTmpPY3lycG5TSGEteDJfMnRhVGZOVFdRTjgyLTdYTWs3eThqV0pKdHg1eFVLZzdrbl9BQ0VJVlBYcmQyLUJfbmJIZ2RBNkw2VFAxQXNuMkNWYVVMUQ?oc=5",
+      "source": "The Hill",
+      "paywalled": false,
+      "publishedAt": "2026-12-07T20:23:46.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-08T12:46:48.385Z",
+      "relevant": false,
+      "summary": "Live video of Trump hosting the Kennedy Center medallion ceremony.",
+      "whyItMatters": "Not about Capital One; no policy relevance for the team.",
+      "priority": "low",
+      "category": "Other",
+      "storyId": "423b4de027b3a1d6",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-08T12:46:48.385Z"
     },
     {
       "id": "6b3c8b246a0de3b8",
@@ -883,23 +970,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-24T20:41:02.795Z"
-    },
-    {
-      "id": "63ed30f15fa868c6",
-      "title": "9 best free checking accounts of December 2026",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PbGd5bVUtRlE3MmcyQWNRN0cydkdXWTJ4Z0pvQ1hfSFFxeG9GVER1V0YySXQ0TkhIWlh4akh5clVSejJXMlQ3SHM1V2VnbGQ1RHByMV9qSGEydWVvQ01qTHlqY3ZpUUdYSlHSAW9BVV95cUxQbnhieGQ2WjBLeFZPRHBtQXNXamJFcC05ZDUxS1FBUkgwTFRISTJrUFlqWHFYLUJ1UktlWHA4MGlQZW45Y0dvVllUTTFXWHNBYVN6UjNrS01DZFdORFRtelpmWGkwTV9xcndhUko4YVU?oc=5",
-      "source": "CNBC",
-      "paywalled": false,
-      "publishedAt": "2026-11-24T08:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-27T02:52:40.178Z",
-      "relevant": true,
-      "summary": "CNBC roundup ranking the best free checking accounts for December 2026. Capital One may be among the banks listed, but only the headline is available.",
-      "whyItMatters": "It is a consumer-finance roundup where Capital One is at most one of several banks, so it is of limited policy interest.",
-      "priority": "low",
-      "category": "Products & Technology",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-27T02:52:40.178Z"
     }
   ]
 }
