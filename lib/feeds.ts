@@ -58,6 +58,14 @@ interface GoogleNewsItem {
   source?: string | { "#text"?: string; "@_url"?: string };
 }
 
+/**
+ * Reuters "quote pages" (e.g. "Capital One Financial Corp (COF.A) | Stock Price & Latest News")
+ * are just a share price and a list of headlines, not a news story.
+ */
+export function isQuotePage(title: string): boolean {
+  return /\|\s*Stock Price & Latest News\s*$/i.test(title);
+}
+
 /** Turn a Google News RSS document into articles from our trusted outlets. */
 export function parseGoogleNewsRss(rss: string): RawArticle[] {
   const doc = xml.parse(rss);
@@ -78,6 +86,7 @@ export function parseGoogleNewsRss(rss: string): RawArticle[] {
     if (sourceName && title.endsWith(` - ${sourceName}`)) {
       title = title.slice(0, -(sourceName.length + 3));
     }
+    if (isQuotePage(title)) continue;
 
     // The description usually just repeats the headline; only keep it if it adds something.
     let snippet = stripHtml(String(item.description ?? ""));
