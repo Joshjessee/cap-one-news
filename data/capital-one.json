@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-09T06:47:19.075Z",
+  "updatedAt": "2026-12-09T12:46:53.066Z",
   "briefing": [
     "Mastercard is holding onto Capital One's cards, a sign of how the network arrangement for Capital One cards is shaping up, possibly tied to the Discover acquisition; details are limited, so the policy team may want to follow up. (Payments Dive)",
     "A Washington Post opinion piece on access to credit ('Cheap credit is no good if you can't get it') may touch on Capital One, but the available summary does not say how, so treat it as low-priority context on the credit debate. (The Washington Post)",
@@ -799,23 +799,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-25T19:58:11.667Z"
-    },
-    {
-      "id": "48bf9159be3dd511",
-      "title": "NBA roundup: Jayson Tatum pours in 41 as Celtics top Wizards to end skid",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3U5QXBDWTNacGl5SkdSV1ZtUmszYUtPY3ZkWVE3dTVCbW1OQ3hyR0NKU3ZXSW1zZjd3TnFPT0wzc2xCbTNZYXFORGRhUEpqcERzUkFIRnJheG5iTHVPTkZhdkM5OVZwUlRreURmY0laR2FENVc5VWFlZnZMUzYxX0VKa3NvRFhUT1BQNlprb0lnSl9jVkJsLXJHc0p1b3YzcTA5ZHRRbGltb3BwVXJR?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-11-25T09:07:34.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-25T12:47:39.428Z",
-      "relevant": false,
-      "summary": "A Reuters NBA game roundup about Jayson Tatum scoring 41 as the Celtics beat the Wizards. Capital One is likely named only via the Capital One Arena venue.",
-      "whyItMatters": "Sports story with no apparent connection to Capital One's business or policy issues.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-25T12:47:39.428Z"
     }
   ]
 }
