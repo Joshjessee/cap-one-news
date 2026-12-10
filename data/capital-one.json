@@ -1,13 +1,30 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-09T12:46:53.066Z",
+  "updatedAt": "2026-12-10T00:55:45.868Z",
   "briefing": [
-    "Mastercard is holding onto Capital One's cards, a sign of how the network arrangement for Capital One cards is shaping up, possibly tied to the Discover acquisition; details are limited, so the policy team may want to follow up. (Payments Dive)",
-    "A Washington Post opinion piece on access to credit ('Cheap credit is no good if you can't get it') may touch on Capital One, but the available summary does not say how, so treat it as low-priority context on the credit debate. (The Washington Post)",
-    "Politico's Morning Money newsletter on finance and economic policy included a Capital One mention on Dec. 4, but the summary gives no detail on the context. (Politico)"
+    "Mastercard is holding onto Capital One's cards, a sign of how the network arrangement for Capital One cards is playing out, possibly tied to the Discover acquisition; details are limited. (Payments Dive)",
+    "A Washington Post opinion piece on access to credit ('Cheap credit is no good if you can't get it') may touch on the consumer lending debate, but the available summary doesn't show how Capital One figures in it. (The Washington Post)",
+    "Politico's Morning Money newsletter mentioned Capital One in its Dec. 4 edition, though the available detail doesn't show the context; worth a quick scan for finance policy angles. (Politico)"
   ],
-  "briefingUpdatedAt": "2026-12-08T21:57:58.870Z",
+  "briefingUpdatedAt": "2026-12-10T00:55:45.868Z",
   "articles": [
+    {
+      "id": "3a977eb21fc6c7a9",
+      "title": "After 12 years as D.C. mayor, Bowser says farewell",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbU1ZZF9ydVExazVOdE9NcmMtN1dxSExIbk1tazNzcTlfeVQ1MjlmNkxCb1FSS0ZSS29ieVB4WDZ4aWxadk9iNXNRaEZMM0tFbTh2SnFwR3V4S2JBNkM3VXNqMGpBZDBCcV9jZW1YbWlsaVVVcE5CQ1MzXzdtR1o0RGtWNElvODlKNE9SRUprUTFNel9mNkVBRA?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-09T23:57:50.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-10T00:55:45.868Z",
+      "relevant": false,
+      "summary": "The Washington Post reports on D.C. Mayor Muriel Bowser's farewell after 12 years in office. The headline gives no sign of any Capital One connection.",
+      "whyItMatters": "No evident Capital One link, so the policy team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-10T00:55:45.868Z"
+    },
     {
       "id": "8af4d3da04a108fb",
       "title": "Video: Trump Celebrates Kennedy Center Honors at Capital One Arena",
@@ -93,6 +110,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-08T12:46:48.385Z"
+    },
+    {
+      "id": "d3acfaa9f422f8a7",
+      "title": "At Kennedy Center Honors, Trump Celebrates the Arts and His Court Win",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEg2SXZaZXktQXB6LVJqdENNRHF6b2JKUWVtamlXR1Q5N21hUnZvRUxJckFVMW5IeExIQ0U2eFBFaFlQXzVhOG1ydlU2aUVIYTB3Ym5zLWczc2NMMkl6eWhWVDhROUdWSEVHZ3BSQkUySzdWMDl1UUV4SEVra29yZGhmbW4?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-08T03:49:50.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-10T00:55:45.868Z",
+      "relevant": false,
+      "summary": "The New York Times covers the Kennedy Center Honors, where Trump celebrated the arts and a recent court win. The headline gives no sign of any Capital One connection.",
+      "whyItMatters": "No evident Capital One link, so the policy team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-10T00:55:45.868Z"
     },
     {
       "id": "1af13439c4fb0f50",
@@ -782,23 +816,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-26T02:52:55.174Z"
-    },
-    {
-      "id": "cfae80a33f6c5ab7",
-      "title": "Alex Ovechkin is a legendary goal scorer. He’s also the Capitals’ assist king.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkVoQXVMZHAyS0RkZnJnbWxhMVNfRFVtWkNrcUpQa0NDQ3FWdERGeWpFR1dOczdKZVVva090dk1mamtvQmFRLXJ1NDRCdFp3V1hGeVl1ZHFaWkVVWkY0dG1SMnlzQjFabVVSeVllYVRiWVExX3JfWlE2bFhOWlFwQkduckI2WllleExpd1Q0RFFnbnVXLXBWT2dja1oyd0RRNTZRRTFpVHpaY1J2cTh0X3B2bExiX1FwTFE?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-11-25T19:53:40.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-25T19:58:11.667Z",
-      "relevant": false,
-      "summary": "A sports feature about Alex Ovechkin's playmaking and assists for the Washington Capitals. Capital One appears at most as a venue name (Capital One Arena), not as a subject.",
-      "whyItMatters": "No connection to Capital One's business or policy matters.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-25T19:58:11.667Z"
     }
   ]
 }
