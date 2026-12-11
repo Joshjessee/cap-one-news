@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-11T03:33:43.369Z",
+  "updatedAt": "2026-12-11T12:46:47.429Z",
   "briefing": [
     "Mastercard is reportedly holding onto Capital One's cards, which appears to concern the network arrangement for those cards and may be tied to the Discover acquisition; details are thin, so the policy team should watch for follow-up. (Payments Dive)",
     "A Washington Post opinion piece on access to credit ('Cheap credit is no good if you can't get it') may touch on the credit market, but nothing in the available text shows how Capital One figures in it. (The Washington Post)",
@@ -41,6 +41,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-11T03:33:43.369Z"
+    },
+    {
+      "id": "5b84cb27d4cf1421",
+      "title": "House Financial Services Committee",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ySnNVUG1MbTd5NTRnQy1DQnNvNHFUVUo2RzRKbENETDBvMFdOTXNqckhJSGE5eFRuZUhuN2czWC00YnkzcUEyMjd2REdINFJQdjJiOU1ocW9LN0FZM1hsUFE0WHNkWGxmNkI1VU15a3k0X0E?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-10T20:44:21.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-11T12:46:47.429Z",
+      "relevant": false,
+      "summary": "The only information available is a Politico headline reading \"House Financial Services Committee,\" with no teaser or any mention of Capital One or Discover.",
+      "whyItMatters": "Nothing indicates Capital One is a subject of this item, so it likely needs no attention unless the full text discusses the company.",
+      "priority": "low",
+      "category": "Regulation & Policy",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-11T12:46:47.429Z"
     },
     {
       "id": "0e7d69042cd55663",

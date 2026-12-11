@@ -1,15 +1,49 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-11T03:33:49.729Z",
+  "updatedAt": "2026-12-11T12:46:51.822Z",
   "briefing": [
-    "Treasury released the FSOC 2026 annual report, likely addressing AI risks in the financial system, while Reps. Maxine Waters and Brittany Pettersen urged FSOC to act immediately on AI threats to consumer accounts and financial stability; bank CEOs Jamie Dimon and David Solomon are set to attend a White House AI security meeting. (U.S. Treasury, U.S. House, CNBC)",
-    "NIST released a draft Super Intelligence Risk Management Framework 2.0, successor to AI RMF 1.0, and is seeking public comment. (NIST)",
-    "AI chip export controls were added to the defense authorization bill, but the House then failed to advance the measure, putting the provisions at risk amid shutdown deadlines; Nvidia's Jensen Huang faced House Intelligence questioning and bipartisan backlash over his smuggling-prevention plan, while VP Vance and Commerce Secretary Lutnick defended the administration's approach. (CNBC, The New York Times, The Washington Post, The Hill, Politico)",
-    "Sen. Hawley introduced a bill for a nationwide AI data center moratorium, though GOP lawmakers signaled opposition. (The Hill, Bloomberg, U.S. Senate)",
-    "Congress is moving on other AI items: Democrats proposed a bill putting Congress on record against an AI bailout, Sen. Slotkin's Joint Select Committee on AI advanced, and the House held a hearing on addressing AI risks while fostering innovation. (The New York Times, U.S. Senate, U.S. House)"
+    "Chip export controls are in jeopardy: AI chip provisions were added to the defense authorization bill, but the House then failed to advance the measure days before a possible shutdown. (CNBC)",
+    "Nvidia's Jensen Huang faces bipartisan backlash over chip exports. He returned to Capitol Hill for questioning by the House Intelligence panel, and his new security plan has not eased criticism. He has also pledged to restructure Nvidia's business to prevent smuggling, while Vice President Vance says chip technology can be safeguarded without 'destroying' Nvidia and Commerce Secretary Lutnick is defending his handling of exports. (The New York Times, The Washington Post, The Hill, Politico)",
+    "Financial regulators face pressure on AI risk: FSOC released its 2026 annual report, which is likely to address AI in the financial system. Reps. Maxine Waters and Brittany Pettersen urged FSOC to act immediately on AI threats to consumer accounts and financial stability. Big banks also vowed 'unconstrained' cybersecurity spending. (U.S. Treasury, U.S. House, American Banker)",
+    "Sen. Hawley introduced a bill for a nationwide AI data center moratorium, but GOP lawmakers have signaled opposition. (The Hill, Bloomberg, U.S. Senate)",
+    "Congress is also moving on broader AI oversight: a House hearing examined addressing AI risks while fostering innovation, Sen. Slotkin's Joint Select Committee on AI proposal advanced, and Democrats proposed a bill putting Congress on record against an AI bailout. (U.S. House, U.S. Senate, The New York Times)"
   ],
-  "briefingUpdatedAt": "2026-12-11T03:33:49.729Z",
+  "briefingUpdatedAt": "2026-12-11T12:46:51.822Z",
   "articles": [
+    {
+      "id": "324d9248b1b3854a",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "source": "Federal Register",
+      "paywalled": false,
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "snippet": "Rule — Labor Department, Employment and Training Administration — The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill with alien workers on a permanent or temporary basis through certain EB-2 and EB-3 employment-based immigrant visas via the Permanent Labor Certification (PERM) program or through H-1B, H-1B1, or E-3 nonimmigrant vis",
+      "firstSeenAt": "2026-12-11T12:46:51.822Z",
+      "relevant": false,
+      "summary": "The Labor Department issued a final rule revising prevailing wage requirements for PERM and H-1B, H-1B1 and E-3 visa programs.",
+      "whyItMatters": "This is an immigration and labor wage rule with no evident AI policy angle.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-11T12:46:51.822Z"
+    },
+    {
+      "id": "0a057c0132054880",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "source": "Federal Register",
+      "paywalled": false,
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "snippet": "Rule — Health and Human Services Department, Children and Families Administration — In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and",
+      "firstSeenAt": "2026-12-11T12:46:51.822Z",
+      "relevant": false,
+      "summary": "HHS's Administration for Children and Families finalized a rule rescinding and replacing the Head Start Program Performance Standards to reduce federal burden.",
+      "whyItMatters": "It has nothing to do with AI or financial services policy.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-11T12:46:51.822Z"
+    },
     {
       "id": "328cd2ad5adc3502",
       "title": "Schatz calls on Congress to pass funding bill, protect kids from AI",
@@ -26,6 +60,23 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-11T03:33:49.729Z"
+    },
+    {
+      "id": "6f81aa388af58c0a",
+      "title": "Congress asks for billions for NSA after encryption threat briefings",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2pqWjJHSmJsMTBudFhCWEFveF8xYlNKdjF3ZFRDNGhtbDhSaElBOVdMUHEtNE41VW1fM0JtTmJibjlDQjBOM3hkUUtud3ByRW8ydmhUSlpIUlhFRnRHeEo4d1BQRFlJU3JYakFRUEFNRE5rNHhOUGFRTjRXb1JJRXNUeVNJektWTElMR1VCck9VWmdQSWhsMXhDdw?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-11T01:19:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-11T12:46:51.822Z",
+      "relevant": true,
+      "summary": "Congress is seeking billions in additional NSA funding following briefings on the threat that encryption-breaking capabilities pose.",
+      "whyItMatters": "Encryption and quantum-style threats could affect bank security and the national security and AI funding landscape, but the AI link is indirect.",
+      "priority": "medium",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-11T12:46:51.822Z"
     },
     {
       "id": "df1b67e66991ef4b",
@@ -95,6 +146,23 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-11T03:33:49.729Z"
+    },
+    {
+      "id": "1eaf605e7e34ef62",
+      "title": "Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxc25mNDZEUmMwb1EtYWR1N0VkUEt3VjR5b2YtVURMY205ZHpNQ3QzNlIwZWZpYlJ3M29JWkI0ckN1S2RCMW5YTjBNYXZmWC1WQkFOczRQTlpnbGVvYm12MGNRelVHbjN3RTVSZU5FWUVGY05EVmhUNC1R?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-10T19:49:20.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-11T12:46:51.822Z",
+      "relevant": true,
+      "summary": "The NYT reports that Rubio and Vance differ on Nvidia chip policy, Iran and the future of 'America First' foreign policy.",
+      "whyItMatters": "It shows administration divisions over AI chip export policy, which shape the direction of federal AI and tech policy.",
+      "priority": "medium",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-11T12:46:51.822Z"
     },
     {
       "id": "93bda2ed7edeeece",
@@ -2191,23 +2259,6 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-26T12:47:48.421Z"
-    },
-    {
-      "id": "8dee557a7b0af1cd",
-      "title": "Pockets of opportunity await banks in virtual cards",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjUzbDNLVUFpV3FrZTNNQTZtckV5UjZYbEZIbUczTnBXSmsyZkRQd1VXNi1FTVZhT3JocWZWQ25UbWFTanZHeER2VzdLbmU3ckxGcHRLdml3dGdDX2U0M05aTGdzc2MwWTk2eHRMRVpKaWVnY1N4czJxZjFiWF84c3d1R0hVVUFtOXQ0U3JiWXZ3REZ0WEp5TGVZMnM?oc=5",
-      "source": "American Banker",
-      "paywalled": true,
-      "publishedAt": "2026-11-27T11:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-28T20:55:26.447Z",
-      "relevant": false,
-      "summary": "American Banker looks at where banks could find opportunities in virtual card payments.",
-      "whyItMatters": "It is a payments business story with no AI policy or government action angle.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-28T20:55:26.447Z"
     }
   ]
 }
