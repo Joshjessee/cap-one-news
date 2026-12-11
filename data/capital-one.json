@@ -1,13 +1,47 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-10T12:46:58.665Z",
+  "updatedAt": "2026-12-11T03:33:43.369Z",
   "briefing": [
-    "Mastercard is holding onto Capital One's cards, a sign of how the network arrangement for Capital One cards is playing out, possibly tied to the Discover acquisition; details are limited. (Payments Dive)",
-    "A Washington Post opinion piece on access to credit ('Cheap credit is no good if you can't get it') may touch on the consumer lending debate, but the available summary doesn't show how Capital One figures in it. (The Washington Post)",
-    "Politico's Morning Money newsletter mentioned Capital One in its Dec. 4 edition, though the available detail doesn't show the context; worth a quick scan for finance policy angles. (Politico)"
+    "Mastercard is reportedly holding onto Capital One's cards, which appears to concern the network arrangement for those cards and may be tied to the Discover acquisition; details are thin, so the policy team should watch for follow-up. (Payments Dive)",
+    "A Washington Post opinion piece on access to credit ('Cheap credit is no good if you can't get it') may touch on the credit market, but nothing in the available text shows how Capital One figures in it. (The Washington Post)",
+    "Politico's Morning Money newsletter on finance and economic policy included a Capital One mention on Dec. 4, but the available details don't say in what context. (Politico)"
   ],
-  "briefingUpdatedAt": "2026-12-10T00:55:45.868Z",
+  "briefingUpdatedAt": "2026-12-11T03:33:43.369Z",
   "articles": [
+    {
+      "id": "4db6b0f6fd662185",
+      "title": "Trae Young helps Wizards outlast Pacers 106-105",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaldRTjAyUVZSTlZZTm83N01xLUtVSnB1Q2NQcDNpSUIzYXEwVXJ1T0tlUFJrZDFLajRidW54YjY3aXB5Y0tlNTZ6MnZrak9WV2s1NTEwRi1WU0tzT05Mbmd5bXdxNXM5VkwtTjhQX191RzlXaE52Y2FCQ0gta0lFNzNWSEFueGI0WTZZc1oxdjdEZTZFS2VMODdsaGJTM1ZHMTdqV0RpQ0Ezdw?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-11T02:50:01.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-11T03:33:43.369Z",
+      "relevant": false,
+      "summary": "Reuters game recap: Trae Young helped the Washington Wizards beat the Indiana Pacers 106-105. The headline gives no sign of any Capital One connection beyond a possible arena naming.",
+      "whyItMatters": "This is a sports story with no evident bearing on Capital One's business or policy issues.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-11T03:33:43.369Z"
+    },
+    {
+      "id": "f6a12d9c498e16c4",
+      "title": "Photos of the week",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Yc3g3dy1XTUY4SEFQSWJNdHlPbW14YUJDLWtTT3pnNUY1RHR6aGFLRElkcnZIOVh0bC05c1BuOVhUMDN4OVB1X1J6aDdjM2lCcFB2Ulk3cUdnaGFBVTVlLTM4TWM2alU?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-10T21:34:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-11T03:33:43.369Z",
+      "relevant": false,
+      "summary": "A Reuters weekly photo roundup. The headline shows no connection to Capital One.",
+      "whyItMatters": "Nothing indicates it concerns Capital One or is relevant to policy work.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-11T03:33:43.369Z"
+    },
     {
       "id": "0e7d69042cd55663",
       "title": "Inside the $410 million pitch to spruce up Nationals Park",
