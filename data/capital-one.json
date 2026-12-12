@@ -1,12 +1,11 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-11T12:46:47.429Z",
+  "updatedAt": "2026-12-12T03:25:24.449Z",
   "briefing": [
-    "Mastercard is reportedly holding onto Capital One's cards, which appears to concern the network arrangement for those cards and may be tied to the Discover acquisition; details are thin, so the policy team should watch for follow-up. (Payments Dive)",
-    "A Washington Post opinion piece on access to credit ('Cheap credit is no good if you can't get it') may touch on the credit market, but nothing in the available text shows how Capital One figures in it. (The Washington Post)",
-    "Politico's Morning Money newsletter on finance and economic policy included a Capital One mention on Dec. 4, but the available details don't say in what context. (Politico)"
+    "Mastercard is holding onto Capital One's cards, apparently tied to the network arrangement for Capital One cards and possibly to the Discover deal; details are limited, so the policy team should watch for follow-up on how the network mix is shaping up. (Payments Dive)",
+    "A Washington Post opinion piece on access to credit, headlined 'Cheap credit is no good if you can't get it,' may touch on the consumer credit debate. Capital One's role in it is unclear from the available information, so it is low priority. (The Washington Post)"
   ],
-  "briefingUpdatedAt": "2026-12-11T03:33:43.369Z",
+  "briefingUpdatedAt": "2026-12-12T03:25:24.449Z",
   "articles": [
     {
       "id": "4db6b0f6fd662185",
@@ -848,41 +847,6 @@
       "storyId": "687f96e689fbe852",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-29T02:04:32.616Z"
-    },
-    {
-      "id": "f9968b6e80aa96bc",
-      "title": "Capitals lose to Panthers, 3-2, after allowing two late goals",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU05kTGgwREJaRi16R0ZteVM2UjJTN3FXdW91OHhxSGR1SE1Dd2dZTXc4OG5QU21qSVkxMU1EdHhoWUVGeE04ZWQxV2xQUEdEbkRjcTVELUJ0MHdXdU9DX2I1R1Z2MDJrMGc1QkRKbEdLX2FOQ1dfSFQ5Qmt4dXJ6YlN6VjJCN0UzaHJvZ0VDYnZPaUs0Zmh5Vw?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-11-28T01:32:24.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-28T02:44:47.988Z",
-      "relevant": false,
-      "summary": "Recap of an NHL game in which the Capitals lost 3-2 to the Panthers after allowing two late goals. No mention of Capital One is evident from the headline.",
-      "whyItMatters": "Sports result with no evident connection to Capital One or policy; no action needed.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-28T02:44:47.988Z"
-    },
-    {
-      "id": "14229b6a4832aff6",
-      "title": "Sam Bennett's last-minute goal lifts Panthers past Capitals",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGtZRWlWZWJPREs4NXhiU2ZycmxXWl9QZnFMU3BRaGtkaFYzakk2ME9xTTNZUnZ0RUY0b2p1VDdLZGxhVXJQQnRCNTd0R09OSmZSY0NFMVgzQUxwRHRkOGx3cU83N3pBUjQ2bnRJS1dJWS13OElWWEZhU290dFpZUDd1alhWcVN0MXpEdEQyN3IzT1lWUWpQNnVsMjFCOUtCVVlwejRJWm1KUnctaXR3?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-11-27T23:16:30.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-28T02:44:47.988Z",
-      "relevant": false,
-      "summary": "Reuters reports that Sam Bennett's last-minute goal gave the Panthers a win over the Capitals. This is the same game as the Washington Post recap.",
-      "whyItMatters": "Sports result with no evident connection to Capital One or policy; no action needed.",
-      "priority": "low",
-      "category": "Other",
-      "storyId": "f9968b6e80aa96bc",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-28T02:44:47.988Z"
     }
   ]
 }
