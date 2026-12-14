@@ -1,12 +1,14 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-14T04:23:44.741Z",
+  "updatedAt": "2026-12-14T11:13:04.952Z",
   "briefing": [
-    "A House member issued a statement following a classified hearing with Nvidia CEO Jensen Huang, a sign of continued congressional scrutiny of AI chips and the companies that make them; the summary gives no details on what was discussed. (U.S. House)",
-    "Experts are sounding the alarm about risks from AI-enabled toys ahead of the holidays, which could add to calls for consumer protection and child safety rules on AI products. (The Washington Post)",
-    "The Social Security Administration cut off some computer connections from states amid ongoing cyberattacks. The item is not directly about AI policy, but it bears on federal data security and cyber risk. (CNBC)"
+    "Trump issued NSPM-19 and ordered a federal cybersecurity review plus an accelerated push to use AI to defend against cyberattacks, as AI-fueled attacks hit states; the White House also hosts an AI security meeting with bank CEOs including Jamie Dimon and David Solomon, and is weighing a new industry-backed AI safety group. (The White House, The Washington Post, CNBC, Politico)",
+    "AI chip export controls on Nvidia chips and ASML tools were added to the defense authorization bill and were reported set to pass, but the House failing to advance the NDAA now puts them at risk; a classified House hearing with Nvidia CEO Jensen Huang took place and a Senate Nvidia hearing is set for next week. (CNBC, Bloomberg, WSJ, U.S. House)",
+    "Financial services AI angle: Reps. Waters and Pettersen urged FSOC to act on AI threats to accounts and financial stability, just as Treasury released the FSOC 2026 annual report; American Banker reports big banks are rushing to replace encryption against quantum threats with no regulatory deadline, and the SEC noticed an LTSE proposal for an AI-focused voluntary listing segment. (U.S. House, U.S. Treasury, American Banker, Federal Register)",
+    "NIST released a draft Super Intelligence Risk Management Framework 2.0, successor to AI RMF 1.0, and is seeking public comment. (NIST)",
+    "Congress is active on AI legislation: Hawley introduced a nationwide AI data center moratorium bill, Democrats proposed a bill against an AI bailout, and Slotkin and Gallego push a Joint Select Committee on AI, while Axios reports bipartisan AI safeguards were squeezed by the year-end crunch and Jeffries promised AI safety action in the next Congress's first 100 days. (The Hill, Bloomberg, The New York Times, U.S. Senate, Axios)"
   ],
-  "briefingUpdatedAt": "2026-12-14T04:23:44.741Z",
+  "briefingUpdatedAt": "2026-12-14T11:13:04.952Z",
   "articles": [
     {
       "id": "b97c5bfba8b609f9",
@@ -318,6 +320,23 @@
       "analyzedAt": "2026-12-12T03:25:27.125Z"
     },
     {
+      "id": "361407a0e8767bc2",
+      "title": "Bipartisan AI safeguards jammed by Congress",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdPeERNcTdlOXU2eGdhWVZUMmdhZWVwaGF0SlBJaEN5U3VTQm1MY0pmTTQzak50Y0VOUm9NYjVLaTBTbEpLbF9uQ2UySXFNaGtBMXNnZ0FINV8tRzBycWI0dmhXa2M2QXU5WHoxQlphYm9wTy1MMmpIbDBTbFVKRktR?oc=5",
+      "source": "Axios",
+      "paywalled": false,
+      "publishedAt": "2026-12-11T20:41:27.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-14T11:13:04.952Z",
+      "relevant": true,
+      "summary": "Axios reports that bipartisan AI safeguards were stalled or squeezed out amid Congress's end-of-year legislative crunch.",
+      "whyItMatters": "Signals that federal AI guardrail legislation is unlikely to advance soon, shaping the policy outlook.",
+      "priority": "medium",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-14T11:13:04.952Z"
+    },
+    {
       "id": "26ca36230320465c",
       "title": "ICYMI: “Support mounts for SAFE AI Act”",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVl6UWtLTkgtXzR3cldzZ2xuaVVINFhmZ2N0ZUJCVVNlV19qS0J2VGtyczdNTHc3YzMzN1JuSzd5aEtzQlFMZEY1WkZBLTROdnRMZ1Ric0RodFZISnZXeFF6ZU9icXhGQnZ4N21wS3M5MHNwYmx6bWpGVjQ3YUdPVXRyUEx5RVdUZUxWY053?oc=5",
@@ -333,6 +352,23 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-13T05:13:43.783Z"
+    },
+    {
+      "id": "5c239b5a3a95191d",
+      "title": "'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTldTdnJkS1lfREhFOVhwaTV1cjJEbERsX29EMlc4X2JRSTlOY2VvM2gwZmtUUVlvNmR3SjdBQjQwaVFwb2JlYmN1eGh5QUhCS2FJMVliYU1KaFdpR3FFVWgwcV8yT0o0WGlmWUEzYkRudG9nRS02Z1hQbGRSenhidWY5czJwWXRCVGFhMUlyVmMzRWFMYUZXTXNPOGVsd0U5VEI3UDUyNXhNMFNSWkhsS1N5TXZ2Zw?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-11T19:58:07.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-14T11:13:04.952Z",
+      "relevant": false,
+      "summary": "An effort to make daylight saving time permanent is slowing passage of the government funding bill.",
+      "whyItMatters": "No AI policy angle; only affects funding bill timing.",
+      "priority": "low",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-14T11:13:04.952Z"
     },
     {
       "id": "050992174c0f3c6c",
@@ -384,6 +420,23 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-12T03:25:27.125Z"
+    },
+    {
+      "id": "4b7fc44230ab285c",
+      "title": "Senate Clears Spending Bill, Averting a Shutdown",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0dxWndfOEpSa3I2UmdTN20zcm1BVWlzeDVPYklrcGcwVlZvQUR5R21WaDBybDJDNGZqZG1BVmNFSnlsWVE1UGFuZXVDSnhiSFA3OWhTWEFGWFBPQWhia2lSeS04amxBTFZvSGNMaThzaFNnSkpOcHBHTWg1RHNyT2JJN2ZHSHNBcl9SZGFZZFRUMmNsTGd2UUhveXl0dw?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-11T18:29:38.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-14T11:13:04.952Z",
+      "relevant": false,
+      "summary": "The Senate passed a spending bill, averting a government shutdown.",
+      "whyItMatters": "Funding news with no evident AI policy content from the headline alone.",
+      "priority": "low",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-14T11:13:04.952Z"
     },
     {
       "id": "ee5c8e09bdd0e6f4",
@@ -505,6 +558,24 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-12T03:25:27.125Z"
+    },
+    {
+      "id": "adb2361ce8df4da0",
+      "title": "CNBC Exclusive: Excerpts: Microsoft Founder & Former CEO Bill Gates Speaks with CNBC’s Andrew Ross Sorkin on “Squawk Box” Today",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZElhR1o0MGpDdXRVdU55TTJoekFla0FHOXZFMmNmbGFPbkZROTBEVnhfVlk0ODNuY0JBbzlCZGIxRENaZFNLUFpzWUhMT2xsU3YxcEQ5bllQaW9xTWc2SU9OOVljdXpwZ2N5S0xJNGt2MnBLNmFKcElVTVNLaG5OMlY0YTNYQ1JJUWdGbUd3NVRPSmYwYkdKZUtORlFzNU1UZFpXbXhNbGliR09ScUJ4bGtBODgyOVAwLVZIdlBLdXF0MU10enM3SlBfbEVWOTFGdHRvRGFXcnplMFhzSkJTQkNGdjJLYWlHZ0hNSEhn0gHzAUFVX3lxTE1QbExXR0xrX2p2aDZvb2t2S2FQdkp4RUxhMG45V2hIM0E0bDl6QUpkTnJMdDNrY19vOFJQeW50emRZNThhN0Y4UW9ROHlibEZwSk54RlRpSjZJYjROaWppdHNXZmNta3lmWUYxUlc3NHpNNi1aZ3pxWGszblgxbHhNZ0doNjdwWUhvdXZiTTJpb0N4c2FsY3RQTGhxY3dpbVlWQ0haaFZDTUhGN3hlcDNtQW9FbXYtRHUxVlZLemtZMTFsaUo2YldGV0lfLTVTckxMTEQzeWdhRXhwVzZaaXZLeXZlWkliUGtJd09qM0U3VUhDaw?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-12-11T14:18:30.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-14T11:13:04.952Z",
+      "relevant": true,
+      "summary": "CNBC published excerpts of Bill Gates's Squawk Box interview, in which he discussed AI and cyberattacks.",
+      "whyItMatters": "Commentary on AI-driven cyber risk, loosely related to policy; covers the same interview as the earlier CNBC piece.",
+      "priority": "low",
+      "category": "Other",
+      "storyId": "439f989c33796279",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-14T11:13:04.952Z"
     },
     {
       "id": "439f989c33796279",
@@ -2652,23 +2723,6 @@
       "category": "Treasury",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-28T20:55:26.447Z"
-    },
-    {
-      "id": "3e0a6d55b3117133",
-      "title": "Opinion | You May Not Know It, but You Are Financing the A.I. Boom",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFabTBBRHhfYk9TSTZORnRnakdFT3g0eWNKMWhtTzJUSGNtQ1lPekp1QWZSTnBTYVJhM2hpQmlvTXFsT2F5TGM2ZWh6SzJxREZicE15WFZ6Q1ZpRTBpdks3VHYtX0FCRGtqT2d5SEZfTzR4cVBJUWh1MTlXbXRuc3VsVWFKZFhKejk2akphV1U?oc=5",
-      "source": "The New York Times",
-      "paywalled": true,
-      "publishedAt": "2026-11-30T10:01:51.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-30T23:26:50.575Z",
-      "relevant": true,
-      "summary": "A NYT opinion piece argues that ordinary people are indirectly financing the AI boom, likely through investments and financial channels.",
-      "whyItMatters": "It is general commentary, but it touches on financial-system exposure to AI.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-30T23:26:50.575Z"
     }
   ]
 }

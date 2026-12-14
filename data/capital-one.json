@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-14T04:23:41.919Z",
+  "updatedAt": "2026-12-14T11:13:01.657Z",
   "briefing": [
     "Mastercard is reportedly holding onto Capital One's card business, a development tied to the network arrangements for Capital One cards and the Discover deal, which bears on network strategy and competition questions. (Payments Dive)",
     "Capital One has acquired Outfit Labs, per Axios' fintech newsletter, which also covered Plaid's IPO plans and Norwest's Karta funding round. (Axios)",
@@ -8,6 +8,23 @@
   ],
   "briefingUpdatedAt": "2026-12-14T04:23:41.919Z",
   "articles": [
+    {
+      "id": "09d751f679b1aa6b",
+      "title": "Russia hit 4 vessels in Black Sea used for Ukraine military needs, defence ministry says",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHFreUt4dkljZFFfN1ZNaElWOWhOZkg4ampURU9ueTZrMlMyS3JvNG1HUjRMZ3dTWHBYUW9OMXFQT1JVMU5yTmd1R001cEhVTF8zZVZGdjlFT2FJS1EtclNOZEdMdFpVNkwzcEl6N05yLXZxdTRsV3QzZ2Z6RmpsdGczY1ZnNnA3bTdCWjVTelMwZlJUbW5jRFFTbWktUGVjcVdNRE50Y0tKcUc3NW1jUnBxWFlJVG1PRW0yWmQ2aw?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-14T06:21:05.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-14T11:13:01.657Z",
+      "relevant": false,
+      "summary": "Reuters reports Russia's defence ministry says it struck four vessels in the Black Sea that it claims were used for Ukraine's military needs. The headline gives no indication of any connection to Capital One.",
+      "whyItMatters": "Unrelated to Capital One or its policy interests, so no action is needed.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-14T11:13:01.657Z"
+    },
     {
       "id": "0d8205f72b95a794",
       "title": "Wizards can’t finish the job in loss to Hornets",
