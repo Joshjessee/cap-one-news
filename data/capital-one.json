@@ -1,12 +1,12 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-13T05:13:15.200Z",
+  "updatedAt": "2026-12-14T04:23:41.919Z",
   "briefing": [
-    "Capital One has acquired Outfit Labs, per Axios' fintech newsletter, which also covered Plaid's IPO plans and Norwest's Karta round. (Axios)",
-    "Mastercard is reportedly holding onto Capital One's cards, a sign of how the card network arrangement is playing out in the wake of the Discover acquisition; details are limited, so check the full report. (Payments Dive)",
-    "Capital One may appear in CNBC's December roundup of best business savings accounts, a low-priority mention of its small business deposit products. (CNBC)"
+    "Mastercard is reportedly holding onto Capital One's card business, a development tied to the network arrangements for Capital One cards and the Discover deal, which bears on network strategy and competition questions. (Payments Dive)",
+    "Capital One has acquired Outfit Labs, per Axios' fintech newsletter, which also covered Plaid's IPO plans and Norwest's Karta funding round. (Axios)",
+    "Capital One appears among providers in CNBC's December roundup of the best business savings accounts, a passing mention with no policy implications. (CNBC)"
   ],
-  "briefingUpdatedAt": "2026-12-13T05:13:15.200Z",
+  "briefingUpdatedAt": "2026-12-14T04:23:41.919Z",
   "articles": [
     {
       "id": "0d8205f72b95a794",
@@ -1581,23 +1581,6 @@
       "category": "Regulation & Policy",
       "analysisVersion": 2,
       "analyzedAt": "2026-11-30T23:26:43.479Z"
-    },
-    {
-      "id": "72b057ee2be0abfe",
-      "title": "Wizards fire coach Brian Keefe after lackluster start to promising season",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUtsZTRLQzh5MjlrMGpDVkxPQjZxU1U0ZzlOLVZrbnlhRWEwWWdEQXM1RmJKN0FPQ1JHdFA3eDAxdXdOSzE2VXY2OWhhWDg4N01LRTNMeE1JcHdPcTJqVVVtUm5DZndBc3RNVWw5SFdvMW1QQk9qSklrMjA5cEdMTXRaendER3JKZWtpcGx4Zmt4a3JKSzJaQWY5MFl2U0l6Tml0VjRTdjlIYllJYnExTVZfMXhPYjZ0MFNhbA?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-11-29T13:28:20.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-29T21:17:55.224Z",
-      "relevant": false,
-      "summary": "The Washington Post reports the Wizards fired coach Brian Keefe after a weak start to the season. The headline does not mention Capital One; any link is likely just the Capital One Arena venue name.",
-      "whyItMatters": "This is a sports story with no evident connection to Capital One's business or policy issues.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-29T21:17:55.224Z"
     }
   ]
 }
