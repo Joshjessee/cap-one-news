@@ -1,13 +1,46 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-14T11:13:01.657Z",
+  "updatedAt": "2026-12-15T07:42:59.665Z",
   "briefing": [
-    "Mastercard is reportedly holding onto Capital One's card business, a development tied to the network arrangements for Capital One cards and the Discover deal, which bears on network strategy and competition questions. (Payments Dive)",
-    "Capital One has acquired Outfit Labs, per Axios' fintech newsletter, which also covered Plaid's IPO plans and Norwest's Karta funding round. (Axios)",
-    "Capital One appears among providers in CNBC's December roundup of the best business savings accounts, a passing mention with no policy implications. (CNBC)"
+    "Capital One has acquired Outfit Labs, according to Axios's fintech newsletter, which also covered Plaid's IPO ambitions and funding news. The item is routine deal news with no regulatory angle reported yet. (Axios)",
+    "Capital One may appear among the providers in CNBC's December 2026 roundup of the best business savings accounts. This is a passing mention with no policy implications. (CNBC)"
   ],
-  "briefingUpdatedAt": "2026-12-14T04:23:41.919Z",
+  "briefingUpdatedAt": "2026-12-15T07:42:59.665Z",
   "articles": [
+    {
+      "id": "fe993cb0a7fb39eb",
+      "title": "Trump drops Jamie Dimon from JPMorgan suit, accuses bank of defamation",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFd5Zzdhalp1WTNnaUtJQWlyc2s5dlkwOVhlUUl1UnM5UXdfbnVGM3B6YW92dV8xVHJ1aFgzWlVEd1VNeENNLWowYmJCSzVpZHBEWFpKLWoyUDQzajVPb2FuT1lYT2NucmEyX0Z0Y0FBVWlXTHEwYnFlc0pUN29IY2luVXBDay1IUlBSVnRIYUhXMEpKY3ZmXzJ3ekFkd0ZjZmtpRFJucFoxbTVOZ1hlZ3BTMzVSdXhseHc?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-14T19:00:01.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-15T07:42:59.665Z",
+      "relevant": false,
+      "summary": "Trump dropped Jamie Dimon as a defendant in his suit against JPMorgan and accused the bank of defamation. The headline does not mention Capital One.",
+      "whyItMatters": "The story is about JPMorgan, not Capital One, so it is likely outside this team's scope unless debanking policy is a focus.",
+      "priority": "low",
+      "category": "Legal",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-15T07:42:59.665Z"
+    },
+    {
+      "id": "f8cba538540f5b2e",
+      "title": "New data reveals car buyers in favor of stronger identity verification",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNG1EUl9raXVPaFlnejZYT2c5cnhZQVlkNVZRUFBwVlRCUFEyTHk0clNhcTU1SjV4UkhxNjllYWpTa3dYMEJWYWNOVko2a0hCOGZIZENKbzZveG5LSTlhcEp0X0lYUzdZTnItWm5jUjlsRkpuQkNXV2tydWFJcEFZNVhHb3VuR29yS3VNTzlobVhpajJpcHpJSk9fRGlyUzAtNUhMVA?oc=5",
+      "source": "Axios",
+      "paywalled": false,
+      "publishedAt": "2026-12-14T17:40:24.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-15T07:42:59.665Z",
+      "relevant": false,
+      "summary": "New data shows car buyers favor stronger identity verification during vehicle purchases. The headline does not mention Capital One.",
+      "whyItMatters": "No evident Capital One connection from the headline, so it likely needn't be read.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-15T07:42:59.665Z"
+    },
     {
       "id": "09d751f679b1aa6b",
       "title": "Russia hit 4 vessels in Black Sea used for Ukraine military needs, defence ministry says",
@@ -1564,40 +1597,6 @@
       "category": "Regulation & Policy",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-02T08:00:57.017Z"
-    },
-    {
-      "id": "e8a710dae41e94f8",
-      "title": "$410 million for Nats ballpark redo would be D.C.’s latest pro sports push",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS19qUHY3VXFWM1BqSEF6RnRLTVBRcnNIa0tKTlp2UzZhSElzalNVV055QVZiRmhQa2hrZXg5U3NBZ1QwQkZqbzNZYk9tS08xTjU2cl9WSnZEQjgtWkIxd1pjSUpCMDhzVlI1Z1JRTnVGU20wNkc5SjNBUFRBZlhSaEY5ZmczY29BZDczVUdnTXZPaHNvaFBfZkFmaGc2bGo5ZGVCbWozbnhvUQ?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-11-30T19:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-30T23:26:43.479Z",
-      "relevant": false,
-      "summary": "The Washington Post reports on a proposed $410 million public investment to renovate the Nationals' ballpark, framed as D.C.'s latest push to fund pro sports facilities. The headline gives no sign that Capital One is involved.",
-      "whyItMatters": "Nothing in the headline connects this to Capital One, so the team can likely skip it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-30T23:26:43.479Z"
-    },
-    {
-      "id": "5b257cb73bd45e42",
-      "title": "A showdown over the ‘Wild West’ of Wall Street",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVBoajlDTlpYOWRlTmFhb3RROFRncG9sd2tXa05TQmJFak9LemNMTGExU2Y4bkpNLVpnWVVqN1JhVzJ4ejB6MmtQSUhZODNkWGRoOE9tWFhOU1B2Ukp6THpaTm5pNzRKbW1icm84eVk5SGFXemp6ZmxZQ3ladm1qYkprOWE4R3VsRHBoS3prWXE1NjlxakVpcmdMZjRPem5JNUp1RUVKM3ZlT2pCSld6eDAzNlFHZw?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-11-30T13:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-11-30T23:26:43.479Z",
-      "relevant": false,
-      "summary": "Politico reports on a showdown over what it calls the 'Wild West' of Wall Street, evidently about a regulatory or policy fight over financial markets. The headline does not mention Capital One.",
-      "whyItMatters": "No evident Capital One connection from the headline alone, so it is not clearly relevant to this team.",
-      "priority": "low",
-      "category": "Regulation & Policy",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-11-30T23:26:43.479Z"
     }
   ]
 }
