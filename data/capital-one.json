@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-16T04:46:37.733Z",
+  "updatedAt": "2026-12-16T11:12:56.775Z",
   "briefing": [
     "Capital One acquired Outfit Labs, according to Axios' fintech newsletter, which also covered Plaid's IPO ambitions and Norwest's Karta funding round. (Axios)",
     "Politico's Executive Insights feature spotlights Capital One's Sanjiv Yajnik in what appears to be a sponsored or interview-style piece with a company executive. (Politico)",
@@ -1631,23 +1631,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-03T12:38:59.694Z"
-    },
-    {
-      "id": "baed3bc49cdf0ea8",
-      "title": "Cole Hutson boosts Capitals to their first shutout win of the season",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbHpia1N0bGlxUEt1Qy1wSWtJbjJxWUhmb3RIbFZoQXF5QlRfcjViYWZJNjlwZ0Y1NWNPZ19aT0JxOGJZaGVnREMwMFduakVSNUJfLTVZdzlDeTB4OU1vMVUzZ0RhVk9WcHMyQ3RKMGdJMkpqQWZfSGVfTktrZGxtZW9zRklQRll1eWh1ajl2ZFZldkZJT3V4QS02cnhsb2tGdkI3RkVDRVUxSUNL?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-02T06:40:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-02T08:00:57.017Z",
-      "relevant": false,
-      "summary": "Recap of a Washington Capitals hockey game in which Cole Hutson helped deliver the team's first shutout win of the season. No Capital One connection is evident beyond possibly the arena name.",
-      "whyItMatters": "Sports story with no apparent bearing on Capital One's business or policy issues.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-02T08:00:57.017Z"
     }
   ]
 }

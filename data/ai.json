@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-16T04:46:48.626Z",
+  "updatedAt": "2026-12-16T11:12:57.186Z",
   "briefing": [
     "Senate Republican Josh Hawley introduced legislation to bar exports of AI chips and AI technology to China and restrict investment in Chinese AI firms. (The Hill, U.S. Senate)",
     "Punchbowl reports the House is lining up AI legislation for January, a key marker for the policy team. Separately, top bipartisan lawmakers said a proposed AI panel is unnecessary and would cost 'valuable time'. (Punchbowl News, The Hill)",
@@ -10,6 +10,40 @@
   ],
   "briefingUpdatedAt": "2026-12-16T04:46:48.626Z",
   "articles": [
+    {
+      "id": "d89bbd9a2013e0b8",
+      "title": "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+      "source": "The Wall Street Journal",
+      "paywalled": true,
+      "publishedAt": "2026-12-16T10:07:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-16T11:12:57.186Z",
+      "relevant": false,
+      "summary": "Market report on U.S. Treasury and eurozone bond yields after soft eurozone PMI data.",
+      "whyItMatters": "Bond market moves with no AI policy angle, so the team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-16T11:12:57.186Z"
+    },
+    {
+      "id": "0e9e215fa128fbbf",
+      "title": "The OC’s new Democratic state senator",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZkZjUDRlV2R2QXpvWGp5bXNTUGRTVkFWWlJsOHFxa0RRV1ZtSWJNaDRURWh0Zi1od2NYQ2pKVmhfWnFGN2pNckhBZDZXMWNIRl9PeTB4WEdKU19Ucm1jUDdKSHJFVzNobjdJVWxNWExTQ0RXN3E4RFdXa2ZzTHNCSW5Xd3hYMkxnUUdKZk1OQVB6bmllc2tqN2FRUkpBQmFjUXZXcUQwWnU5cXQzNVRkVWdpaw?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-15T21:19:14.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-16T11:12:57.186Z",
+      "relevant": false,
+      "summary": "Politico profile of a new Democratic state senator in Orange County, California.",
+      "whyItMatters": "Local politics with no evident AI policy connection.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-16T11:12:57.186Z"
+    },
     {
       "id": "6b5efe254e6db276",
       "title": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
@@ -2755,23 +2789,6 @@
       "category": "Financial Regulators",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-04T08:39:13.220Z"
-    },
-    {
-      "id": "cb24d9cc7bc2439f",
-      "title": "Commerce secretary will testify after GOP senators threatened to subpoena him",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVNIRFlsU0I5TkNJUVFJa1ZQUGgxeENybnJMXzNXWEVRUTBDM1AzejJLU3Y3Q2FjWE5rMXBYQUtfX3VVNmQxZlhLam1TSDJGeE1WdGlQeGx2aHZabTlQY0VRUE1LTXZmMl9ZbFZ3OEhjbjhnNVc1VldLNXVJaUVqczhFSEpfMnp2c2ZRNUd4bkpEMnZkQVE3NkZxRGtNOW8y?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-02T06:48:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-03T12:39:08.941Z",
-      "relevant": true,
-      "summary": "The Commerce secretary will testify after GOP senators threatened to subpoena him; the headline does not say the topic.",
-      "whyItMatters": "Commerce oversees AI policy, but the AI link is unclear from the headline.",
-      "priority": "medium",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-03T12:39:08.941Z"
     }
   ]
 }
