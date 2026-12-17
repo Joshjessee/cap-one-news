@@ -1,12 +1,30 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-17T11:12:52.623Z",
+  "updatedAt": "2026-12-17T16:38:41.690Z",
   "briefing": [
-    "Pirro publicly criticized JPMorgan Chase and Capital One for debanking President Trump and conservatives, but said no federal laws were broken, which signals no enforcement action is likely from her office on this issue. (CNBC, Politico)",
-    "Politico's Executive Insights series featured Capital One's Sanjiv Yajnik in an interview-style piece, giving the company a platform with Washington policy audiences. (Politico)"
+    "US Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One for allegedly debanking President Trump and conservatives, but said the banks broke no federal law. (CNBC, Politico)",
+    "Politico's Executive Insights series featured Capital One's Sanjiv Yajnik in what appears to be a sponsored or interview-style piece. (Politico)",
+    "The Washington Post ran a piece on WorkL's 2026 Best Places to Work awards; Capital One's involvement is unclear but it may be among the honorees. (The Washington Post)"
   ],
-  "briefingUpdatedAt": "2026-12-16T19:56:32.297Z",
+  "briefingUpdatedAt": "2026-12-17T16:38:41.690Z",
   "articles": [
+    {
+      "id": "0065c49d15cc4453",
+      "title": "The 45 best things to do in D.C. this weekend and next week",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUJDRkppZjRRN2NTM0U2VjVNMG9WaW5qRTljQW02SXU1NDNBVnI2OHBCdVExS0JsRGxDWWM2OFZzX3YwZVlKX1c0Q1RuYTMwdU1JRklQZU51YkVUa2hpZ1UzUFhYdkljcjFORXVxUUpxSWlLd2lUTkFUNnBQUzgwZ0NDWFNNbTZqZ2RWaXVIMy1pNV90Q0lGUWhZUQ?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-17T16:01:27.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-17T16:38:41.690Z",
+      "relevant": false,
+      "summary": "A weekend events roundup for Washington, D.C. Capital One likely appears only as a venue name (e.g., Capital One Arena), not as a subject of the story.",
+      "whyItMatters": "No policy or company-related news for Capital One.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-17T16:38:41.690Z"
+    },
     {
       "id": "f569f33ff54c1d6d",
       "title": "Kayvaun Mulready scores career-high 31, Georgetown tops Sacred Heart",
@@ -23,6 +41,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T11:12:52.623Z"
+    },
+    {
+      "id": "d826621e5656cd47",
+      "title": "Celebrating WorkL’s 2026 Best Places to Work",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUU1yNmVld3NjQ1hTMng0dmw2SFBIVlhOb1JGSDBYYTJTcXlyVGZaSlQ4engzSUUtNEp4ZExsVDViNll4c1k2N0paM2M0Rm5CbFEyTG5rZXplTlcwSzJCelZ1ejFUMmdNaWZKRkpFS0IyVm5seDJqNm41MENqYmo5RU1oT19oVTFNUWF3T0MxTC1xd2RVcVlvZVNUbw?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-16T20:58:18.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-17T16:38:41.690Z",
+      "relevant": true,
+      "summary": "Washington Post piece celebrating WorkL's 2026 Best Places to Work awards. The headline does not say how Capital One is involved, though it may be among the honorees.",
+      "whyItMatters": "Possible employer-brand recognition, but it is routine and has no policy significance.",
+      "priority": "low",
+      "category": "Leadership & People",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-17T16:38:41.690Z"
     },
     {
       "id": "5e88e98c9f36b0bc",
@@ -1660,23 +1695,6 @@
       "relevant": false,
       "summary": "Hockey news saying New Jersey Devils forward Jesper Bratt will miss the game against the Senators and the rest of the road trip. Nothing in the headline connects it to Capital One beyond a possible arena name.",
       "whyItMatters": "Sports injury report with no evident link to Capital One or policy.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T08:39:08.636Z"
-    },
-    {
-      "id": "8bb2cd0a5b57f13a",
-      "title": "Jensen’s judgment day in the Senate",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjJDSkIwaVBCeW9uUDVBU2lyTi0zbmdMcXFhVjYwUHozZnZfemswQUoyMFVBSlZxTzZXeFlSWGJIdWtpOWRkalhFRHhLbTA1WTh4bU9iQ2ZPMWtlNTFqUTlxeURjbjVjM3RMM0R2VjAxcHVJb0pBX1VUbUJzTUtCT0pudzdibkQzbjFkZG1XSGV1a0VfSkhIRVUySXdGNEtBMWxkMEVVc0s?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-03T13:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-04T08:39:08.636Z",
-      "relevant": false,
-      "summary": "Politico piece titled \"Jensen's judgment day in the Senate,\" apparently about a Senate hearing or confirmation involving someone named Jensen. The headline gives no indication that Capital One is a subject.",
-      "whyItMatters": "No evident Capital One connection from the headline; likely not needed unless the full text mentions the company.",
       "priority": "low",
       "category": "Other",
       "analysisVersion": 2,
