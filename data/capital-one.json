@@ -1,13 +1,47 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-17T16:38:41.690Z",
+  "updatedAt": "2026-12-17T22:08:50.606Z",
   "briefing": [
-    "US Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One for allegedly debanking President Trump and conservatives, but said the banks broke no federal law. (CNBC, Politico)",
-    "Politico's Executive Insights series featured Capital One's Sanjiv Yajnik in what appears to be a sponsored or interview-style piece. (Politico)",
-    "The Washington Post ran a piece on WorkL's 2026 Best Places to Work awards; Capital One's involvement is unclear but it may be among the honorees. (The Washington Post)"
+    "U.S. Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One over alleged 'debanking' of Trump and conservatives, but said the banks broke no federal law. The remarks put Capital One in the center of the ongoing political debate over debanking. (CNBC, Politico, The Hill)",
+    "Capital One may be among the honorees in WorkL's 2026 Best Places to Work awards, though the piece does not make its role clear; this is low priority. (The Washington Post)"
   ],
-  "briefingUpdatedAt": "2026-12-17T16:38:41.690Z",
+  "briefingUpdatedAt": "2026-12-17T22:08:50.606Z",
   "articles": [
+    {
+      "id": "f9945b2899bb9642",
+      "title": "Physical Intelligence hits $20.6b, Morgan Stanley's Colovere deal, and Bayer's chinese biotech deal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0x0bHZObHZLLWNFOFhPdWhpQmtsZDFROU1IRjhZRlZ6bjA0dkl6SUd2Z29LdVR5T1pqOTBOaVJUVHpGMXZWQzVtMC1CVWtWVk8tcVJ2ZTNnOURjU3M3VlVhUWdrWXg0dWVySVJ5ZGI3ckNwVUdLSzRDdnFhUlNhMnJWa0pIX3B5b2pHZFhxN3BEVDdBX1E?oc=5",
+      "source": "Axios",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T20:38:56.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-17T22:08:50.606Z",
+      "relevant": false,
+      "summary": "Axios deals roundup covering Physical Intelligence's $20.6b valuation, Morgan Stanley's Colovere deal, and Bayer's Chinese biotech deal. No evident Capital One connection from the headline.",
+      "whyItMatters": "Nothing indicates Capital One is a subject of this story, so the policy team can skip it.",
+      "priority": "low",
+      "category": "Business & Earnings",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-17T22:08:50.606Z"
+    },
+    {
+      "id": "bdde247e1e080858",
+      "title": "Pirro slams alleged ‘debanking’ over politics, religion",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRHljMWpMWDlWM2g0bUM0Y19udUVfM3dzWHNyRUZmWUpIXy1hZ2VWM1habnh3dkhPN2t1aXV6NmVwOURNWEE1UHVENnNuamV1aEVpT24tX1VqU3d6TksyNjE3bUxZOWZobXZVQjJOTnk2SlZoUkQyRHJaRDFvYmQ5QVRPaUNWS3N3V0xqb1gxT3lfOE51OGYwM1BodlYtUdIBowFBVV95cUxOV1RDOElORmRRVkF4TlJzYllYNDh2eGhuZVNWZUphZEVPdjJRUTVoY0Jsd09YNWNGbno1bTFLMzZUTnRya1RGbXpJeEVtMzlwR3ZtTDg4S2NJYno0YlJEVTg2bGJNUGFpZENDb2psQkVJZjNvSVljWmlHUDlwNy1WOWE4cmUzcWRYVDduU29kakJ4bFVwZHlxSDhyTjA1czVlaHRJ?oc=5",
+      "source": "The Hill",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T18:51:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-17T22:08:50.606Z",
+      "relevant": true,
+      "summary": "The Hill reports that Pirro criticized alleged 'debanking' of people over politics and religion. This appears to be the same event covered by CNBC and Politico, in which banks including Capital One were named.",
+      "whyItMatters": "A federal prosecutor publicly criticizing banks over debanking is a regulatory and reputational issue for Capital One.",
+      "priority": "high",
+      "category": "Regulation & Policy",
+      "storyId": "a7ed420495eec5d5",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-17T22:08:50.606Z"
+    },
     {
       "id": "0065c49d15cc4453",
       "title": "The 45 best things to do in D.C. this weekend and next week",
@@ -212,6 +246,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-16T04:46:37.733Z"
+    },
+    {
+      "id": "cc921c15ad3b2080",
+      "title": "11 valuable credit card welcome bonuses ending soon: Earn $1,000+ in travel with the top offers",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95dWtKTHNHMzhDNXo1NkdXLThfWlZfVjJJWTdpMms5MjZVN1hHZ2dydGhIMEdmYnV6TnZmOElXZTc1VjNUSE9xclZpNndtTlFfdndzQ0ktNHJFQ29PUVM0RmZEel95R1I5Tk9JeGMyRWZwTWxrbl9N0gF8QVVfeXFMT09ZaklCTmlNUDlkTHZqcmpyRFZqM21CaHdoR1FnenBrUGx2aVlMdnQxcExkNEFvVkxHRjA2dTVsc3JTMlk1VVpDa2Z5QnNMZHBNNjVVcjNpbHlHRDlQWFJvQUNGV2M1eXdIdDlpbXlFTk90TjFYN1FjcEpmRw?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-17T22:08:50.606Z",
+      "relevant": true,
+      "summary": "CNBC roundup of credit card welcome bonuses that are ending soon, likely including Capital One cards among others.",
+      "whyItMatters": "Only a consumer-product roundup, so it is of minimal policy interest.",
+      "priority": "low",
+      "category": "Products & Technology",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-17T22:08:50.606Z"
     },
     {
       "id": "fe993cb0a7fb39eb",
@@ -1682,23 +1733,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-07T02:36:59.509Z"
-    },
-    {
-      "id": "99b4411fbb1a65ba",
-      "title": "Devils' Jesper Bratt out vs. Senators, rest of road trip",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZmZxMzZXQWdWODNPQnY0Sjg5SmJGV0pMRWpTR0FMaS1BZmhxVVoyTnZTczZOQkZKUXNMWjBUV3NLWG52VDNhYkh1T09PbW90d3FDOGRWN0d3OF90QXkxRXlSS2swbXQwbzZ5Z0NjOGNIay1YbFFaNFhsZnBfemR6Q29tT0d5d2ZZVWd5TVk5ZjAzWkRFMTVrVFFXRzBlUTQ?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-03T19:33:47.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-04T08:39:08.636Z",
-      "relevant": false,
-      "summary": "Hockey news saying New Jersey Devils forward Jesper Bratt will miss the game against the Senators and the rest of the road trip. Nothing in the headline connects it to Capital One beyond a possible arena name.",
-      "whyItMatters": "Sports injury report with no evident link to Capital One or policy.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T08:39:08.636Z"
     }
   ]
 }
