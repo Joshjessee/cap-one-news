@@ -1,12 +1,29 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-17T01:26:17.215Z",
+  "updatedAt": "2026-12-17T11:12:52.623Z",
   "briefing": [
     "Pirro publicly criticized JPMorgan Chase and Capital One for debanking President Trump and conservatives, but said no federal laws were broken, which signals no enforcement action is likely from her office on this issue. (CNBC, Politico)",
     "Politico's Executive Insights series featured Capital One's Sanjiv Yajnik in an interview-style piece, giving the company a platform with Washington policy audiences. (Politico)"
   ],
   "briefingUpdatedAt": "2026-12-16T19:56:32.297Z",
   "articles": [
+    {
+      "id": "f569f33ff54c1d6d",
+      "title": "Kayvaun Mulready scores career-high 31, Georgetown tops Sacred Heart",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWtoek5BaHhValJmSjJfT1dNOUpyRmFfX3BzakRGam8xTEY2aldNanBXRDYydnlLX21ySGxVMk1aNk83QTJmaW1rY09oLWFCUzdGbWVqUGJBY3d2T1dOVVBiMEU1S055OU1VX005Y2QwVFJYRG0yOW5HYlYxU2RMMklETnh0SmxoUDNYdkJYMTZMRld5cGFSNm14LXg3MEU2UnRVb3JmZ0hrSFhmcmVUVXpreUo4R0hYOGUzOWxUWmdZckhx?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-17T02:08:33.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-17T11:12:52.623Z",
+      "relevant": false,
+      "summary": "Game recap of a Georgetown vs. Sacred Heart college basketball game in which Kayvaun Mulready scored a career-high 31 points. Nothing in the headline connects it to Capital One.",
+      "whyItMatters": "No evident connection to Capital One; likely a venue-name mention (e.g., Capital One Arena) and not relevant to policy work.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-17T11:12:52.623Z"
+    },
     {
       "id": "5e88e98c9f36b0bc",
       "title": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
