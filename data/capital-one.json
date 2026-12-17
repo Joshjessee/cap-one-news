@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-16T19:56:32.297Z",
+  "updatedAt": "2026-12-17T01:26:17.215Z",
   "briefing": [
     "Pirro publicly criticized JPMorgan Chase and Capital One for debanking President Trump and conservatives, but said no federal laws were broken, which signals no enforcement action is likely from her office on this issue. (CNBC, Politico)",
     "Politico's Executive Insights series featured Capital One's Sanjiv Yajnik in an interview-style piece, giving the company a platform with Washington policy audiences. (Politico)"
@@ -1664,23 +1664,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-04T08:39:08.636Z"
-    },
-    {
-      "id": "91be0c6a8f882eff",
-      "title": "Dan Sundheim's hedge fund D1 defies AI selloff, up 26.3% on the year",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkduS0F0bkJ4YU9COXM1b1JYeHRkWDlvVTlWWnEzM3pobVdPTUlPeDdQaHhvNlhHTW1TcHZlNHIxRW1mUXcxWTJWdkxRVGd3VDU5U3JsLUprRHVPbEp2ODJsSWE5S2xDUzRpVWNJcjk1VEFJbHFTaTUzVHlBSHNkUDNxRXplUmU4NEVOWk1CX1VVeWd6S2czVkxfcUd4Vk9rYVh4NnFoV3pVWjFHMVpZ?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-02T23:43:26.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-03T12:38:59.694Z",
-      "relevant": false,
-      "summary": "Reuters reports Dan Sundheim's hedge fund D1 is up 26.3% this year despite an AI-related market selloff.",
-      "whyItMatters": "No evident Capital One connection from the headline; not relevant to the policy team.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-03T12:38:59.694Z"
     }
   ]
 }
