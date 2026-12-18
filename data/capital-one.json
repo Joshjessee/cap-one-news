@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-18T16:16:53.135Z",
+  "updatedAt": "2026-12-18T20:37:57.407Z",
   "briefing": [
     "Acting on a DOJ review led by Pirro, officials criticized JPMorgan Chase and Capital One for allegedly debanking Trump and other conservatives over politics and religion, but said the banks broke no federal law. (CNBC, Politico, The Hill, Banking Dive)",
     "Banking Dive describes the DOJ report as a broader rebuke of JPMorgan and other large banks, a sign that scrutiny of debanking practices continues even without a finding of legal violations. (Banking Dive)",
@@ -8,6 +8,23 @@
   ],
   "briefingUpdatedAt": "2026-12-18T01:30:55.188Z",
   "articles": [
+    {
+      "id": "438d1f43812f1bbf",
+      "title": "Trade Tracker: Bryn Talkington Sells Capital One",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVRmQU40R01meVJIZ210SnVFX0dQU1VheUhIWm9LRjlVeVJ4QW80ZWQwWmFEMHViZGx4LUNjaUpRU2dMUVZpdTc4MV94WEV4YU5NelBYY1psSGxnWGU4RkRxU181UXF5eE03TXhTaW9EUXlFTHR1TmxiOGNieTdhXzR4Wk5HMFRPZGRHMWNSd0JSUG5s?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-12-18T17:12:34.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T20:37:57.407Z",
+      "relevant": true,
+      "summary": "A CNBC Trade Tracker item says investor Bryn Talkington sold her position in Capital One stock.",
+      "whyItMatters": "It is a routine market note about an individual investor's trade, with little policy relevance.",
+      "priority": "low",
+      "category": "Business & Earnings",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T20:37:57.407Z"
+    },
     {
       "id": "72007d66abc81e4e",
       "title": "Catch up quickly: Trump’s overridden veto; GLP-1s and alcohol; ‘Dunesday’",
@@ -1820,23 +1837,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-05T02:28:31.612Z"
-    },
-    {
-      "id": "a1d753cc5bc09468",
-      "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xcTV1cTFwbHJxWlUyYU50UWNSUEI1RHdaQkU3bWU3UWttUGI3T194b1pHUXlZam5jdHd2NldiTHFrelhuWXk5TWxVX3pCbmtVQmpwbnhXSUd0Y2hqbXdqUFRveFFHQnpmWTV3Rk5nZk5ENnZXT1RyRFB3?oc=5",
-      "source": "Axios",
-      "paywalled": false,
-      "publishedAt": "2026-12-04T18:33:35.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-04T19:08:16.466Z",
-      "relevant": false,
-      "summary": "Axios reports that Trump can proceed with closing the Kennedy Center but not with renaming it. The headline gives no sign of any Capital One connection.",
-      "whyItMatters": "Capital One does not appear to be a subject of this story, so the team can skip it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T19:08:16.466Z"
     }
   ]
 }

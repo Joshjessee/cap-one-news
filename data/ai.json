@@ -1,15 +1,32 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-18T16:16:57.455Z",
+  "updatedAt": "2026-12-18T20:38:00.907Z",
   "briefing": [
-    "House Democrats led by Speaker-designate Jeffries and the Commission on AI and the Innovation Economy released an 'AI Bill of Rights' framework of principles for regulating AI, while Democrats jockey over committee jurisdiction. (CNBC, Politico, The Washington Post, Roll Call, The Hill, U.S. House)",
-    "Rep. Pallone plans a hearing with AI company CEOs once Democrats control the House. Separately, Sens. Curtis and Kaine introduced a bipartisan bill to stop AI from being used to deny patients health care coverage. (The Hill, U.S. Senate)",
-    "Treasury Secretary Bessent said banks are well fortified against AI-enabled cyber attacks, a direct financial-sector signal. (American Banker)",
+    "Banks are facing AI-fueled cyberattacks suspected to come from China and other state actors, per a WSJ exclusive, while Treasury Secretary Bessent said banks are well fortified against AI-enabled attacks. (The Wall Street Journal, American Banker)",
+    "House Democratic leader Jeffries and the House Democratic Commission on AI and the Innovation Economy released an AI Bill of Rights framework of principles for regulating AI, and Rep. Pallone plans a hearing with AI CEOs once Democrats control the House. (Roll Call, U.S. House, The Hill)",
     "NIST issued a Federal Register request for information on how deepfakes and other AI-driven technologies challenge forensic examiners, including the limits of current detection methods. (Federal Register)",
-    "The Nvidia chip export fight is escalating: Lutnick and Bessent are publicly disputing blame for delays, senators are demanding answers on Commerce approvals, and Bessent said the H200 is the most advanced chip the US will sell to China, though the limit will rise. (The Washington Post, Bloomberg, Reuters, The New York Times)"
+    "Sens. Curtis and Kaine introduced a bipartisan bill to stop AI from being used to deny patients health care coverage. (U.S. Senate)",
+    "Chip export policy is drawing scrutiny: Bessent said Nvidia's H200 is the most advanced chip the US will sell to China but the limit will rise, while Lutnick and Bessent dispute who caused the Megaspeed delay and senators demand answers from Commerce. (Reuters, Bloomberg, The Washington Post, The New York Times)"
   ],
-  "briefingUpdatedAt": "2026-12-18T16:16:57.455Z",
+  "briefingUpdatedAt": "2026-12-18T20:38:00.907Z",
   "articles": [
+    {
+      "id": "1f3944f7584b29b8",
+      "title": "Slotkin Helps Secure Several Wins for Michigan Farmers and Families in the 2026 Farm Bill",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRkhEVzluekZiR1NBVVd2em44aGlaeF84YjVMbWZuWlJIdjlUN2R5TGVScmlPdWUtYVlFbmV1S0l0OGI1NFVJaHRXSHVFZ3RuSWdRZWlSQWx1dXBFMzlkWE9MWkRUZnNaaTFrWDRLUXRDeEh5LWRXaTFFdzJqODFkOVgtb0tfLWs2RU83UzdHVk1YUDZ4QUJycXFjZ21Gb1piMEhLYW5id1NseEloNlowZ09RMngxVmhDQk1EQmFFN1FNUkZFUTBRLUhVWmo?oc=5",
+      "source": "U.S. Senate",
+      "paywalled": false,
+      "publishedAt": "2026-12-18T18:15:06.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T20:38:00.907Z",
+      "relevant": false,
+      "summary": "Sen. Slotkin announces Michigan-related provisions she secured in the 2026 Farm Bill, with nothing indicating an AI angle.",
+      "whyItMatters": "Agriculture legislation with no evident AI policy content, so it needs no attention from this team.",
+      "priority": "low",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T20:38:00.907Z"
+    },
     {
       "id": "3a82b199ed09e69d",
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -61,6 +78,23 @@
       "storyId": "27a839d981e46dd4",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-18T01:31:02.227Z"
+    },
+    {
+      "id": "a87c9467ee497ea5",
+      "title": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFZXb0UzM28teTBIUzRQUllPVF9QOElEbXhNck5WWkhkcU5Va0oyaXdYTW0teGxKbXQzVmFyeHRnckh6MUxPSkZaVmV0Y3N0d0NKWHBjVW5DdlJmSy1va0RPTXh2SEdLNUVpMXZPV09PS2l5VlZJWUJlQ3R6RFZoMXV3N1MzR01fNnVIc3ZRRUV3Z2c3dWJENlVObmpRdDIwbVJJWEJXWUhUSTMwdkh6Tl9hcFA?oc=5",
+      "source": "The Wall Street Journal",
+      "paywalled": true,
+      "publishedAt": "2026-12-18T00:16:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T20:38:00.907Z",
+      "relevant": true,
+      "summary": "WSJ exclusive reports that banks are facing AI-fueled cyberattacks suspected to originate from China and other state actors.",
+      "whyItMatters": "It bears directly on AI-driven cyber risk in banking and may shape regulator and Treasury responses that affect Capital One.",
+      "priority": "high",
+      "category": "Financial Regulators",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T20:38:00.907Z"
     },
     {
       "id": "9eecd47db1a6ed3a",
@@ -283,6 +317,23 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T16:38:48.316Z"
+    },
+    {
+      "id": "3e061c9d83d533d4",
+      "title": "CNBC - The Exchange 12.17.26 |",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFBFSmtKWFJESUswVjREcVdIRkVHaWdsR2pvelI3VW1NMWZpWnBZZnBSYWZFM0t5T0hiSGpPOXdOcndOS01xZW45SUhMRTk0Mk9VbGF0UHR4WUxDb3ByVGszWXBKOTV4SVBQWVR3N3BxclJ6Z2dqUHB0THFRT3Z4WjljM0hjWVk?oc=5",
+      "source": "U.S. Senate",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T20:38:00.907Z",
+      "relevant": false,
+      "summary": "A Senate page listing a CNBC The Exchange appearance dated 12/17/26. The headline gives no topic and no AI policy content is evident.",
+      "whyItMatters": "Nothing indicates an AI policy angle, so it likely needs no attention.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T20:38:00.907Z"
     },
     {
       "id": "dbee6ed787ede69c",
@@ -3030,40 +3081,6 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-05T21:17:56.344Z"
-    },
-    {
-      "id": "35e923436ecdb1b8",
-      "title": "Trump touts U.S. chipmaking as he defends embattled Nvidia chief",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXZrcl9jQ2RaeHZsc1ZobkNxTlRnNlNfQ2FDNU5rVUtyX3hwbUhZZmhXREVjTUhkaWpaSHNuVVcyc0JVT05tZDRVZjBOc3U5aXFZMEVqZm9JZzNodzQ0MWpHOWt4SXhGdWtQbHEyd1NiQTZEX0NVLUF3ME1pd1ltcE9iOHVneUlUcTJXemFraGZHREx5SHNEY09YdzZPZTVlcDNjYTJsdGJPWGswTUJZ?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-04T17:19:35.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T02:28:36.191Z",
-      "relevant": true,
-      "summary": "Trump promoted U.S. chipmaking while defending Nvidia CEO Jensen Huang amid scrutiny over the company's China dealings.",
-      "whyItMatters": "Signals White House posture on AI chip export policy and the Nvidia controversy.",
-      "priority": "medium",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T02:28:36.191Z"
-    },
-    {
-      "id": "af196239b39060c3",
-      "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDc5d19TR3QtWXhMNE1PcnAxMUQtYmQtQm8zRkg3MnNSX1pobElQNXF0anNlaDQwa210QkdUekVua1RqT3RXVFY0RURjLS1NYXNXYXRnTU5UZVNXTnRfUmNyc0IzSTNoclJwWFdIT0dDLTd4U3dvQV96RHhWRkdsZWh6UHpEWGlXbEg3VjRaUTMtZUdocFlJOW5fMS1RVjk5WFI0VkJIZEoxYTNHdjdlTUxNYnI?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-04T16:26:57.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-04T19:08:24.700Z",
-      "relevant": false,
-      "summary": "Reuters reports that a crypto market selloff is unlikely to trigger a large unwinding of stablecoin issuers' U.S. Treasury holdings.",
-      "whyItMatters": "This is about crypto and stablecoin market dynamics with no AI policy angle, so the team can skip it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T19:08:24.700Z"
     }
   ]
 }
