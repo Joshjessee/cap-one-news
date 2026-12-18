@@ -1,15 +1,32 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-18T11:13:13.543Z",
+  "updatedAt": "2026-12-18T16:16:57.455Z",
   "briefing": [
-    "House Democrats led by Speaker-designate Jeffries released an 'AI Bill of Rights,' a set of principles for regulating AI, amid jockeying among Democrats over committee jurisdiction; separately, a newly proposed bill would create an FDA-like federal AI regulator. (Roll Call, CNBC, Washington Post, Politico, The Hill, U.S. House)",
-    "Energy and Commerce Democrat Frank Pallone plans a hearing with AI company CEOs once Democrats take control of the House. (The Hill)",
-    "Treasury Secretary Bessent said banks are well fortified against AI-enabled cyber attacks, a notable signal for financial services. (American Banker)",
-    "NIST issued a Federal Register request for information on the challenges deepfakes and other AI-driven technologies pose for forensic examiners, including the limits of current detection methods. (Federal Register)",
-    "Senators are demanding answers over Commerce's handling of Nvidia export licensing as Lutnick and Bessent publicly dispute who caused the Megaspeed delay; the NYT also details Nvidia's lobbying influence on AI rules. (Washington Post, Bloomberg, New York Times)"
+    "House Democrats led by Speaker-designate Jeffries and the Commission on AI and the Innovation Economy released an 'AI Bill of Rights' framework of principles for regulating AI, while Democrats jockey over committee jurisdiction. (CNBC, Politico, The Washington Post, Roll Call, The Hill, U.S. House)",
+    "Rep. Pallone plans a hearing with AI company CEOs once Democrats control the House. Separately, Sens. Curtis and Kaine introduced a bipartisan bill to stop AI from being used to deny patients health care coverage. (The Hill, U.S. Senate)",
+    "Treasury Secretary Bessent said banks are well fortified against AI-enabled cyber attacks, a direct financial-sector signal. (American Banker)",
+    "NIST issued a Federal Register request for information on how deepfakes and other AI-driven technologies challenge forensic examiners, including the limits of current detection methods. (Federal Register)",
+    "The Nvidia chip export fight is escalating: Lutnick and Bessent are publicly disputing blame for delays, senators are demanding answers on Commerce approvals, and Bessent said the H200 is the most advanced chip the US will sell to China, though the limit will rise. (The Washington Post, Bloomberg, Reuters, The New York Times)"
   ],
-  "briefingUpdatedAt": "2026-12-18T11:13:13.543Z",
+  "briefingUpdatedAt": "2026-12-18T16:16:57.455Z",
   "articles": [
+    {
+      "id": "3a82b199ed09e69d",
+      "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWZaMkM3TzN6Z1lxRkh1MGdXSU5IQlZwTVh5djhPREcxdDZPd0pIX0R4RDN6S1pUeGx6N2dKcWFDU1ZxODlXQjl5aXlKUjRmOG1HN0dqYUhBT1RHa1FWLVRjT0Fxb3hDUmZFTGNDU3RkTFVnUnk1NWpTUW53TlNCaFh4ZGpIVldZSXhzclZ3Rm1KMExBMVY4ZElHUkhLWi1DZzNVRWdfUm41bDIwVXR2TG03bGVBQQ?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2026-12-18T12:43:13.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T16:16:57.455Z",
+      "relevant": false,
+      "summary": "Bloomberg looks at how central banks are ending 2026 cautiously, with risks building into 2027. The headline points to monetary policy, not AI policy.",
+      "whyItMatters": "It is macro monetary news with no evident AI policy angle.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T16:16:57.455Z"
+    },
     {
       "id": "504cf6e7c62d19d8",
       "title": "ICYMI: Chairman Guthrie Joins Fox Business to Showcase Energy and Commerce’s Leadership on AI",
@@ -44,6 +61,40 @@
       "storyId": "27a839d981e46dd4",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-18T01:31:02.227Z"
+    },
+    {
+      "id": "9eecd47db1a6ed3a",
+      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-17T23:36:09.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T16:16:57.455Z",
+      "relevant": true,
+      "summary": "Treasury Secretary Bessent said Nvidia's H200 is the most advanced chip the US will sell to China, but the limit will rise over time.",
+      "whyItMatters": "It signals where Administration AI chip export policy is heading and shows a Treasury official speaking on AI.",
+      "priority": "medium",
+      "category": "Treasury",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T16:16:57.455Z"
+    },
+    {
+      "id": "6432f3d520cbb1e5",
+      "title": "Curtis, Kaine Introduce Bill to Prevent AI from Denying Patients Health Care Coverage",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbjA4M3Y2bWxvbWJWOWVUSmpwckpZVDdMeU8weWtTWGZXTnFhX21jWWpkM1ZwSEoxZVRBV01sRGdnLUhqOVV0SDlSX3VGWTNsQnB5bURwUmhqYV9xN1J6WnhtVllDMlFNWkstbEhBX1NTSUZ1Yk9sb1poTUtTamNmNE9iVVM2dWM1a0EwWHVBYWdIcTc1V2kxcGhFaHNObEN0UkxKQk1rWjRfOW4wd0ltbHoyMktYbVFWMjdpRkFrV0VQWVpkQ1V5Ukk3SzYxMWcxNUFPM1BB?oc=5",
+      "source": "U.S. Senate",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T22:19:56.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T16:16:57.455Z",
+      "relevant": true,
+      "summary": "Sens. Curtis and Kaine introduced a bipartisan bill to stop AI from being used to deny patients health care coverage.",
+      "whyItMatters": "It is a new bipartisan AI bill on automated decision-making in insurance, which could set a model for AI limits on coverage and credit decisions.",
+      "priority": "high",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T16:16:57.455Z"
     },
     {
       "id": "b6a8dc19f6f7fa9a",
@@ -629,6 +680,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-16T11:12:57.186Z"
+    },
+    {
+      "id": "58c19aba17c46ebd",
+      "title": "How Hackers Are Stealing Your Deepest Secrets",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-16T10:02:31.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T16:16:57.455Z",
+      "relevant": false,
+      "summary": "The New York Times reports on how hackers steal people's sensitive personal information. The headline gives no sign of an AI or federal policy angle.",
+      "whyItMatters": "It is general cybersecurity reporting with no evident link to AI policy.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T16:16:57.455Z"
     },
     {
       "id": "8daaa243013d4fc1",
@@ -2996,40 +3064,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-04T19:08:24.700Z"
-    },
-    {
-      "id": "4d71006f115919e1",
-      "title": "Notice of the Rescission of Guidance Documents",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
-      "source": "Federal Register",
-      "paywalled": false,
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "snippet": "Notice — Education Department — The Department of Education (Department) announces the rescission of the following 118 guidance documents because they are outdated or conflict with the law and presidential priorities.",
-      "firstSeenAt": "2026-12-04T08:39:13.220Z",
-      "relevant": false,
-      "summary": "The Education Department rescinded 118 outdated guidance documents that conflict with law and presidential priorities.",
-      "whyItMatters": "No evident AI or financial services policy angle.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T08:39:13.220Z"
-    },
-    {
-      "id": "9302fd83bf2bde2e",
-      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1uLXV3dEtJUG5VRk1waHVKcEFvNVprUmtoQUZfdjZjSUJTVE9QXzkybU9nT3BlWjA0cVhLWTh4bHFES3JRdmx5SXFNdVJXcmdZX1JFOW45aDNsN0UtMmhibkg1VGtyZno3TkZSckVMTXdIcmEyT25lcFdyaXVIbGRSbUHSAYoBQVVfeXFMTmhPWGkzNHVOU0RhOUROOV9ZLWRVSVhwa1VsbFg2S3JMS2RadDJWaXczZERiNndody1BVnNxZnVUdG8tM3NaTXlSNmdyb0s0UlN0dmdITmlBdmVLRnBTS3VJYnBKUVR2Nl9BbHJTZDRxdlY4bmVLS3NIVnU0MjNxU0FHdGpqd3h3NWFR?oc=5",
-      "source": "CNBC",
-      "paywalled": false,
-      "publishedAt": "2026-12-04T12:00:34.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T02:28:36.191Z",
-      "relevant": true,
-      "summary": "CNBC looks at what's next for Nvidia after Jensen Huang's contentious congressional hearing, including possible further oversight and policy consequences.",
-      "whyItMatters": "Congressional scrutiny could shape AI chip export controls and legislation.",
-      "priority": "medium",
-      "category": "Congress",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T02:28:36.191Z"
     }
   ]
 }

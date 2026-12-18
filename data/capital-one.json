@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-18T11:13:07.697Z",
+  "updatedAt": "2026-12-18T16:16:53.135Z",
   "briefing": [
     "Acting on a DOJ review led by Pirro, officials criticized JPMorgan Chase and Capital One for allegedly debanking Trump and other conservatives over politics and religion, but said the banks broke no federal law. (CNBC, Politico, The Hill, Banking Dive)",
     "Banking Dive describes the DOJ report as a broader rebuke of JPMorgan and other large banks, a sign that scrutiny of debanking practices continues even without a finding of legal violations. (Banking Dive)",
@@ -8,6 +8,23 @@
   ],
   "briefingUpdatedAt": "2026-12-18T01:30:55.188Z",
   "articles": [
+    {
+      "id": "72007d66abc81e4e",
+      "title": "Catch up quickly: Trump’s overridden veto; GLP-1s and alcohol; ‘Dunesday’",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeVdXTUpuM21CeU1EdTJtc2wzUzJTa0Vod3htSGVTaDQzcFh1U2RCajJyVEQxbUtkZG81aktVMU1Bc3dzbVoxcmtMbEdjclUyVVg3LUx4VndnZnRyeF9EM0hhZFFvTnRYalE5S1FKU2phX25GWmdIb3dBNHBYZFlXbjVzUE4tOUxZYnV5VUtn?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-18T15:47:48.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T16:16:53.135Z",
+      "relevant": false,
+      "summary": "A Washington Post news roundup covering Trump's overridden veto, GLP-1 drugs and alcohol, and 'Dunesday'. Nothing in the headline points to Capital One.",
+      "whyItMatters": "No evident Capital One connection, so the team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T16:16:53.135Z"
+    },
     {
       "id": "b60b98cb9f05c6e3",
       "title": "Trump’s ‘final nail in the coffin?’",
@@ -162,6 +179,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T16:38:41.690Z"
+    },
+    {
+      "id": "810f32eb795f9418",
+      "title": "Most Recent",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HS2c4SWx3czZvUmZmM05qVm5WRFF4NG44eXU1YndVdS10YlBiZUl2cXJmbkQ5UUJUbVREM3JHZ3ZERWRvb0xIWks5NFk?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T10:45:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T16:16:53.135Z",
+      "relevant": false,
+      "summary": "A Politico page titled 'Most Recent' with no specific story visible. No Capital One content is evident from the headline.",
+      "whyItMatters": "No identifiable Capital One angle, so it needs no attention.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T16:16:53.135Z"
     },
     {
       "id": "f569f33ff54c1d6d",
@@ -1803,40 +1837,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-04T19:08:16.466Z"
-    },
-    {
-      "id": "1c9a06ba6db4fd01",
-      "title": "Trump’s dealmaker is on the ropes",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNm96VlF5VGpkeVFsb2p6S29wSVNETFUwTWdqSm5Fbkh2dmxIaFhtQVExRUt1YzNzY18tZTF2dllmOFdXSU90TVVjU29zcjhiV05YYXhTbWdrLUhmN0VnOEtrMVFRcmNXdTRmSzlJS3NpaW9SVE8xbXQ2Ul9LY1h4UDg2c2VvemVXZE1OZDl1UVpuRGcwZDZ2c21TUGVHRWtoNnFPd01jRkZ0c21nU2JraUN2WnJKc0E?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-04T19:08:16.466Z",
-      "relevant": false,
-      "summary": "Politico piece about Trump's dealmaker facing trouble. The headline gives no sign of a Capital One connection.",
-      "whyItMatters": "Nothing indicates it concerns Capital One, so it is likely not needed reading.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T19:08:16.466Z"
-    },
-    {
-      "id": "501f0a7a807f1e3d",
-      "title": "Morning Money",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3czNvUXFTeEZ4SlNLb0k3Y000TTBsNEMtX1Q0R20yODJNQy1QSlF5ZHFBN3UyemUtUXhXX0ZfMS0yNmtYQ1AxZlE3LWxObEhoYmFoSW5hY1hSZlp5NDFn?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-07T02:36:59.509Z",
-      "relevant": true,
-      "summary": "Politico's Morning Money is a daily newsletter on finance and economic policy. The headline gives no detail on how Capital One appears in this edition.",
-      "whyItMatters": "The newsletter may touch on Capital One or financial policy topics, but the headline alone doesn't show how prominently the company features.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-07T02:36:59.509Z"
     }
   ]
 }
