@@ -1,11 +1,12 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-17T22:08:50.606Z",
+  "updatedAt": "2026-12-18T01:30:55.188Z",
   "briefing": [
-    "U.S. Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One over alleged 'debanking' of Trump and conservatives, but said the banks broke no federal law. The remarks put Capital One in the center of the ongoing political debate over debanking. (CNBC, Politico, The Hill)",
-    "Capital One may be among the honorees in WorkL's 2026 Best Places to Work awards, though the piece does not make its role clear; this is low priority. (The Washington Post)"
+    "Acting on a DOJ review led by Pirro, officials criticized JPMorgan Chase and Capital One for allegedly debanking Trump and other conservatives over politics and religion, but said the banks broke no federal law. (CNBC, Politico, The Hill, Banking Dive)",
+    "Banking Dive describes the DOJ report as a broader rebuke of JPMorgan and other large banks, a sign that scrutiny of debanking practices continues even without a finding of legal violations. (Banking Dive)",
+    "Capital One may appear among honorees in WorkL's 2026 Best Places to Work, but the item does not say how the company is involved and is a low-priority mention. (The Washington Post)"
   ],
-  "briefingUpdatedAt": "2026-12-17T22:08:50.606Z",
+  "briefingUpdatedAt": "2026-12-18T01:30:55.188Z",
   "articles": [
     {
       "id": "f9945b2899bb9642",
@@ -41,6 +42,24 @@
       "storyId": "a7ed420495eec5d5",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T22:08:50.606Z"
+    },
+    {
+      "id": "6f024f280272a139",
+      "title": "DOJ blasts JPMorgan, other banks in debanking report",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUG1fNVFuNEdLdVZxTFN3anpTNkVZUmk3NDJIc0dWUHlldGNSZl9UNHFJMzd1d282a2p3Z0tQOTVSak5CZktoVXhSV3ZWaGpjc1M0cmFUYW9KVGpfdzZ3M0dROGNFcFpvN01idk96YWgzU1BEbjZ6Y0VLeFJrN2hTS0dGeUVmd1cyMEdHSDlMMTE3dWtFOEl3TkR4TUlTMXRlVlRkYU5GTldoSDh1d3J2YzNn?oc=5",
+      "source": "Banking Dive",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T17:36:40.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T01:30:55.188Z",
+      "relevant": true,
+      "summary": "Banking Dive reports on a DOJ report criticizing JPMorgan and other banks over alleged debanking. This appears to be the same Pirro-led debanking report covered by CNBC and Politico, which named Capital One.",
+      "whyItMatters": "Debanking scrutiny from the DOJ is a live policy and reputational issue for Capital One, even though the report reportedly found no federal laws were broken.",
+      "priority": "high",
+      "category": "Regulation & Policy",
+      "storyId": "a7ed420495eec5d5",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T01:30:55.188Z"
     },
     {
       "id": "0065c49d15cc4453",
