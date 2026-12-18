@@ -1,15 +1,32 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-18T01:31:02.227Z",
+  "updatedAt": "2026-12-18T11:13:13.543Z",
   "briefing": [
-    "House Democrats led by Speaker-designate Jeffries and the House Democratic Commission on AI and the Innovation Economy released an 'AI Bill of Rights,' a set of principles for regulating AI, though The Hill notes Democrats are still jockeying over which committees have AI jurisdiction. (U.S. House, Roll Call, CNBC, Politico, The Washington Post, The Hill)",
-    "Energy and Commerce Democrat Frank Pallone plans a hearing with AI company CEOs once Democrats control the House, and a newly proposed AI oversight bill would create an FDA-like federal regulator for the industry. (The Hill, CNBC)",
-    "NIST issued a Federal Register request for information on how deepfakes and other AI-driven technologies challenge forensic examiners, including the limits of current detection methods for courtroom-ready analysis. (Federal Register)",
-    "Treasury Secretary Bessent said banks are well fortified against AI-enabled cyber attacks. Separately, Bessent and Commerce Secretary Lutnick are publicly disputing blame for the Megaspeed delay. (American Banker, Bloomberg)",
-    "Senators are demanding answers on Commerce's handling of Nvidia export-licensing approvals as Lutnick deflects blame, while reporting details Nvidia's influence campaign on U.S. AI and chip rules. (The Washington Post, The New York Times, Bloomberg)"
+    "House Democrats led by Speaker-designate Jeffries released an 'AI Bill of Rights,' a set of principles for regulating AI, amid jockeying among Democrats over committee jurisdiction; separately, a newly proposed bill would create an FDA-like federal AI regulator. (Roll Call, CNBC, Washington Post, Politico, The Hill, U.S. House)",
+    "Energy and Commerce Democrat Frank Pallone plans a hearing with AI company CEOs once Democrats take control of the House. (The Hill)",
+    "Treasury Secretary Bessent said banks are well fortified against AI-enabled cyber attacks, a notable signal for financial services. (American Banker)",
+    "NIST issued a Federal Register request for information on the challenges deepfakes and other AI-driven technologies pose for forensic examiners, including the limits of current detection methods. (Federal Register)",
+    "Senators are demanding answers over Commerce's handling of Nvidia export licensing as Lutnick and Bessent publicly dispute who caused the Megaspeed delay; the NYT also details Nvidia's lobbying influence on AI rules. (Washington Post, Bloomberg, New York Times)"
   ],
-  "briefingUpdatedAt": "2026-12-18T01:31:02.227Z",
+  "briefingUpdatedAt": "2026-12-18T11:13:13.543Z",
   "articles": [
+    {
+      "id": "504cf6e7c62d19d8",
+      "title": "ICYMI: Chairman Guthrie Joins Fox Business to Showcase Energy and Commerce’s Leadership on AI",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tcnZKODd5LUVqdzBBODU0dm9KMU9ZTE9EczNZekVIVUFKWXhjQXpYT1U5UUNTMzFLdGd5V04xclA5X3pRWTR1UGd1WUt3ck9uc3BFU1JhSU1mM2ZXdEFxYXRpd1NTc0JMcl9VelhXWF82VXpFUW1MQjU3SW1XSHM?oc=5",
+      "source": "U.S. House",
+      "paywalled": false,
+      "publishedAt": "2026-12-18T02:35:09.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T11:13:13.543Z",
+      "relevant": true,
+      "summary": "House Energy and Commerce Chairman Guthrie appeared on Fox Business to highlight the committee's leadership on AI policy.",
+      "whyItMatters": "Signals the committee's AI priorities and likely legislative direction on federal AI framework and preemption.",
+      "priority": "medium",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T11:13:13.543Z"
+    },
     {
       "id": "b60ec57cb6c702ed",
       "title": "Lutnick lays blame over Nvidia scandal elsewhere as senators demand answers",
@@ -61,6 +78,40 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T22:08:59.207Z"
+    },
+    {
+      "id": "269108751d9137c3",
+      "title": "Tuberville was only senator to back Trump’s veto on Epstein bill",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTFzWm9meDdxX3VHR0RrOVJLZi1LSmZXbDB1aGRPVjN0WVJKNGU5ZjE1SlZyVVQ3dWNRY1FSa2QxTnp5NnM4QlFDUnZMcU5FczBWTmFEVHVVN1d4OVhPYncwRGJoVlJPdlNaTUtMRFRJT0dwR0c0am1vSEowaGR5TFR2ZTNUU09MNkHSAY8BQVVfeXFMTzZqU0FIaDcyY0I5YzRkeG9WUC10dFNlZWpMOTVKeER4NXVaX0Y2UTdHRHVESlpSdFViX2Zrc2ExYV9nQS1KSmlSUllvNW9nQ0ZSSWxVSEU3dXFlaGEwMEwycmN4Qm5IdVd6MmVFVXRMR2htcnZXZDM0bkpEYlNOcThrRXpVQ0ZyUS1BMHhfdm8?oc=5",
+      "source": "The Hill",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T19:50:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T11:13:13.543Z",
+      "relevant": false,
+      "summary": "Sen. Tuberville was the only senator to back Trump's veto on the Epstein bill.",
+      "whyItMatters": "No AI policy angle; not relevant to the team's work.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T11:13:13.543Z"
+    },
+    {
+      "id": "6cb541863d56db90",
+      "title": "Senator Murray Presses Key Trump Admin Official on Importance of AI Guardrails",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR09lbFg3RXEtX1h3aXRQUUlPSUFCZW9LMTQyRHBVYkZnUnBzdU9vWFllUnhMZDhVWUNsa1phNEdTTUQtdlZ6MWhfak0yWUo1RDRpQTBIYm5fUmY0YWo3TkhOZk9LZy1fbTdyaWdnNzRINzBaVGxlY2J0T25sU096TC1wanZ4M3YyMlZWVkNod3UxcFdrc05tYnhYV2E3LU9SZWdPel9aOXNybWY0N0E?oc=5",
+      "source": "U.S. Senate",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T18:59:17.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T11:13:13.543Z",
+      "relevant": true,
+      "summary": "Sen. Patty Murray pressed a key Trump administration official on the importance of AI guardrails.",
+      "whyItMatters": "Shows Senate Democratic pressure on the administration over AI safeguards, relevant to the oversight environment.",
+      "priority": "medium",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T11:13:13.543Z"
     },
     {
       "id": "9e4e649682d20412",
@@ -181,6 +232,23 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T16:38:48.316Z"
+    },
+    {
+      "id": "dbee6ed787ede69c",
+      "title": "White House denies Trump changed Taiwan, chips policy in Xi dinner",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjRqeVMzTUg0Wmp0Q01yZklGSXVoSWhFYVAzRV9QazhobnF1aXFxUDFMcUtzMFdhcTZsMnhOZVZ3eHpjbWlvUDBBeUl3SWdoc3ZSSU9SRDJPVG51ZmUzV2x1TEJDWFpmMFY0eWhDNGZSUjlYOUl6UGJUVmdzZ1ZDUG1KRm5FdFIzUm9oamFBeGRwa3BROWljQ2xVNHpzYVBzX0hIUA?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-17T05:25:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T11:13:13.543Z",
+      "relevant": true,
+      "summary": "The White House denied that Trump changed Taiwan or chip policy during a dinner with Xi.",
+      "whyItMatters": "Touches AI chip export policy, which affects the broader federal AI policy landscape, though only indirectly the team's focus.",
+      "priority": "low",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T11:13:13.543Z"
     },
     {
       "id": "8fd47c1a05e271ec",
@@ -2962,58 +3030,6 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-05T02:28:36.191Z"
-    },
-    {
-      "id": "a547d20b7d35a3bf",
-      "title": "Bill Gates says AI should be next Congress’ ‘highest priority’",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPNGJtMWwzcU1GUW5rU3NGRWR4YW5OTkhnRzhubDIzYW9tNGIxRGZZcWpHcE1FVENGZzNESjJxNU1ZX0c0SFNwOWxuMnNKQTRiclkyRTZKbFBzS3FpRElGa3pRZnRIMWhaM2VqRjBwT0g5ZTJFc3RHOWVnb3c?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-04T08:01:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-04T08:39:13.220Z",
-      "relevant": true,
-      "summary": "Bill Gates says AI should be the highest priority for the next Congress.",
-      "whyItMatters": "A prominent voice shaping the congressional AI agenda, though it is commentary rather than action.",
-      "priority": "low",
-      "category": "Congress",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T08:39:13.220Z"
-    },
-    {
-      "id": "1ade84174630f80f",
-      "title": "The Latest: Senators batter Nvidia CEO Jensen Huang in bipartisan hearing on ties to China",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSnNDVk13UnRYUDdlT2Q2MWxhVTU4VWpUNVNyU0k3QkRDZDRSd2dNOFpjSU81b2JXSEd3MXJpVUVVakpHc3JmU3dENGZ6WGh1TVV1M0EyX0NBUjdlVzIxVUFzbUZvelpVV1dQS0Q2WDFNdmVCN2EySmtoNWpUQzBOUE43X2FDaWM4Y2hrUVMzY2I3LXdYdFM0azV0bUI5dUVXUTdsY0ZjWU9nQlpWVWl0N19rTWZDMk82elo1eWJiSndkTWw0dFE?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-04T05:29:15.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T21:17:56.344Z",
-      "relevant": true,
-      "summary": "Senators from both parties questioned Nvidia CEO Jensen Huang at a hearing on the company's ties to China.",
-      "whyItMatters": "It is a congressional hearing on AI chips and China that could shape export control legislation.",
-      "priority": "high",
-      "category": "Congress",
-      "storyId": "9302fd83bf2bde2e",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T21:17:56.344Z"
-    },
-    {
-      "id": "4cb39e6300a9332f",
-      "title": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHVDSUpXT2wzU0RwbEdJbFBPcUlyeWhyeWRXdXZjanhTV1pGbzd0bGExU0VMY2YxZjV2ZEMxclpSTFluYzkxN2h1WWtabmg4VUhUWnRHVmVQaTZaZTk3ckJRWTNLYlNZRUdXbjlZUXB4cDhiS09HLUNNa0oxNnZ5eHBqQTZISHFUczMtOHl4cndCanpaaFN2S24zeTdQRE1WdFFFNzNhZG4xTVZCQzR4T3VrVHBqdw?oc=5",
-      "source": "Bloomberg",
-      "paywalled": true,
-      "publishedAt": "2026-12-04T02:31:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-04T08:39:13.220Z",
-      "relevant": true,
-      "summary": "The Trump AI task force set a year-end deadline for external auditors.",
-      "whyItMatters": "Signals concrete administration steps on AI oversight and accords that could affect regulated firms.",
-      "priority": "medium",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-04T08:39:13.220Z"
     }
   ]
 }
