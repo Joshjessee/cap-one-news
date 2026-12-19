@@ -1,12 +1,65 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-19T01:21:05.069Z",
+  "updatedAt": "2026-12-19T17:38:03.440Z",
   "briefing": [
-    "A DOJ report led by Pirro criticizes JPMorgan and other large banks, including Capital One, over alleged 'debanking' of customers based on politics and religion, a development the policy team should track for possible regulatory or enforcement follow-up. (The Hill, Banking Dive)",
-    "Investor Bryn Talkington sold her position in Capital One stock, according to a CNBC Trade Tracker item; this is a routine market note with no policy implications. (CNBC)"
+    "Pirro criticized JPMorgan Chase and Capital One over alleged politically motivated 'debanking' of Trump and conservatives, but said no federal laws were broken; coverage notes the DOJ report also targeted other banks and that records suggest JPMorgan closed Trump's accounts over Jan. 6. (CNBC, Politico, The Hill, Banking Dive, The New York Times)",
+    "Politico's Executive Insights feature spotlights Capital One's Sanjiv Yajnik, a sponsored or interview-style piece with a company executive. (Politico)",
+    "CNBC's Trade Tracker reports investor Bryn Talkington sold her position in Capital One stock. (CNBC)",
+    "Capital One cards likely appear in CNBC credit card roundups on expiring welcome bonuses and best cash back cards, and the company may be among WorkL's 2026 Best Places to Work honorees. (CNBC, The Washington Post)"
   ],
-  "briefingUpdatedAt": "2026-12-19T01:21:05.069Z",
+  "briefingUpdatedAt": "2026-12-19T17:38:03.440Z",
   "articles": [
+    {
+      "id": "29b661d3272b5885",
+      "title": "Analysis | Did Wizards’ win over Knicks offer a blueprint for an Anthony Davis-less future?",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHRqZDJGTVZfVm1xeXBGN04tOXN2bGl5TzNNejYzcERSaFBrQjk5NWFVaEhxNHdiOC1mQmpWZnM0bXlVMG1Sd0s3T2ZDSVozZkhWdE00Vm40cXRkUkNPUnBvRExLajNCWHJDcXotMjU5UkxpTnBOcmV3N3JablBzOXZzc21RYzhpZDVQSHkwY3BFSnJUb05KY1NmcWdTT1pfUWhsU1MzUHlMRk5QVEhTYWI3czZSeTNlbUlBbk9VOA?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-19T17:02:27.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-19T17:38:03.440Z",
+      "relevant": false,
+      "summary": "Basketball analysis of the Wizards' win over the Knicks and what it means without Anthony Davis. Any Capital One mention is likely just the arena name.",
+      "whyItMatters": "Sports story with no bearing on Capital One's business or policy issues.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-19T17:38:03.440Z"
+    },
+    {
+      "id": "3d580d645963782e",
+      "title": "The Thorny US-Israel Relationship Is Getting a New Handler",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa1ZKQ09RdWVOV3YzcHZ2cVFScEljY0V4eG9fRTdSTmhyd0I1S3h6Y1NkeVlfcGJWeVQ1ZkRfSG9SQjhYdWdsSnNadXFmdGkwbm9ZTWtKQXl2VnFDdTFiZ3JUYnlmcTljYlNIZ3htdWRoeFptbTdrbnJmUG9la1RGRGdyelAtUkNpQXp3TlJ0QWFsOWI4bHZrQUU3dw?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-19T05:01:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-19T17:38:03.440Z",
+      "relevant": false,
+      "summary": "Politico piece about a new person handling the US-Israel relationship. Nothing in the headline ties it to Capital One.",
+      "whyItMatters": "No evident connection to Capital One or banking policy.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-19T17:38:03.440Z"
+    },
+    {
+      "id": "a826f761ba3825fc",
+      "title": "Wizards eke out win over Knicks to snap 3-game skid",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmtYM3EtV0N1U2lYTUFOeHh6Mjk3MDUxTVItazNHX3NlM2lNUVdUZFBCblQtUGFtZ3ZmSVgxVjdtX3hYTGlhb1lRV3F1eUF2LWRuM2h2OW1jaTJ3TnFxZEFIZ1o3b1lPbGpxbFhJOURsaXFEZ0ZvanlaWU5TcHc3clJodGQ4eDY3NTRIVW0zbXBKLVVGVWlkc3h4djBuVUdvSk05bXZjbjllSlk?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-19T02:57:22.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-19T17:38:03.440Z",
+      "relevant": false,
+      "summary": "Reuters game report on the Wizards beating the Knicks to end a 3-game losing streak. Any Capital One reference is likely the arena name.",
+      "whyItMatters": "Sports result with no relevance to the company or policy.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-19T17:38:03.440Z"
+    },
     {
       "id": "438d1f43812f1bbf",
       "title": "Trade Tracker: Bryn Talkington Sells Capital One",
@@ -214,6 +267,23 @@
       "analyzedAt": "2026-12-18T16:16:53.135Z"
     },
     {
+      "id": "d4cd2faea016914b",
+      "title": "Lutnick takes the hot seat",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMzRlNGt0UmcwcWg0RWpvZFRCRE1IMVFSc0tkSkRaUklRR1NlemRBZWx2ZVJWN1B3ZWI1d29qRDBwOS1nUUFRcUFnYmxTUjFHNUhzMGh6WWppY2R5TkcyYlBHdzh3OXp6MGdleWR5TU1NNU1nZGNyMjhURDQ1SjlaSmd3?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T10:45:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-19T17:38:03.440Z",
+      "relevant": false,
+      "summary": "Politico item about Commerce Secretary Lutnick facing scrutiny. Nothing in the headline indicates Capital One is a subject.",
+      "whyItMatters": "Likely only a passing mention at most, so little need to read for Capital One.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-19T17:38:03.440Z"
+    },
+    {
       "id": "f569f33ff54c1d6d",
       "title": "Kayvaun Mulready scores career-high 31, Georgetown tops Sacred Heart",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWtoek5BaHhValJmSjJfT1dNOUpyRmFfX3BzakRGam8xTEY2aldNanBXRDYydnlLX21ySGxVMk1aNk83QTJmaW1rY09oLWFCUzdGbWVqUGJBY3d2T1dOVVBiMEU1S055OU1VX005Y2QwVFJYRG0yOW5HYlYxU2RMMklETnh0SmxoUDNYdkJYMTZMRld5cGFSNm14LXg3MEU2UnRVb3JmZ0hrSFhmcmVUVXpreUo4R0hYOGUzOWxUWmdZckhx?oc=5",
@@ -229,6 +299,24 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T11:12:52.623Z"
+    },
+    {
+      "id": "9e656a87ed5e17e3",
+      "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaElNVmh4OTUwd1JhUkVRdWFaSmtXS2g4S1ZoVXJ3UGRaR1pWaDByQ0ZwZVR5X01pUXk4aGVkRE93SU9rTk1ta2NBaHI5dGYzbnpCWVZPNDNUU201S3lGaEw0QTRaM2lBeXJHOXZhQ1FaMVVpTFZPYkhxYzlkOUYwWEpIQ0lKVDNFMmx1Ui1CQ3NFMkU4?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-16T21:27:10.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-19T17:38:03.440Z",
+      "relevant": true,
+      "summary": "The NYT reports that records suggest JPMorgan closed Trump's accounts over the Jan. 6 riot but did not break the law. This is part of the debanking report coverage that also named Capital One.",
+      "whyItMatters": "It is the same debanking findings in which Capital One was criticized, relevant to regulatory and political risk.",
+      "priority": "high",
+      "category": "Regulation & Policy",
+      "storyId": "a7ed420495eec5d5",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-19T17:38:03.440Z"
     },
     {
       "id": "d826621e5656cd47",
@@ -1785,23 +1873,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-06T21:17:20.462Z"
-    },
-    {
-      "id": "eda570018a26bb43",
-      "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR3pNTWdZalBlRFR5YzhxV1RoZDRXX2d3VVprMHBGdW9ZOTZyQ0dsaVRudkNBX1Q3VXh4TVRGNWFGdFg4UTZSUk5RN1pyU1lkNHdkazhJV0QwZ1JYMnZ2LUZmSm1Lc0ZQYzV0WlVKSnl4a1lHbVVNTVhpTERSNUxjV3EyeFQtdk14YW4yQWY3VGNXTi1VNmhMZFF2NEVGRlRCYzZlMWZYd1JFdUJNeGpFcWRvRnpROWJUYUd5YnB1bHFVS2xj?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-05T04:58:52.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T21:17:49.625Z",
-      "relevant": false,
-      "summary": "A judge ruled that Trump can close the Kennedy Center but not immediately demolish it. The headline gives no sign of any connection to Capital One.",
-      "whyItMatters": "Nothing in the headline connects this story to Capital One, so the team can skip it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T21:17:49.625Z"
     }
   ]
 }
