@@ -80,6 +80,12 @@ export interface TopicConfig {
   queries: string[];
   /** Also search each core outlet directly with this phrase, so they never get crowded out. */
   coreOutletPhrase?: string;
+  /**
+   * Google sometimes answers a search with an outlet's unrelated stories (Reuters world news,
+   * sports scores). Google results from these outlets are kept only if the headline or
+   * description matches `mustMention`, so the junk never reaches Claude.
+   */
+  strictOutlets?: { domains: string[]; mustMention: RegExp };
   /** Publisher RSS feeds to read directly. */
   directFeeds?: DirectFeed[];
   /** Also pull AI-related documents from the Federal Register's free API. */
@@ -97,6 +103,7 @@ export const TOPICS: Record<TopicId, TopicConfig> = {
     description: "Every reputable news article that mentions Capital One.",
     queries: ['"Capital One" when:3d', '"Capital One" Discover when:3d'],
     coreOutletPhrase: '"Capital One"',
+    strictOutlets: { domains: ["reuters.com"], mustMention: /capital one|cap one|\bCOF\b|discover/i },
     categories: [
       "Regulation & Policy",
       "Legal",
