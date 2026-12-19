@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-18T20:38:00.907Z",
+  "updatedAt": "2026-12-19T01:21:16.826Z",
   "briefing": [
     "Banks are facing AI-fueled cyberattacks suspected to come from China and other state actors, per a WSJ exclusive, while Treasury Secretary Bessent said banks are well fortified against AI-enabled attacks. (The Wall Street Journal, American Banker)",
     "House Democratic leader Jeffries and the House Democratic Commission on AI and the Innovation Economy released an AI Bill of Rights framework of principles for regulating AI, and Rep. Pallone plans a hearing with AI CEOs once Democrats control the House. (Roll Call, U.S. House, The Hill)",
@@ -3062,23 +3062,6 @@
       "whyItMatters": "The headline alone doesn't show a direct AI policy link, so it is probably not needed reading.",
       "priority": "low",
       "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T21:17:56.344Z"
-    },
-    {
-      "id": "e5dc572e5a047740",
-      "title": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tVjFqSUo1WXp1aVJFYTVZeWlUaVI5Nmd1TUw4SDRzRlVBbmp6RmhoMlZLSk5KLWpfUFNfTjV2ZVNSRHhqelRSWGljb09WYnZKMmN0ZTR1NTRNVm9DQ2VHVU5wT3RxeFRxa3cwWXlueUZ0TXpnbkFmTFZnaV9NUQ?oc=5",
-      "source": "The Wall Street Journal",
-      "paywalled": true,
-      "publishedAt": "2026-12-05T01:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T21:17:56.344Z",
-      "relevant": true,
-      "summary": "The WSJ reports that the Nvidia scandal is emboldening China hawks in Washington and testing Trump's trade truce with China.",
-      "whyItMatters": "It signals where AI chip export policy and congressional pressure on the administration may head.",
-      "priority": "medium",
-      "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-05T21:17:56.344Z"
     }

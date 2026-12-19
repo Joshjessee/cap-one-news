@@ -2,6 +2,23 @@
   "topic": "ai",
   "articles": [
     {
+      "id": "e5dc572e5a047740",
+      "title": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tVjFqSUo1WXp1aVJFYTVZeWlUaVI5Nmd1TUw4SDRzRlVBbmp6RmhoMlZLSk5KLWpfUFNfTjV2ZVNSRHhqelRSWGljb09WYnZKMmN0ZTR1NTRNVm9DQ2VHVU5wT3RxeFRxa3cwWXlueUZ0TXpnbkFmTFZnaV9NUQ?oc=5",
+      "source": "The Wall Street Journal",
+      "paywalled": true,
+      "publishedAt": "2026-12-05T01:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-05T21:17:56.344Z",
+      "relevant": true,
+      "summary": "The WSJ reports that the Nvidia scandal is emboldening China hawks in Washington and testing Trump's trade truce with China.",
+      "whyItMatters": "It signals where AI chip export policy and congressional pressure on the administration may head.",
+      "priority": "medium",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-05T21:17:56.344Z"
+    },
+    {
       "id": "35e923436ecdb1b8",
       "title": "Trump touts U.S. chipmaking as he defends embattled Nvidia chief",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXZrcl9jQ2RaeHZsc1ZobkNxTlRnNlNfQ2FDNU5rVUtyX3hwbUhZZmhXREVjTUhkaWpaSHNuVVcyc0JVT05tZDRVZjBOc3U5aXFZMEVqZm9JZzNodzQ0MWpHOWt4SXhGdWtQbHEyd1NiQTZEX0NVLUF3ME1pd1ltcE9iOHVneUlUcTJXemFraGZHREx5SHNEY09YdzZPZTVlcDNjYTJsdGJPWGswTUJZ?oc=5",

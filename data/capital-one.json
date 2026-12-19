@@ -1,12 +1,11 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-18T20:37:57.407Z",
+  "updatedAt": "2026-12-19T01:21:05.069Z",
   "briefing": [
-    "Acting on a DOJ review led by Pirro, officials criticized JPMorgan Chase and Capital One for allegedly debanking Trump and other conservatives over politics and religion, but said the banks broke no federal law. (CNBC, Politico, The Hill, Banking Dive)",
-    "Banking Dive describes the DOJ report as a broader rebuke of JPMorgan and other large banks, a sign that scrutiny of debanking practices continues even without a finding of legal violations. (Banking Dive)",
-    "Capital One may appear among honorees in WorkL's 2026 Best Places to Work, but the item does not say how the company is involved and is a low-priority mention. (The Washington Post)"
+    "A DOJ report led by Pirro criticizes JPMorgan and other large banks, including Capital One, over alleged 'debanking' of customers based on politics and religion, a development the policy team should track for possible regulatory or enforcement follow-up. (The Hill, Banking Dive)",
+    "Investor Bryn Talkington sold her position in Capital One stock, according to a CNBC Trade Tracker item; this is a routine market note with no policy implications. (CNBC)"
   ],
-  "briefingUpdatedAt": "2026-12-18T01:30:55.188Z",
+  "briefingUpdatedAt": "2026-12-19T01:21:05.069Z",
   "articles": [
     {
       "id": "438d1f43812f1bbf",
@@ -1803,40 +1802,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-05T21:17:49.625Z"
-    },
-    {
-      "id": "2f1875af8388ca32",
-      "title": "Trump's sweeping makeover of Washington",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUZLT2Rjb2VKUG0yOUhjd0sxLWdQLWZOQ0N4VWpRRE9hSnktalFzRXZSWkdXY251LVRZNTR2dE15TnIycTVVaHN6SlJzRW5OeXFQWnBRMUE3T3JuQXp6eU5iNExlM0RMYU1ZTXlucHpFUGRiR2NGUFZLSXNNVFB4QUFtQ0NmZVRQM3dPMDAybXFXNktUY0NjUW9YaDhmRzZoQjlPcA?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-04T21:24:38.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T02:28:31.612Z",
-      "relevant": false,
-      "summary": "Reuters piece on Trump's broad changes to Washington; the headline gives no indication Capital One is involved.",
-      "whyItMatters": "No evident Capital One connection, so no action needed.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T02:28:31.612Z"
-    },
-    {
-      "id": "71b86324082d303c",
-      "title": "Trump’s Reagan test",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUwtbnlfanRRSkpPM1JtckYtMTZTNFZxeVhoSlZ1R3phN2tqd3JJRkE4dFYwN2lxSFFpd0IzckNmTnJvTnpNbExPb2YzQWlSN0NzUU42SFRRUUpHRWhXYnhuQ0ZRUnR6aWkwVldpT01NcFBNeEpiaGVJbkVCd3M0amVGWXpUa1JiNWRPTjNDS1ZDQWVkcThST1pmeGczZnM2?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-04T21:00:58.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-05T02:28:31.612Z",
-      "relevant": false,
-      "summary": "Politico article titled 'Trump's Reagan test', evidently a political analysis piece with no visible link to Capital One.",
-      "whyItMatters": "No evident Capital One connection.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-05T02:28:31.612Z"
     }
   ]
 }
