@@ -2,6 +2,23 @@
   "topic": "capital-one",
   "articles": [
     {
+      "id": "bfdc1c1c4811c07f",
+      "title": "Opinion | Cheap credit is no good if you can’t get it",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGk1WW9Pb3pzallHbFUxY2RrVUxjYjhJWnBQX0hwLWJMdnFKLUs0MjVqN0FDa0JhSDFLQkttZ0VNekh5QzJ1c3gtVGZlR2Jnc2FHZ29MdlYzenNJMnIycmtMbWVOMUlMVWZraV9mRDdsRUFkSUVFd0RtM3BENWRqVjJvcGItbm9hazQ1aEE5QlRZZWNoQ3NveW9BOThUdVdsOTJYamZQNkFLZnB1TkxpNVpONU1CS3hv?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-06T13:32:49.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-06T21:17:20.462Z",
+      "relevant": true,
+      "summary": "A Washington Post opinion piece titled 'Cheap credit is no good if you can't get it' appears to discuss access to credit. The headline and outlet are all we have, and nothing here shows how Capital One figures in it.",
+      "whyItMatters": "Capital One's connection is unclear and may be a passing mention, so the policy team can skim it for credit-access themes, such as debates on credit card rates.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-06T21:17:20.462Z"
+    },
+    {
       "id": "501f0a7a807f1e3d",
       "title": "Morning Money",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3czNvUXFTeEZ4SlNLb0k3Y000TTBsNEMtX1Q0R20yODJNQy1QSlF5ZHFBN3UyemUtUXhXX0ZfMS0yNmtYQ1AxZlE3LWxObEhoYmFoSW5hY1hSZlp5NDFn?oc=5",

@@ -1,14 +1,13 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-19T17:38:15.774Z",
+  "updatedAt": "2026-12-20T17:46:05.570Z",
   "briefing": [
-    "Banks are facing AI-fueled cyberattacks suspected to originate from China and other state actors, according to a WSJ exclusive. The report bears directly on AI risk in financial services and on federal cyber and AI security policy. (The Wall Street Journal)",
-    "Sens. Curtis and Kaine introduced a bipartisan bill to prevent AI from being used to deny patients health care coverage. The bill adds to the growing set of sector-specific AI bills that could shape how insurers and other regulated firms use automated decision tools. (U.S. Senate)",
-    "House Energy and Commerce Democrat Frank Pallone plans a hearing with AI company CEOs once Democrats control the House, signaling stronger oversight of AI in 2027. Meanwhile, Chairman Guthrie is promoting the committee's current AI leadership. (The Hill, U.S. House)",
-    "Senators are demanding answers from Commerce Secretary Lutnick over the Nvidia export-licensing controversy, while Treasury Secretary Bessent said the H200 is the most advanced chip the US will sell to China, though the limit will rise. (The Washington Post, Reuters)",
-    "Sen. Murray pressed a key Trump administration official on the need for AI guardrails, and Sen. Hassan's investigation prompted an AI voice cloning company to tighten safeguards against scammers. (U.S. Senate)"
+    "A chip export controls bill passed the Senate and now heads to the House for a vote, a key decision point for AI chip policy. (Bloomberg)",
+    "Bloomberg opinion and NYT coverage add context on the Nvidia chip controversy: Lutnick's remarks about Bessent and Greer raise questions about how the administration handles chip rules, and Jensen Huang's lobbying of presidents on China shows Nvidia's influence on export policy. (Bloomberg, The New York Times)",
+    "FAA officials are reportedly pushing, largely privately, for AI to take over some air traffic control duties, a sign of growing federal agency interest in operational AI. (The New York Times, The Hill)",
+    "For banks, American Banker looks at how institutions can make agentic commerce trustworthy, relevant to AI in financial services and future oversight expectations. (American Banker)"
   ],
-  "briefingUpdatedAt": "2026-12-19T17:38:15.774Z",
+  "briefingUpdatedAt": "2026-12-20T17:46:05.570Z",
   "articles": [
     {
       "id": "477f7484d73ccce2",
@@ -45,6 +44,23 @@
       "analyzedAt": "2026-12-19T17:38:15.774Z"
     },
     {
+      "id": "c7dca405308a4a1a",
+      "title": "Chips Export Controls Pass Senate, Head to House for Votes",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2026-12-20T15:57:54.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-20T17:46:05.570Z",
+      "relevant": true,
+      "summary": "A chip export controls bill passed the Senate and now heads to the House for votes, per Bloomberg.",
+      "whyItMatters": "Advanced AI chip export legislation is a concrete congressional action shaping AI and tech policy.",
+      "priority": "high",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-20T17:46:05.570Z"
+    },
+    {
       "id": "c8c6399f18dedc30",
       "title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnRnWkxfdHVWbGNQcF9BMVY1dEtIYVk0MkNyOWRfTG5XMjhiWDdjWGgwNXdZbHBtT2F4TWlQX3FzTVVpWGJ2ekFmcTBEZ0YteGFmcUo1SDlUaFN5d0VZZVdTWmhJS0NqNjlDVEIwbVZSckNYTnRybUxEQmloN1JMYkFR0gGHAUFVX3lxTE9vdWo4OWZDOXRVNU9acTVQeHVMUUw2ZnUtc3cyYlNibXp6amhTQ3p3MjdNeWwwTmZIOV9qamxhNFdkajRrV1REWmVvUm9YaXhxeVBuYm91MHlsYmZDSFdTWnp4aFFmNXJqeEhHVnhjdzRBYnhEM1lYQVVzU2Z6a2xZXzJDTHRDNA?oc=5",
@@ -60,6 +76,41 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-19T17:38:15.774Z"
+    },
+    {
+      "id": "9a4b869965358b3a",
+      "title": "Lutnick Raised Interesting Questions About Bessent and Greer",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3dOWndtN3dHWVhuV2FrNXJBa2luaVRibjdVSGItbHA1d054NzVoUWVUaEhCWmZOX09tQ0RKSjdUR0FvSjhXZjhYQWc0S0c0T3JtM2FUZEJhc3F5ai1qUzFSNlYxR2kwQzVJR2RpT2ZpdlNFc1ZYRElFejNxMjJKMEtyNktOSVFKcENsUE40SHJ6LVBZM1IyMjItWlhHek1lSWZmcTJhXzVGc091X043T1hIdi0?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2026-12-19T13:00:13.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-20T17:46:05.570Z",
+      "relevant": true,
+      "summary": "Bloomberg opinion/analysis on Lutnick's remarks about Bessent and Greer, in the context of the Nvidia chip controversy.",
+      "whyItMatters": "Shows internal Administration friction over AI chip export policy.",
+      "priority": "low",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-20T17:46:05.570Z"
+    },
+    {
+      "id": "e0cb7830b3e2f98a",
+      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-19T03:21:01.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-20T17:46:05.570Z",
+      "relevant": true,
+      "summary": "NYT reports FAA officials are privately pushing for AI to take over some air traffic control duties.",
+      "whyItMatters": "Same story as the earlier FAA report; limited relevance to financial services policy.",
+      "priority": "low",
+      "category": "Administration",
+      "storyId": "c8c6399f18dedc30",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-20T17:46:05.570Z"
     },
     {
       "id": "57e93e7da25f1fd5",
@@ -96,6 +147,23 @@
       "analyzedAt": "2026-12-18T20:38:00.907Z"
     },
     {
+      "id": "cd5a5a3a91c45bb5",
+      "title": "How banks can make agentic commerce trustworthy",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUhtdjllc1pYaEZkclhZZTQ2NERaY2N3UDdzVy1IcGpBcjNXMHRELWF0M0N5QmFfazc3X2thbVJId1B5SjhreGVwSjhOWmxUckZZWVJ4cWR4ZmRNUmJtamxMVVVLU0dhNElPQ2xENXphbWMxR1ZROFpmT2tXbXAyMFF0bnhrTVJURGU0?oc=5",
+      "source": "American Banker",
+      "paywalled": true,
+      "publishedAt": "2026-12-18T17:52:15.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-20T17:46:05.570Z",
+      "relevant": true,
+      "summary": "American Banker piece on how banks can make agentic commerce trustworthy.",
+      "whyItMatters": "Touches AI agents in banking and payments, relevant to financial services AI oversight.",
+      "priority": "medium",
+      "category": "Financial Regulators",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-20T17:46:05.570Z"
+    },
+    {
       "id": "3a82b199ed09e69d",
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWZaMkM3TzN6Z1lxRkh1MGdXSU5IQlZwTVh5djhPREcxdDZPd0pIX0R4RDN6S1pUeGx6N2dKcWFDU1ZxODlXQjl5aXlKUjRmOG1HN0dqYUhBT1RHa1FWLVRjT0Fxb3hDUmZFTGNDU3RkTFVnUnk1NWpTUW53TlNCaFh4ZGpIVldZSXhzclZ3Rm1KMExBMVY4ZElHUkhLWi1DZzNVRWdfUm41bDIwVXR2TG03bGVBQQ?oc=5",
@@ -111,6 +179,41 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-18T16:16:57.455Z"
+    },
+    {
+      "id": "85691b8f8489e4f3",
+      "title": "Why Republicans are finally breaking with Trump after bruising midterm losses",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUwwWF9sbG53bFU5cDY1S0RRakxJNDRSTmlGUEFsbDd6eU1aMlQyLTNFLUdWQzNRT0ZNLWFUYmRCYmtGQ19URDdkd1o2em5Ub190TnozT1NvRjZMUk83blMtakNQYzNBekgxQVVkaldPczlycFE4c0F6aEJwTTZjT1BFN2g?oc=5",
+      "source": "The Hill",
+      "paywalled": false,
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-20T17:46:05.570Z",
+      "relevant": false,
+      "summary": "Analysis of Republicans breaking with Trump after midterm losses.",
+      "whyItMatters": "General politics with no evident AI policy angle.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-20T17:46:05.570Z"
+    },
+    {
+      "id": "a05b5f98cf81676a",
+      "title": "Lutnick Reveals an Uncomfortable Truth: China Holds Strong Hand in Chip Fight",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMV8zcUhsOHR2NkExXzRubUpwNlBwVjNNcnFhdHhVTnZLV2NHSTAyRUpLUG1PZnpZNGFuVzZNYUc2WHdRYVR6TVI4cHFydjBxdk1Xa1d1YVMxNzllem5IYjFialBQVFhONmpnZllidnhzYTYyM3dSVVdENXhrb3F5dnNCU1hpcUpZN1NuUDExcGJQTk5HWkFYM09iVEp5MEhjb0s5ejNoTFlJTnRzc2J0NDk5NA?oc=5",
+      "source": "The Wall Street Journal",
+      "paywalled": true,
+      "publishedAt": "2026-12-18T04:05:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-20T17:46:05.570Z",
+      "relevant": true,
+      "summary": "WSJ analysis says Lutnick's Senate testimony revealed China holds a strong hand in the chip fight.",
+      "whyItMatters": "Informs outlook for AI chip export policy toward China.",
+      "priority": "medium",
+      "category": "Administration",
+      "storyId": "27a839d981e46dd4",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-20T17:46:05.570Z"
     },
     {
       "id": "504cf6e7c62d19d8",
@@ -199,6 +302,24 @@
       "analyzedAt": "2026-12-18T16:16:57.455Z"
     },
     {
+      "id": "2288e7ebbc52f3b9",
+      "title": "Lutnick's close friendship with Trump tested at contentious Senate hearing",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa09nN2NkVEFMc29vc0JTMlViQkRzdFo5dDFpa2JkeUNKM1BCb2NJek5oenVLY3dfbE9NOE1EcFRNREZNWU84a2VuNjhLWmtJRVpRcnN1azRodGZrMmdhb3VfYUM0LXhnUl9yMTJKOEY3cVk3QWFTNkljVEpwc2h4OTdIRlQzcFlIWlVFZXhaV3hxT185X1RhMmN1M0tIdFhhY0tOLW1kV2JESFIwS1J3?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-17T20:33:14.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-20T17:46:05.570Z",
+      "relevant": true,
+      "summary": "Reuters reports Lutnick's friendship with Trump was tested at a contentious Senate hearing over the Nvidia matter.",
+      "whyItMatters": "Congressional oversight of Commerce on AI chip exports.",
+      "priority": "medium",
+      "category": "Congress",
+      "storyId": "27a839d981e46dd4",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-20T17:46:05.570Z"
+    },
+    {
       "id": "b6a8dc19f6f7fa9a",
       "title": "Pallone sets hearing with AI CEOs once Democrats control House",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjEyUndyX0pWaG1BU3pnalZEc0VnTjVIS01GdHdmUmY0OHlzbnZfR3l4Z0xqXzlYRkg1UTZrWl9zNFhlQzF5UTNQUWl0WFFCSmJPZFNfWk81SWhUamJmYVVlZGxLNnJONmlpdnpKWDFRZVZ5TXpSWEgyeXJGeWZycm1nMGtvdXI0cC00bGtRSFF6Z9IBlwFBVV95cUxPUW9Ba3oxeC1GTW9Mb2NuQW11MkFmS1pKRFJqRkg5bW95eDVFUUVNR1FmR1dXOTEzOFlWNF9ackR1cV85YmhMOGF3WlhIQ2NvRkdHRkk0QUpKaVJCcnotcVdnejBZTTFxd3VFTmU1emZFeE8wSF9nSW1IQTlhVkpiRWNRRkpYZ1pVbGNTTFZPMWI1YmtENnBN?oc=5",
@@ -265,6 +386,24 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-18T11:13:13.543Z"
+    },
+    {
+      "id": "61be918f3d88c9a9",
+      "title": "Lutnick’s Nvidia blame game backfires in Senate",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY2VDMmdmd09mSHd3MDVwNkd3eWpiNEp1U0Y5cEhJNHg1SlU3cEQ3Q2hRaGtxRUdVTlllbFZnSEZfck04ZEpvZmduYmtBWGw5OFExQjFkZlFtclVSa2oyV25OWUlXcnFsSV9pQ3pmTkNsY1NMVVU2czhMRFRzN3FmTl9Bd3dkTzM0ODdubHRyQm1xckw4VWZnT0tMYUY2Y0FzX20zb0ZaN3BSZDR4RzJvTQ?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T18:50:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-20T17:46:05.570Z",
+      "relevant": true,
+      "summary": "Politico reports Lutnick's attempt to blame others over Nvidia backfired at a Senate hearing.",
+      "whyItMatters": "Congressional oversight of Commerce on AI chip exports.",
+      "priority": "medium",
+      "category": "Congress",
+      "storyId": "27a839d981e46dd4",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-20T17:46:05.570Z"
     },
     {
       "id": "9e4e649682d20412",
@@ -3116,41 +3255,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-08T12:46:54.453Z"
-    },
-    {
-      "id": "428b901f942618d7",
-      "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX0piTzd1NGFSdzhCYzhSeUJxZTJYRC1kakM2b2hnZ3NPY1RPUlNMSGozdC1GNDVyU3hjX2VqODlGcDlyeTFjRUJUbVE4ZXFyejd3LW9UMkpYaVBwYm40RXFVSDZybG9EeDFsMzdmbUlDOWhYdllGRWcyS0JPbWlJME9MQkVkTlVXb19jaXZXN1JIQUFxWUxfZy11NWVZUGZPT19NME53R0xjVXFFalo0UmhtWHZyTTlaT3oxSzVZb3Z0LXc?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-06T16:45:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-06T21:17:24.494Z",
-      "relevant": true,
-      "summary": "A senator says legislation restricting exports of chipmaking equipment, tied to China curbs, may slip into next year rather than pass this session.",
-      "whyItMatters": "Signals the timing of Congress's AI and semiconductor export control legislation.",
-      "priority": "medium",
-      "category": "Congress",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-06T21:17:24.494Z"
-    },
-    {
-      "id": "71a23c5f339749e1",
-      "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5",
-      "source": "The New York Times",
-      "paywalled": true,
-      "publishedAt": "2026-12-06T16:41:43.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-07T12:46:53.623Z",
-      "relevant": true,
-      "summary": "Republican lawmakers are pressing Commerce Secretary Howard Lutnick to explain Nvidia AI chip exports to China. The pressure follows the Nvidia controversy covered in other outlets.",
-      "whyItMatters": "Congressional scrutiny of Commerce over AI chip export controls could shape AI trade and national security policy.",
-      "priority": "medium",
-      "category": "Congress",
-      "storyId": "e5dc572e5a047740",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-07T12:46:53.623Z"
     }
   ]
 }
