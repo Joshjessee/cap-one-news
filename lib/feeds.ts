@@ -151,6 +151,7 @@ function escapeRegExp(s: string): string {
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 const RETRY_WAITS_MS = [5_000, 15_000]; // How long to wait before each retry
+const GOOGLE_GAP_MS = 1_500; // Pause between Google News searches (plus up to 1s extra)
 
 /**
  * Download a page. If the site says "too many requests" (HTTP 429) or is briefly
@@ -230,17 +231,24 @@ export async function fetchTopicArticles(
   let feedsFailed = 0;
   // Outlets whose own feed we read successfully; Google results for them are dropped below.
   const directSources = new Set<string>();
-  const googleJobs = queries.map(async (q) => {
-    try {
-      const found = parseGoogleNewsRss(await fetchText(googleNewsUrl(q)));
-      console.log(`  ✓ ${found.length.toString().padStart(3)} from Google News: ${q}`);
-      return found;
-    } catch (err) {
-      console.warn(`  ✗ Google News query failed (${q}): ${(err as Error).message}`);
-      feedsFailed++;
-      return [];
+  // Google searches go one at a time with a short pause between them. Sending them all at
+  // once looked like a flood to Google, which sometimes refused the whole batch (429/503).
+  const googleSearches = (async () => {
+    const results: RawArticle[][] = [];
+    for (const [i, q] of queries.entries()) {
+      if (i > 0) await sleep(GOOGLE_GAP_MS + Math.random() * 1_000);
+      try {
+        const found = parseGoogleNewsRss(await fetchText(googleNewsUrl(q)));
+        console.log(`  ✓ ${found.length.toString().padStart(3)} from Google News: ${q}`);
+        results.push(found);
+      } catch (err) {
+        console.warn(`  ✗ Google News query failed (${q}): ${(err as Error).message}`);
+        feedsFailed++;
+        results.push([]);
+      }
     }
-  });
+    return results;
+  })();
 
   const otherJobs: Promise<RawArticle[]>[] = [];
   for (const feed of topic.directFeeds ?? []) {
@@ -275,7 +283,8 @@ export async function fetchTopicArticles(
     );
   }
 
-  const [fromGoogle, fromOthers] = await Promise.all([Promise.all(googleJobs), Promise.all(otherJobs)]);
+  // Other sites (NIST, Federal Register) are fetched at the same time as the Google searches.
+  const [fromGoogle, fromOthers] = await Promise.all([googleSearches, Promise.all(otherJobs)]);
   const articles = dedupe([
     ...fromOthers.flat(),
     ...fromGoogle
@@ -283,7 +292,7 @@ export async function fetchTopicArticles(
       .filter((a) => !directSources.has(a.source))
       .filter((a) => passesStrictOutlets(a, topic)),
   ]);
-  return { articles, feedsTried: googleJobs.length + otherJobs.length, feedsFailed };
+  return { articles, feedsTried: queries.length + otherJobs.length, feedsFailed };
 }
 
 /** False for a Google result from a "strict" outlet that doesn't mention what the topic is about. */
