@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-21T00:23:41.476Z",
+  "updatedAt": "2026-12-21T11:13:05.983Z",
   "briefing": [
     "The Senate passed AI chip export control bills amid the Nvidia controversy and sent them to the House for votes, a key decision point for federal AI policy. (CNBC, Bloomberg)",
     "Bloomberg analysis of Commerce Secretary Lutnick's remarks about Treasury Secretary Bessent and USTR Greer raises questions about how the Administration is handling the Nvidia chip dispute, which could affect the export control debate. (Bloomberg)",
@@ -3222,74 +3222,6 @@
       "storyId": "74ad1e04e6a92e9d",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-08T12:46:54.453Z"
-    },
-    {
-      "id": "cad0e465f5238c0c",
-      "title": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
-      "source": "The New York Times",
-      "paywalled": true,
-      "publishedAt": "2026-12-07T10:06:06.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-08T12:46:54.453Z",
-      "relevant": true,
-      "summary": "NYT fact-checks Trump's statements on Nvidia's chips, AI and data centers.",
-      "whyItMatters": "It clarifies the administration's claims on AI chips and infrastructure, which inform policy direction.",
-      "priority": "medium",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-08T12:46:54.453Z"
-    },
-    {
-      "id": "8811daa4d2e6e584",
-      "title": "StanChart Restores Mobile Banking Services After Major Outage",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekE3RFFTTnRabE40bjNNTGNwWklQMThEZzlIUHFWVkpIb2M0ZzM2d2VFT2llTFFfZk55V25Id2lYc0s3eW9zVWVpZS1RTVgyUWRLOFNRRUR3ME5udFBIbV8wOEZHZGtNR0I0LVhuLVZHT1RPcHl1TjlLVXQ0eW90bkZGVWc4anZDOEViNWVXaWdYYk1Ob0lxTndoUXFVTkhVdDRSSDA1X0VYWVc0VWtmUklB?oc=5",
-      "source": "Bloomberg",
-      "paywalled": true,
-      "publishedAt": "2026-12-07T09:51:33.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-07T12:46:53.623Z",
-      "relevant": false,
-      "summary": "Standard Chartered restored its mobile banking services after a major outage. The headline gives no sign of an AI or government policy angle.",
-      "whyItMatters": "It is a bank operations story with no evident federal AI policy relevance.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-07T12:46:53.623Z"
-    },
-    {
-      "id": "0a24f6e2619217e6",
-      "title": "COINS NPRM",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ta0F1Nmc3bXlReFhyMmxqQzNYcllwYmdibEZEVEdLUXBoUzU3RDY5Z2xkWUN5VkJ3VzhfUmZ5MF92ckNLTktrcEo0UGxFLWwwZ2V1UjRZTk1KeWx2b3BhNFVaUEdjcTF6?oc=5",
-      "source": "U.S. Treasury",
-      "paywalled": false,
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-13T05:13:43.783Z",
-      "relevant": false,
-      "summary": "Treasury posted a COINS notice of proposed rulemaking, with no details provided.",
-      "whyItMatters": "No evident AI link from the headline alone.",
-      "priority": "low",
-      "category": "Treasury",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-13T05:13:43.783Z"
-    },
-    {
-      "id": "b444e2b08ff388e2",
-      "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU5XN3hWT25BN2JxSGc4eXJXUVV5RjFfN2lINGh5V3FOa2FqQnVJRWY0b09WUGlRaXZJUmFPWW1UbkpldmxvNEZtVHVTV0pwTy1uX0wyYmhBQzZZQm9YdGtGT0gxVlQ5dXZnTzFKak02WUNPNWZfdVROZnR1VlN1MWtSdHEtaVN1aDIwRFgxcXBtLXJ1eUhMLS1wMVpyX3EwRUI4MlBHN2tGUFlMeWJTb3Vna2g?oc=5",
-      "source": "Bloomberg",
-      "paywalled": true,
-      "publishedAt": "2026-12-07T06:43:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-07T12:46:53.623Z",
-      "relevant": false,
-      "summary": "Bloomberg reports that AI computing 'neocloud' providers are expected to spend about 40% less on data center problems. This is industry and market coverage.",
-      "whyItMatters": "It has no clear government or policy action, so it is of limited use to the policy team.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-07T12:46:53.623Z"
     }
   ]
 }

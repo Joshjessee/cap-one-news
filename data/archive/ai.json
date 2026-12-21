@@ -2,6 +2,23 @@
   "topic": "ai",
   "articles": [
     {
+      "id": "cad0e465f5238c0c",
+      "title": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-07T10:06:06.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-08T12:46:54.453Z",
+      "relevant": true,
+      "summary": "NYT fact-checks Trump's statements on Nvidia's chips, AI and data centers.",
+      "whyItMatters": "It clarifies the administration's claims on AI chips and infrastructure, which inform policy direction.",
+      "priority": "medium",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-08T12:46:54.453Z"
+    },
+    {
       "id": "428b901f942618d7",
       "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX0piTzd1NGFSdzhCYzhSeUJxZTJYRC1kakM2b2hnZ3NPY1RPUlNMSGozdC1GNDVyU3hjX2VqODlGcDlyeTFjRUJUbVE4ZXFyejd3LW9UMkpYaVBwYm40RXFVSDZybG9EeDFsMzdmbUlDOWhYdllGRWcyS0JPbWlJME9MQkVkTlVXb19jaXZXN1JIQUFxWUxfZy11NWVZUGZPT19NME53R0xjVXFFalo0UmhtWHZyTTlaT3oxSzVZb3Z0LXc?oc=5",

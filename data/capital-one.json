@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-20T17:45:33.218Z",
+  "updatedAt": "2026-12-21T11:12:56.186Z",
   "briefing": [
     "Interim U.S. Attorney Jeanine Pirro criticized JPMorgan Chase and Capital One over alleged 'debanking' of Trump and conservatives, but said no federal laws were broken; the DOJ report also drew fire at other banks. (CNBC, Politico, The Hill, Banking Dive)",
     "The New York Times reports that records suggest JPMorgan closed Trump's accounts over the Jan. 6 riot but did not break the law, adding context to the debanking report that also named Capital One. (The New York Times)",
@@ -2959,41 +2959,6 @@
       "whyItMatters": "Capital One's card network strategy after the Discover deal affects competition and payments policy.",
       "priority": "medium",
       "category": "Business & Earnings",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-07T23:51:24.461Z"
-    },
-    {
-      "id": "ff1c1cd4aec6d9a6",
-      "title": "Waiting for AOC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0J0ZmtLc1V4a1JydzBtWHBNMGl0YS1RZHh4UXF0d3JGQVR0Vm9vT2FzOUw4aHdjdm4wbF9JZ1NLRHNDUDlwMlEydXRFNmJia2V0QVRCSHBHLTZBWkxTWUJlRjNDNjNWMTI5SW55UGlHU1hUTzBGemlUTTdKVmRBbFBWWWNnUFU1?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-07T11:04:26.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-07T12:46:50.241Z",
-      "relevant": false,
-      "summary": "Politico piece titled \"Waiting for AOC\", evidently about political speculation around Rep. Alexandria Ocasio-Cortez. Nothing in the headline indicates it concerns Capital One.",
-      "whyItMatters": "No evident Capital One connection from the headline, so the team likely needn't read it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-07T12:46:50.241Z"
-    },
-    {
-      "id": "f93d2f8f3ac36ecc",
-      "title": "Kennedy Center Honors move across town on Monday as the venue itself is closed for repairs",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjB1RC1nWG9KUlplWmgzUEI4ODlVd041SnpfZEdIN2pRbjJpbVhPRkpsSktRZDBlZVpLTlFEaGxHZmY0TjhCVlJWU0cxeVJYTmhCcE1VN3lPV095M1pEUjB4clFOcDdzWm96OTBmelBLZUhrenVpOHVpOXNQaVJ2LWNrRdIBgwFBVV95cUxOQjB1RC1nWG9KUlplWmgzUEI4ODlVd041SnpfZEdIN2pRbjJpbVhPRkpsSktRZDBlZVpLTlFEaGxHZmY0TjhCVlJWU0cxeVJYTmhCcE1VN3lPV095M1pEUjB4clFOcDdzWm96OTBmelBLZUhrenVpOHVpOXNQaVJ2LWNrRQ?oc=5",
-      "source": "The Hill",
-      "paywalled": false,
-      "publishedAt": "2026-12-07T05:01:06.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-07T23:51:24.461Z",
-      "relevant": false,
-      "summary": "The Kennedy Center Honors move to another venue Monday while the Kennedy Center is closed for repairs.",
-      "whyItMatters": "Not about Capital One.",
-      "priority": "low",
-      "category": "Other",
-      "storyId": "79b71e86f9d8aa6d",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-07T23:51:24.461Z"
     }
