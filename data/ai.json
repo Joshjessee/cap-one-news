@@ -1,13 +1,12 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-20T17:46:05.570Z",
+  "updatedAt": "2026-12-21T00:23:41.476Z",
   "briefing": [
-    "A chip export controls bill passed the Senate and now heads to the House for a vote, a key decision point for AI chip policy. (Bloomberg)",
-    "Bloomberg opinion and NYT coverage add context on the Nvidia chip controversy: Lutnick's remarks about Bessent and Greer raise questions about how the administration handles chip rules, and Jensen Huang's lobbying of presidents on China shows Nvidia's influence on export policy. (Bloomberg, The New York Times)",
-    "FAA officials are reportedly pushing, largely privately, for AI to take over some air traffic control duties, a sign of growing federal agency interest in operational AI. (The New York Times, The Hill)",
-    "For banks, American Banker looks at how institutions can make agentic commerce trustworthy, relevant to AI in financial services and future oversight expectations. (American Banker)"
+    "The Senate passed AI chip export control bills amid the Nvidia controversy and sent them to the House for votes, a key decision point for federal AI policy. (CNBC, Bloomberg)",
+    "Bloomberg analysis of Commerce Secretary Lutnick's remarks about Treasury Secretary Bessent and USTR Greer raises questions about how the Administration is handling the Nvidia chip dispute, which could affect the export control debate. (Bloomberg)",
+    "FAA officials are reportedly pushing, largely privately, for AI to take over some air traffic control duties, a sign of growing federal agency interest in operational AI use. (The New York Times, The Hill)"
   ],
-  "briefingUpdatedAt": "2026-12-20T17:46:05.570Z",
+  "briefingUpdatedAt": "2026-12-21T00:23:41.476Z",
   "articles": [
     {
       "id": "477f7484d73ccce2",
@@ -42,6 +41,41 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-19T17:38:15.774Z"
+    },
+    {
+      "id": "8c499dec28db2c59",
+      "title": "Senate passes bipartisan measure to stem health care costs",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDdBQ2lhYTludGNXUGt2c0xxZTg0OC0zT0FWOERjcEluT2JNYjBDUEhKNk10aTNQNFU3UFZWanY2bXhKM0o2aU9kS3ktN1FJeDBra3ZvalZxVmREaEE3bU45OHlSQjMzWjZRYldLenpNX2pVa3ppbUxuYTFPNXhKMTBaQ0R4RU8ycGRFQnhLMnVWZFFjVURONUs2em4?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-20T19:31:59.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-21T00:23:41.476Z",
+      "relevant": false,
+      "summary": "The Senate passed a bipartisan measure aimed at reducing health care costs. The headline gives no indication of an AI or technology angle.",
+      "whyItMatters": "Not about AI policy, so this team can skip it.",
+      "priority": "low",
+      "category": "Congress",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-21T00:23:41.476Z"
+    },
+    {
+      "id": "d08e87672e3d95cd",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-12-20T17:39:54.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-21T00:23:41.476Z",
+      "relevant": true,
+      "summary": "The Senate approved AI chip export control bills amid the Nvidia scandal and sent them to the House for votes.",
+      "whyItMatters": "Congressional action on AI chip export controls is a concrete legislative step that could affect AI supply chains and broader AI policy.",
+      "priority": "high",
+      "category": "Congress",
+      "storyId": "c7dca405308a4a1a",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-21T00:23:41.476Z"
     },
     {
       "id": "c7dca405308a4a1a",
@@ -214,6 +248,24 @@
       "storyId": "27a839d981e46dd4",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-20T17:46:05.570Z"
+    },
+    {
+      "id": "f46cbda72a9440ab",
+      "title": "The Latest: Commerce Secretary Lutnick shifts blame over Nvidia sales in combative Senate hearing",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjNBVGotWkRKWFhZRVNSN2FHNnBLYVI4akhPS0JsRFJ3TkZXS2l1NEk2Zjk4dW5uMFVjZFlxZnF2VlZHU05qNzFQYUZfVlhOQXQxcG03NXI2RE4zMHVJYmZWYUstcndFQXdsT012bXEzdXVxSmp6YkxlcGgwdGk2Y0xBT0V1Nzd6ZTFud0pabms0LVRnT3psREpUUG1VS2NSSEJMbUw1cXQxWHRKUU1uZ18xWHN5eEJIR01VQ2FlZHQwbW82bEZncGFENFc1VlR4Q00zYzlodTlIem8?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-18T03:01:18.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-21T00:23:41.476Z",
+      "relevant": true,
+      "summary": "Commerce Secretary Lutnick shifted blame over Nvidia chip sales during a combative Senate hearing.",
+      "whyItMatters": "The hearing shows congressional scrutiny of Commerce's handling of AI chip exports, which shapes federal AI and export policy.",
+      "priority": "medium",
+      "category": "Administration",
+      "storyId": "27a839d981e46dd4",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-21T00:23:41.476Z"
     },
     {
       "id": "504cf6e7c62d19d8",
@@ -3238,23 +3290,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-07T12:46:53.623Z"
-    },
-    {
-      "id": "4f79bd1b8de80636",
-      "title": "F-16 that went down near Iran was mistakenly targeted by U.S. aircraft, military says",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSU9INVo2VUt1V0VELUcwdXlYakpCRU5OZ09VbmdwU21ZdjVVVnd5LVJaNkpra2hfXzlmVUlrTkJyNFpGcFRxd1o2TE5PcGJZMzd5MDZvMmVVT3d0OGhOTlZ1UGx1SnpwSzZhNlRfQ1JmSlJRQWJ2T0FMZTFLOHlqd3I0VDQ3NkxmOEhfbGcxNUpqbTZUTzJrMktSal9KWjlQcGdUQmlMUHpiS21KbUUyYk15UVpfUEpKQjFuVGhWUGYzSTBFa2pkY2lvT091S2NSV284aXpiSll1YTA?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-06T22:31:43.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-08T12:46:54.453Z",
-      "relevant": false,
-      "summary": "The military says a U.S. aircraft mistakenly targeted an F-16 that went down near Iran.",
-      "whyItMatters": "It is a military incident with no AI policy angle.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-08T12:46:54.453Z"
     }
   ]
 }
