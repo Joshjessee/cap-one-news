@@ -1,12 +1,11 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-22T17:35:20.940Z",
+  "updatedAt": "2026-12-22T23:11:09.310Z",
   "briefing": [
-    "Capital One agreed to buy online auto marketplace Cars.com in a deal valued at about $993 million, deepening its push into auto finance and lending. (Reuters, Bloomberg, CNBC, Banking Dive, The Wall Street Journal, American Banker)",
-    "The acquisition comes as Americans borrow more, and for longer terms, to buy vehicles, which AP frames as the backdrop for Capital One's move. (Associated Press)",
-    "Policy team note: the deal pairs a major auto lender with a vehicle-shopping platform, so regulatory review and consumer-protection scrutiny of auto lending may be relevant going forward. (American Banker, Reuters)"
+    "Capital One agreed to buy online auto marketplace Cars.com for about $993 million, a deal that deepens its push into auto lending and finance and will likely draw regulatory review as it follows the Discover acquisition. (Reuters, Bloomberg, CNBC, Banking Dive, The Wall Street Journal)",
+    "The acquisition comes as Americans borrow more, and for longer terms, to buy vehicles, which puts Capital One's expanding auto finance business in a broader consumer-credit context policymakers are watching. (Associated Press, American Banker)"
   ],
-  "briefingUpdatedAt": "2026-12-22T02:11:28.169Z",
+  "briefingUpdatedAt": "2026-12-22T23:11:09.310Z",
   "articles": [
     {
       "id": "38d936b650fccd52",
@@ -2827,23 +2826,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-10T00:55:45.868Z"
-    },
-    {
-      "id": "8af4d3da04a108fb",
-      "title": "Video: Trump Celebrates Kennedy Center Honors at Capital One Arena",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkx5dGsyZ05jUEMwNllmODZPajVHOUdyZFZCSWFST3JaUUJQczNoUDd0U21MQTB2c25ia3lLdG85WXRBRENiRDNoOHJMWG9iZkNfWXVockdCdTJfNGJnT002aGlGS1VOcWJtX0txa2xMZHkyOER4V29DUFdvVjFCbUIzczNLNEVC?oc=5",
-      "source": "The New York Times",
-      "paywalled": true,
-      "publishedAt": "2026-12-08T20:04:53.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-08T21:57:58.870Z",
-      "relevant": false,
-      "summary": "A video about Trump celebrating the Kennedy Center Honors at Capital One Arena. The company appears only as the venue name.",
-      "whyItMatters": "Capital One is only a venue name here, so there is no policy relevance.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-08T21:57:58.870Z"
     }
   ]
 }
