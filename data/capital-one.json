@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-22T11:12:58.423Z",
+  "updatedAt": "2026-12-22T17:35:20.940Z",
   "briefing": [
     "Capital One agreed to buy online auto marketplace Cars.com in a deal valued at about $993 million, deepening its push into auto finance and lending. (Reuters, Bloomberg, CNBC, Banking Dive, The Wall Street Journal, American Banker)",
     "The acquisition comes as Americans borrow more, and for longer terms, to buy vehicles, which AP frames as the backdrop for Capital One's move. (Associated Press)",
@@ -2844,40 +2844,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-08T21:57:58.870Z"
-    },
-    {
-      "id": "d1235d592e3d94d6",
-      "title": "Pictures of the Day | December 8, 2026",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YN1hSbHQ2S0o1SDFWVEN1UWVfWkNvR1h5Y2JCazRudzVrSGdmRm9mRkVOVmV2S3NEQll6aEJnZ1RYcE1DS1k1RUJ6VzRzay1JeXJJRHRDZWxSQjVmamNuSmdtb3o3MXNQOTVBTVJDQVJRUzlfTnFoS3psTWlkZw?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-08T14:19:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-08T21:57:58.870Z",
-      "relevant": false,
-      "summary": "A Reuters photo roundup for December 8, 2026. Nothing in the headline indicates any link to Capital One.",
-      "whyItMatters": "No evident connection to Capital One or its policy interests.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-08T21:57:58.870Z"
-    },
-    {
-      "id": "423b4de027b3a1d6",
-      "title": "A year after hosting Kennedy Center Honors, Trump takes a seat",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelk0V1ZxdnR1YWNaS1A2NG52QTJUenJoelRlWkxueHU3SnlrVUN4S28ydUU4ckZVSGJWNVhtcWZ0eFRZSHc2cWs0RHE4Uk5oYU1EUkRFSVh6OVc1Tmo4OHBhd2ttN1lxMG9nTVlUemE2V1BhZkJlcTU0S3h1WUgyZ1BFNWs2djFwenBMbWhyaFQtT1VzR1F5bzNVNllER2EzMXRyMU4wc2hBTkRRTm5WdmMybEs?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-08T12:07:45.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-08T12:46:48.385Z",
-      "relevant": false,
-      "summary": "Coverage of Trump attending the Kennedy Center Honors a year after hosting. The headline does not mention Capital One.",
-      "whyItMatters": "No evident connection to Capital One; likely only a passing or name-only mention.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-08T12:46:48.385Z"
     }
   ]
 }

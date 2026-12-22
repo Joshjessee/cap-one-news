@@ -1,14 +1,30 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-22T11:13:19.691Z",
+  "updatedAt": "2026-12-22T17:35:37.037Z",
   "briefing": [
-    "Congress has completed passage of AI chip export control legislation: the Senate approved the bills over the weekend, the House followed on Dec. 21, and they now go to President Trump for signature, amid backlash over the Nvidia scandal. (Bloomberg, CNBC, Reuters)",
-    "Markets are watching AI-related stocks closely after the Senate vote to tighten chip export controls, which adds pressure around the bills' final passage. (CNBC)",
-    "Nvidia's board told Congress it had to bring Jensen Huang back, as the company's scandal draws continued congressional scrutiny that could shape follow-on oversight of AI chip policy. (The New York Times)",
-    "Sen. Elissa Slotkin warned of a potential 'cyber 9/11' and urged Congress to act, a signal of continued interest in cyber and security legislation. (Axios)"
+    "Congress has completed passage of AI chip export control legislation and sent it to President Trump for signature, driven by backlash over the Nvidia scandal. The Senate approved the bills first and the House followed on Dec. 21. (Bloomberg, CNBC, Reuters)",
+    "Nvidia's board told Congress it had to bring Jensen Huang back, as the company's scandal continues to draw congressional scrutiny even as the export control bills clear. (The New York Times)",
+    "The Trump administration is relying on existing laws rather than new legislation to address emerging AI threats, signaling its preferred approach to AI governance. (Axios)"
   ],
-  "briefingUpdatedAt": "2026-12-22T11:13:19.691Z",
+  "briefingUpdatedAt": "2026-12-22T17:35:37.037Z",
   "articles": [
+    {
+      "id": "546fdfdba0f5f4c6",
+      "title": "Trump bets old laws can contain new AI threats",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFdQZVEwdXZzb3g5ZzZ2TEVvWkQzUTEwaEpXNkZ0Z3Q3SDJaamxxNnFVeEQ0WEQ0TzJqSWVnZVVFSTQ3Y2l6cHJkVjNaaEtkbVRBa0RuNThNdEpjYkN6dG13ZnYza2ZWXzlpNUpQNmJ5Y0R5ckJ0ZmJZM3pOOHIxSg?oc=5",
+      "source": "Axios",
+      "paywalled": false,
+      "publishedAt": "2026-12-22T17:12:39.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-22T17:35:37.037Z",
+      "relevant": true,
+      "summary": "Axios reports that the Trump administration is relying on existing laws, rather than new legislation, to address emerging AI threats.",
+      "whyItMatters": "Signals the administration's regulatory approach, which could shape how existing statutes are applied to AI in financial services.",
+      "priority": "medium",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-22T17:35:37.037Z"
+    },
     {
       "id": "aeaa2b06d66ac848",
       "title": "Inside the Democrats’ AI-powered ‘election protection’ operation",
@@ -285,6 +301,23 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-20T17:46:05.570Z"
+    },
+    {
+      "id": "4d00d47d9016aca5",
+      "title": "How Jensen Huang worked his way into Trump’s inner circle",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEFycEp2ckw2Z3k1Y2lYRTkzVEZoelBaU1pScVhCaEJaVlZSajRfVVNEbTcxalFHaDZCQUZHdGpRY2xvZDRLWmRQZDhlNUN5YmRadVloMDRrUFctWGpsME9UWE8xVDVYVFpGdkdxb0k3TnZCR01DUlBCbC1qZl9IM0d5d3U0NmV2a2NVaDZmUWs4aUVjSVJ2TDFna05MWnBwWWc?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-22T17:35:37.037Z",
+      "relevant": true,
+      "summary": "The Washington Post profiles how Nvidia CEO Jensen Huang built close ties with President Trump and his circle.",
+      "whyItMatters": "Background on industry influence over chip and AI policy, relevant to the export control debate, but it is a profile rather than a federal action.",
+      "priority": "low",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-22T17:35:37.037Z"
     },
     {
       "id": "c8c6399f18dedc30",
@@ -1303,6 +1336,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T11:12:56.750Z"
+    },
+    {
+      "id": "b53c30e51e2ff5d6",
+      "title": "PRIVILEGED/CONFIDENTIAL/DELIBERATIVE/PRE-DECISIONAL 1 PRIVILEGED/CONFIDENTIAL/DELIBERATIVE/PRE-DECISIONAL FROM: SUPER INTELLIGEN",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQnBGUlJjLXdVZUV6S2l6ZFUtcjFlZnRMbUVIbUZJRi15X1FoNDNLRDY1Q1NPV1NlM09nY1I2Wk9HNFhtcGhqT3Q5V0ZsNDFRZUlnSk9ndDhJSVQ3a19sLXhpNkpTNkZMOHV6TXctSjFYUnZIeHZ4bGQxY1E0ZUNUTzRVR1NWWW8xSk5LSnZB?oc=5",
+      "source": "The White House",
+      "paywalled": false,
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-22T17:35:37.037Z",
+      "relevant": false,
+      "summary": "The headline is a garbled privileged/pre-decisional memo header from a White House page. The topic cannot be determined from the information given.",
+      "whyItMatters": "There is not enough information to tie this to AI policy, so it likely needs no attention unless the full document is checked.",
+      "priority": "low",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-22T17:35:37.037Z"
     },
     {
       "id": "ed82a72ab02ee55a",
@@ -3189,23 +3239,6 @@
       "summary": "Personal finance piece on adjusting bond holdings amid a rocky stock market.",
       "whyItMatters": "Not about AI policy.",
       "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-08T21:58:05.748Z"
-    },
-    {
-      "id": "68c331bb0a627dc2",
-      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5",
-      "source": "CNBC",
-      "paywalled": false,
-      "publishedAt": "2026-12-08T12:00:01.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-08T21:58:05.748Z",
-      "relevant": true,
-      "summary": "Microsoft's president says AI is 'slipping beyond our control' and calls for safety regulation.",
-      "whyItMatters": "A major industry leader's call for AI safety rules may shape the debate in Congress and the Administration.",
-      "priority": "medium",
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-08T21:58:05.748Z"
