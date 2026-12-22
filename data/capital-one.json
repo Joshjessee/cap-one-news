@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-22T02:11:28.169Z",
+  "updatedAt": "2026-12-22T11:12:58.423Z",
   "briefing": [
     "Capital One agreed to buy online auto marketplace Cars.com in a deal valued at about $993 million, deepening its push into auto finance and lending. (Reuters, Bloomberg, CNBC, Banking Dive, The Wall Street Journal, American Banker)",
     "The acquisition comes as Americans borrow more, and for longer terms, to buy vehicles, which AP frames as the backdrop for Capital One's move. (Associated Press)",
@@ -2878,75 +2878,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-08T12:46:48.385Z"
-    },
-    {
-      "id": "f1c60a5dc2230d45",
-      "title": "Trump celebrates Kennedy Center Honors that was moved across town with the venue closed for repairs",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMnd1dWh0UmxFbFc3eVBDa1M2UXlVVlZrWDlhUkNmQnNmaEp3cDZEa3d0UDcxUEpjWFhoZmxhVGlWNnVNQWRDNzJyNkxqV2RReFdoTGt3RzNYYWFwcmgtRWVKMC05UU5lcmR0aUliYThpWVRldkNEczRXc3RsZVVuMmZNcnFIMmx5bGN0UkJyVEtTTWh1aTlxei1xZUM5OEljZUpXcnExc1I2dWo3U1FDNFVoTnNnWEpYUFhIWHdLN2YyYUk?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-08T11:07:07.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-08T12:46:48.385Z",
-      "relevant": false,
-      "summary": "Trump celebrates the Kennedy Center Honors, held at another venue because the Kennedy Center is closed for repairs.",
-      "whyItMatters": "No evident Capital One link; probably a name-only mention such as Capital One Arena.",
-      "priority": "low",
-      "category": "Other",
-      "storyId": "423b4de027b3a1d6",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-08T12:46:48.385Z"
-    },
-    {
-      "id": "a828c0d183767782",
-      "title": "Trump celebrates Kennedy Center Honors that was moved across town with the venue closed for repairs",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CQURrTG91dTJKSVNGTUJ2eHMxSk1KcDNqLVBkUVUxZ2dqYUI0a3Y0alk2LVExRVc0MUFSU0taVFc0RkxGMzF5RDdQOEtYSjU0ZW1zZG9vNVAxa180d0FtR2ZjVmlNZklEZkVqemFjZF82MzFLejhvNm1GUUVnQdIBgwFBVV95cUxOQjB1RC1nWG9KUlplWmgzUEI4ODlVd041SnpfZEdIN2pRbjJpbVhPRkpsSktRZDBlZVpLTlFEaGxHZmY0TjhCVlJWU0cxeVJYTmhCcE1VN3lPV095M1pEUjB4clFOcDdzWm96OTBmelBLZUhrenVpOHVpOXNQaVJ2LWNrRQ?oc=5",
-      "source": "The Hill",
-      "paywalled": false,
-      "publishedAt": "2026-12-08T05:25:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-10T12:46:58.665Z",
-      "relevant": false,
-      "summary": "Trump celebrates the Kennedy Center Honors, held at a different venue because the Kennedy Center is closed for repairs.",
-      "whyItMatters": "No connection to Capital One evident from the headline.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-10T12:46:58.665Z"
-    },
-    {
-      "id": "782d5e9fdb7b9c04",
-      "title": "Trump says Kennedy Center with neoclassical columns just one concept under consideration",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR1FCcDhWS1dLMGV1bXlCNTFoSHVaOURBeEctRkM2ZTBycmNPUHUtUWJPdmszMDM2QkxhdVV4VUdFWU9PYlNMLW9TWHJIc3FpMHNyUnF0MW5vWlhuTi0zYlRRWDIxQWRGbFdPRnpnT2FXSkFJOVhKTHcyRDNUR0Jvb3hxLXhJZUNBeGYwcVNIYXB0Z2pHeHRCNm4waXZJY1BNMEh5YW12SGFLaHdmY0JKdmU0OC1QOTFxMEJZ?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-08T05:20:59.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-08T12:46:48.385Z",
-      "relevant": false,
-      "summary": "Trump says a Kennedy Center design with neoclassical columns is just one concept under consideration.",
-      "whyItMatters": "Not about Capital One; no apparent relevance to the policy team.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-08T12:46:48.385Z"
-    },
-    {
-      "id": "d3acfaa9f422f8a7",
-      "title": "At Kennedy Center Honors, Trump Celebrates the Arts and His Court Win",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEg2SXZaZXktQXB6LVJqdENNRHF6b2JKUWVtamlXR1Q5N21hUnZvRUxJckFVMW5IeExIQ0U2eFBFaFlQXzVhOG1ydlU2aUVIYTB3Ym5zLWczc2NMMkl6eWhWVDhROUdWSEVHZ3BSQkUySzdWMDl1UUV4SEVra29yZGhmbW4?oc=5",
-      "source": "The New York Times",
-      "paywalled": true,
-      "publishedAt": "2026-12-08T03:49:50.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-10T00:55:45.868Z",
-      "relevant": false,
-      "summary": "The New York Times covers the Kennedy Center Honors, where Trump celebrated the arts and a recent court win. The headline gives no sign of any Capital One connection.",
-      "whyItMatters": "No evident Capital One link, so the policy team can skip it.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-10T00:55:45.868Z"
     }
   ]
 }
