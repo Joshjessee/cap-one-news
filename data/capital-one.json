@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-22T23:11:09.310Z",
+  "updatedAt": "2026-12-23T11:12:58.063Z",
   "briefing": [
     "Capital One agreed to buy online auto marketplace Cars.com for about $993 million, a deal that deepens its push into auto lending and finance and will likely draw regulatory review as it follows the Discover acquisition. (Reuters, Bloomberg, CNBC, Banking Dive, The Wall Street Journal)",
     "The acquisition comes as Americans borrow more, and for longer terms, to buy vehicles, which puts Capital One's expanding auto finance business in a broader consumer-credit context policymakers are watching. (Associated Press, American Banker)"
@@ -182,6 +182,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-21T19:50:49.171Z"
+    },
+    {
+      "id": "7bbb72c65d057e6d",
+      "title": "America just passed its biggest energy law in years. How will it work?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzBqQjk3eUdCbFo2R0llTzlOVkZJQVBtWnlXU0swRVo5UmpjSWJKNnRoZHBQeUFxaDBxWF9iZTBWMVBYT1RrQy0yb3VSc0Zyb0oyQWFNMk1ScUJCSU92SkRaZEZNdG9xSTRvalY3T2tZU0piSlF3aENlWUs4WXlGU3B6VnhMR3pFWXoyaTU2LUN0T3hKcHIxUlVlV2ZlcTJ6aGtvV1ZCMDJhWGpDSVRqdXlYQ3FLc2llRUE?oc=5",
+      "source": "Politico",
+      "paywalled": false,
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-23T11:12:58.063Z",
+      "relevant": false,
+      "summary": "Politico piece on a newly passed major US energy law and how it will be implemented. Nothing in the headline indicates Capital One is involved.",
+      "whyItMatters": "No evident Capital One connection, so the policy team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-23T11:12:58.063Z"
     },
     {
       "id": "31bc78c58d8604ff",
