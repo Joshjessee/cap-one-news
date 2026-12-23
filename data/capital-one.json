@@ -1,12 +1,29 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-23T11:12:58.063Z",
+  "updatedAt": "2026-12-23T17:22:36.142Z",
   "briefing": [
     "Capital One agreed to buy online auto marketplace Cars.com for about $993 million, a deal that deepens its push into auto lending and finance and will likely draw regulatory review as it follows the Discover acquisition. (Reuters, Bloomberg, CNBC, Banking Dive, The Wall Street Journal)",
     "The acquisition comes as Americans borrow more, and for longer terms, to buy vehicles, which puts Capital One's expanding auto finance business in a broader consumer-credit context policymakers are watching. (Associated Press, American Banker)"
   ],
   "briefingUpdatedAt": "2026-12-22T23:11:09.310Z",
   "articles": [
+    {
+      "id": "bc3b5abe868e8f52",
+      "title": "D.C. wants a women's hockey team. What's standing in the way?",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBocjhYd0QzWm1kNTJmRkJQMkhDU1RtZ203MkNBX1RxR25uRHFkVC0tQ0ZGbWZFZml4eE9sVHdIRDJGUE0yekFIUWVCZzYzQ0xPLThIeHNrbGxmZG5TNTRBWXUyZ2xBTUhNa3d1SU80ZEc3OUYyWEdpb3NaQ1dnd0pGV2ZpZkpoM2VQc0RCTlhoV1B3bzhBOXhacjlhU3IzY0E?oc=5",
+      "source": "Axios",
+      "paywalled": false,
+      "publishedAt": "2026-12-23T16:29:21.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-23T17:22:36.142Z",
+      "relevant": false,
+      "summary": "Axios looks at the push to bring a women's professional hockey team to Washington, D.C., and the obstacles in the way. Capital One appears to be mentioned at most as the name of a venue (Capital One Arena), not as a subject of the story.",
+      "whyItMatters": "The story is about sports, not the company, so it has no policy relevance for the team.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-23T17:22:36.142Z"
+    },
     {
       "id": "38d936b650fccd52",
       "title": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
@@ -199,6 +216,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-23T11:12:58.063Z"
+    },
+    {
+      "id": "dc7d2562d6133d2b",
+      "title": "The best Discover credit cards of December 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oejF0SVY5UDlkN1dQLWxlemYwUWhaZ1dWLWFtYkRpdzBiNDNrekthNDVjQ1hDeDM3clprUkZwLXE3a2dmblV1NlNpMW1vaHpwbjVMeGZaQWhYUHhrMGQ0cjJxMElxQdIBa0FVX3lxTFBSdEIwM0pGaXFJalExQVRyLTR5anl1MVNvYmV4LTdfYnBPMEJha0tZOWlWSk5oaWlaNWpHZVE2Nzl6S0UyTnZfOVBBVlQ2U1B5ei1RbUJjallSMmxaVEdlenNhd3JnZ0oxRzhN?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-23T17:22:36.142Z",
+      "relevant": true,
+      "summary": "CNBC rounds up its picks for the best Discover credit cards for December 2026. It is a consumer-finance product guide, and Discover is now part of Capital One.",
+      "whyItMatters": "It shows how Discover card products are marketed after the acquisition, but it is routine consumer content with no regulatory news.",
+      "priority": "low",
+      "category": "Products & Technology",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-23T17:22:36.142Z"
     },
     {
       "id": "31bc78c58d8604ff",
