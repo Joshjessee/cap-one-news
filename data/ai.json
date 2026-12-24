@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-24T11:13:28.315Z",
+  "updatedAt": "2026-12-24T17:18:07.028Z",
   "briefing": [
     "Trump has not said whether he will sign the AI chip export control bills Congress passed, and he reportedly warned they could risk a 'large-scale trade war'; China is weighing retaliation. (CNBC, Bloomberg, The Wall Street Journal)",
     "The U.S. and China agreed to extend their trade truce by six months despite ongoing chip tensions, even as the signing decision on the chip bills remains open. (CNBC, Reuters, The Washington Post)",
@@ -44,6 +44,23 @@
       "storyId": "27c2fb60b3fb2257",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-24T11:13:28.315Z"
+    },
+    {
+      "id": "07f5c3f29318c134",
+      "title": "White House opens back channel with Democrats as Trump faces new reality",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVFTeVZERFgzVmFRNTNMYmJXclRGREUxX0NvRXJycEZGY0V0YTJaQzM5ZGhmTWY1OUF5OHpQczlfeTFHQVZpNC0yejZUU1ZDY3pwOERiYW5pRG5MYk0zMjFVdjZBaTA1a3ZYV05rZml6R3RaemQ2TlQ2bVh2clh6b3BHVE96bDh2NkFaakd5MTBwbDY3akxqT3l4cHpCZ2ZJMTlEdHBIby1wdmw1aWVXUGlB?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-24T06:09:12.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-24T17:18:07.028Z",
+      "relevant": false,
+      "summary": "The Washington Post reports the White House has opened a back channel with Democrats as Trump faces a changed political landscape. The headline gives no indication of an AI-specific angle.",
+      "whyItMatters": "No evident AI or financial-services policy content, so it likely needn't be read by this team.",
+      "priority": "low",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-24T17:18:07.028Z"
     },
     {
       "id": "8ccae0a3f0d5972e",
@@ -2917,76 +2934,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-13T05:13:43.783Z"
-    },
-    {
-      "id": "93bda2ed7edeeece",
-      "title": "GOP lawmakers signal opposition to Hawley’s data center moratorium bill",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mS0xBa25KMkhTUzcwWXppcEJUekZMLTF1YjJ5b1ltYXlwb2x6QTVva09XbzFSeDlaTDFXQkJXOEpNWmNHUElBak9mS1g0Wi0zRjlOZU9MaHhSNUNsVmFKU1p2bkhDc1E2QzFaeFU5MnowaDJaSzVTYVNLd3TSAYIBQVVfeXFMUDRLcUxFaWx2YmNmM2FXSHBvZFJYdE1NbHhSVVljWV9taUZjNEZQajlVbmEzWHBybkx2a0ViT2NZbEFkUkRBQkl5TmJKYUo5bkszejRhS0RqQ1htc3FhSW0yRkdkSmo2X2RmMlBQdUp0UURDNFBTQkRNQUNyVFhRY3Radw?oc=5",
-      "source": "The Hill",
-      "paywalled": false,
-      "publishedAt": "2026-12-10T17:18:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-11T03:33:49.729Z",
-      "relevant": true,
-      "summary": "Republican lawmakers signaled opposition to Sen. Hawley's bill for a nationwide AI data center moratorium.",
-      "whyItMatters": "Suggests the bill faces long odds and shows GOP divisions on AI infrastructure.",
-      "priority": "medium",
-      "category": "Congress",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-11T03:33:49.729Z"
-    },
-    {
-      "id": "d9d12b40410c20b1",
-      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnZpRk95X0NfakEzUGFxMHRveGVVSW92bkhuSTdGTkNLbTBDUEJUZGxvVDlHMGhIM284YUwyeGl3Uk15TmRhWWQ1dmRwbmJmeEU0aV9ISHlXTkZHR0dCOExPeVc0LW9yYURwdnVmbnlYbUs2d1lJREE1MlB4bE1wS1RpWExuZ0xhNzBMY1NOSmpuRUkydkRmU1NWWU1jamtJSjJZaGJvRFIwZU3SAbABQVVfeXFMUEtFMmRnTUdDV2E5eW5UVlIzRkZ0MlJqMGZBaEgwRG4zTE45WUVEbnl6SGVVeEt0NEV4TmRlM3I5YXBlV181cjRYMFo3bXNoZEN5TkliaW10LWtTSWc2WEhmeXBFbXVFc1RJM3FwcGpWMGVjVTJuYnZjNUFFYjgyOWpicDhIUFlfZ0JxaldacHZFUlFSTzlxOU0xZ3BqRW04WFBETUNTbkxMNGtrSzRfVmk?oc=5",
-      "source": "CNBC",
-      "paywalled": false,
-      "publishedAt": "2026-12-10T16:53:07.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-11T03:33:49.729Z",
-      "relevant": true,
-      "summary": "The House failed to advance the defense authorization bill, putting the AI chip export control provisions at risk.",
-      "whyItMatters": "The fate of the chip export curbs hinges on this must-pass bill.",
-      "priority": "high",
-      "category": "Congress",
-      "storyId": "428b901f942618d7",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-11T03:33:49.729Z"
-    },
-    {
-      "id": "d3be9c1ce98a0a65",
-      "title": "Ranking Member Johnson’s Opening Statement At Hearing On the Need For Congress to Address AI Risks While Fostering Innovation",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYWQyem5YUW9hMEsxMHdNNjZuRVRSOHRXR1dxQlpjMDRqZTZ5MzhkN2RoTXFuSTVLRVBUUklELW5EY2pKRzhSNVpUWmdhYTFkSVN4bXhSR3JpMm80NVJScEZPektGVThySEstT2JCRVZmZFJiaE5EQWc4OTdqd2tDc3p1Y1EyNDdDaDkyOXljemJxUTJFeWJZZkp5alUzUzh6a3NIZ0RHVkhoLUtYUGVoRVhiY3VFdmRtajBVUktwOFZMSDUyOUY5dg?oc=5",
-      "source": "U.S. House",
-      "paywalled": false,
-      "publishedAt": "2026-12-10T16:20:02.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-11T03:33:49.729Z",
-      "relevant": true,
-      "summary": "Ranking Member Johnson gave an opening statement at a House hearing on Congress addressing AI risks while fostering innovation.",
-      "whyItMatters": "A congressional hearing on AI policy shows where legislative priorities are heading.",
-      "priority": "high",
-      "category": "Congress",
-      "storyId": "898130e8a4f506de",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-11T03:33:49.729Z"
-    },
-    {
-      "id": "48fb2589237f84fa",
-      "title": "Opinion | My crops are dying. Is this Trump’s ‘golden age’ for agriculture?",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaXc0TkJCeVhvNmRZbHgyX2lHT3F6Vm16cUtZUTFjZWxEN1RsZl9jN25ja0xMT1UwdDV3NVloVXFJaThMNWNDU3pNS0FjMkltSzhJWGxjYXFXbGtlcUVaWWJUWjh0M0dlSEF3b213VG90Z1ZZQ0dULW5Mam5nZms2TkdRWUM3N2hxMGFHSGpWX1RjSGlmOXpEdE12RQ?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-10T11:31:52.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-12T03:25:27.125Z",
-      "relevant": false,
-      "summary": "An opinion piece from a farmer questions Trump's 'golden age' for agriculture.",
-      "whyItMatters": "It is not about AI policy.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-12T03:25:27.125Z"
     }
   ]
 }
