@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-27T00:45:56.826Z",
+  "updatedAt": "2026-12-27T18:29:18.744Z",
   "briefing": [
     "Capital One agreed to buy online car marketplace Cars.com for about $993 million, a major push into auto lending and auto finance that could draw regulatory and antitrust attention as it follows the Discover deal. (Reuters, Bloomberg, CNBC, Banking Dive, The Wall Street Journal, American Banker)",
     "The Cars.com deal comes as Americans borrow more, and for longer terms, to buy vehicles, which frames the policy backdrop for Capital One's expanded auto lending footprint. (Associated Press, American Banker)",
@@ -8,6 +8,23 @@
   ],
   "briefingUpdatedAt": "2026-12-27T00:45:56.826Z",
   "articles": [
+    {
+      "id": "de2a6805b2eaa83b",
+      "title": "After lying low for Christmas break, Capitals fly high in much-needed home win",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVVjeXNOLWdQWVN3dlp4SnVyOUcxZnpseDB4ZTJRV0Z0bFlhVzlEU3RnaUFJbmo3TTV5VlBKNFZTR1VJOERiTU44YVRZQWhEUUxhY3VIcmotWGxGcTZxendua3hWTGRWQlVWeUU4UzVQdi1EOVJ1U1pvNm5kN3hObks0VGdfbTBRZXVnOTg4cUthbVlyZ2ZIeUh4a3pTaEt1VE1Vb2dhc1AzVlJ1ajdYVEtvYjdBOVhQdVJHQTVB?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-27T05:25:33.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-27T18:29:18.744Z",
+      "relevant": false,
+      "summary": "A sports story about the Washington Capitals winning a home game after the Christmas break. The headline gives no sign that Capital One is involved; any link would likely be the arena name.",
+      "whyItMatters": "It is a hockey game recap and has no bearing on Capital One's business or policy matters.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-27T18:29:18.744Z"
+    },
     {
       "id": "a92f850e34293dd1",
       "title": "Young trio lifts shorthanded Wizards to win over Trail Blazers",
@@ -2024,58 +2041,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-14T11:13:01.657Z"
-    },
-    {
-      "id": "0d8205f72b95a794",
-      "title": "Wizards can’t finish the job in loss to Hornets",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkVRczRkSUg4T3FhRjFJNVB4b0pCU2x2WndadWlHUmdpeTBqeDNJMllRNkdQZmY3Sy15dGNWR21DTS0zZWlDbmljN3Vydmp1UUpsZUNvM181TGJmOFNKdXc1N1djSTRuRFVOaU5kQkw4YUp4MnJuczZfQldjRWRoYzQyV1pZYXFXaFdFbHo2SQ?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-13T04:11:26.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-13T05:13:15.200Z",
-      "relevant": false,
-      "summary": "Game recap of the Wizards' loss to the Hornets.",
-      "whyItMatters": "Sports story; no Capital One connection beyond possible venue naming.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-13T05:13:15.200Z"
-    },
-    {
-      "id": "755928a66bb06205",
-      "title": "Hornets rally from down 23 to beat Wizards, snap 3-game skid",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWW1MNFdfaENRQWpSbG5rXzM0NUM1U0FsdlF0ZC1icndROWxTSWtxcExkdHBlNERiRkNmaEd5MXF5OGM1UDBLODBGUDFWS2ZTZF9KeTdibmV5VnRUQVkyZHp3ek40b1RlSUFqdFM3OF9DSW84QUhsOVY2UlBhaFlNdktGaTRhRnVqeF9OWS1XOXZnbUw0TlduZnExN3BPbllhdG1XbmxLeHBtOWVTQUlj?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-13T03:15:46.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-13T05:13:15.200Z",
-      "relevant": false,
-      "summary": "Hornets rallied from 23 down to beat the Wizards.",
-      "whyItMatters": "Sports recap, not about Capital One.",
-      "priority": "low",
-      "category": "Other",
-      "storyId": "0d8205f72b95a794",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-13T05:13:15.200Z"
-    },
-    {
-      "id": "04080c907fa00b62",
-      "title": "Georgetown men fade down the stretch in 79-71 loss to North Carolina",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnZQbzZ0bjlBdnZPaWhLUWxqTFV4a3JTYWk4aEpvS0VXdkpkeXZXZnU5djRTQU02WDkyLTE3LVVYWFVDUjNEc1JoVWU0TmdheFVPMkNNdlVqM2xjYWF0eWtOZldyWFZUTmFldkhwRXk4RDVlUjg5bEZjTVNMcGJYM0JTQUxQVUxXU0NLVmhBUVNpeC1MbFBoY0txTGdRNzRvZVd0WERNMm8?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-13T03:01:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-13T05:13:15.200Z",
-      "relevant": false,
-      "summary": "Georgetown lost 79-71 to North Carolina.",
-      "whyItMatters": "Sports story, not about Capital One.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-13T05:13:15.200Z"
     }
   ]
 }
