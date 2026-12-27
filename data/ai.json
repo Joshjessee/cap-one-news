@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-26T18:05:47.553Z",
+  "updatedAt": "2026-12-27T00:46:19.419Z",
   "briefing": [
     "Trump is expected to sign the AI chip export control bill but may look for ways to limit its reach, after Congress cleared it unanimously in the House and by Senate vote amid the Nvidia scandal fallout. (The Washington Post, Reuters, CNBC, Bloomberg, The New York Times, WSJ)",
     "Trump has voiced doubts, reportedly warning the curbs risk a 'large-scale trade war', while China weighs retaliation. The U.S. and China also agreed to extend their trade truce by six months. (Bloomberg, CNBC, Reuters, The Washington Post)",
@@ -2435,40 +2435,6 @@
       "whyItMatters": "Market analysis with no federal AI policy angle.",
       "priority": "low",
       "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-14T04:23:44.741Z"
-    },
-    {
-      "id": "fd33acadcbde1427",
-      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVkwbGdkcUZ1cDdaYTNCbWlGQTFvWkd3eVFOU3k1QkNNand6MzNQY0hWalRHUzZfd1Zhd3QtUnQxeXZXNDRIUmtUNGNLR1JYeVoyYjllREFuVDdUcjBpdDNaQXdwZFNENENKTUNwWHV1ZmNaQlcxMWtucWNnSTQtWnVwSF9DQlpuQ3FzbjJySWZfTzYzdVo1RUwxMDRyZnNQVFdTMtIBqgFBVV95cUxPSURRa294Rl9yM1lYTlp4MXZsUnY2R0FTaXRmeVBYV01XVV96cGpZR0kwc0NDWU13NzVDTVE0anJzTHhGaHFsN2FCQlh6aExDMHd5Q2R0M1I5cFlCQlBZRXZGcmtLT1ZPazVhRFlSQ3Q0bjQxMVJLcnFrZ05CWmxVZDJiWlpEa2hnZkRsZ25XUFY1Q2NKMnJ0cGRlclAyTlNrS0E2dWNDNFhIUQ?oc=5",
-      "source": "CNBC",
-      "paywalled": false,
-      "publishedAt": "2026-12-12T20:42:19.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-13T05:13:43.783Z",
-      "relevant": true,
-      "summary": "The Social Security Administration cut some computer connections from states amid ongoing cyberattacks.",
-      "whyItMatters": "Part of the AI-fueled cyberattack wave driving the administration's cybersecurity actions.",
-      "priority": "low",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-13T05:13:43.783Z"
-    },
-    {
-      "id": "d6f32195773ea37a",
-      "title": "White House lowers expectations for Trump-Xi meeting in Miami",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOE4xLTYwaGV2N0w4NUdxTlFVeExJOF9jM3pXSlg4c1FXdWxZYmhlTGRLc2JXcnlralg1QW9JRUlHczY0SHBRVmF4TF9pSVpkN1E1V1BzVFFJNDB4ZEdteGxjUGdWODFxVXBTVkZyM3lwcWtaSmR6WGoydG9RN0JwdEdR?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-12T20:29:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-14T04:23:44.741Z",
-      "relevant": false,
-      "summary": "Politico reports the White House is tempering expectations for a Trump-Xi meeting in Miami.",
-      "whyItMatters": "Headline shows no AI policy content, though it could touch tech trade; little direct relevance.",
-      "priority": "low",
-      "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-14T04:23:44.741Z"
     }
