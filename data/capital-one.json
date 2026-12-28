@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-28T01:04:26.530Z",
+  "updatedAt": "2026-12-28T11:13:36.555Z",
   "briefing": [
     "Capital One agreed to buy online car marketplace Cars.com for about $993 million, a major expansion of its auto lending and auto-finance business that could draw regulatory review. (Reuters, Bloomberg, CNBC, Banking Dive, Associated Press, American Banker, The Wall Street Journal)",
     "The AP ties the deal to Americans borrowing more, and for longer terms, to buy vehicles, a backdrop that may matter for consumer-lending policy discussions. (Associated Press)",
@@ -2007,57 +2007,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-15T07:42:59.665Z"
-    },
-    {
-      "id": "27ecd5f02449b28f",
-      "title": "Trump takes the G20 stage",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTlA0M3Y3aktZN0FCNFV5Y2FGMnVGZ3QtU1hnNGljcDRuZjZUX3Q4dmprdDVNcFR4a3hyRlplWl9iQjVLUVc4Q3l3R0xlaEVBNFBERHJJM1B6dGRaLXlWR1Fzc19CLThrSWVzV0xZTlpwTWVWNVhPb2NpM212eWFyXw?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-14T10:45:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-16T19:56:32.297Z",
-      "relevant": false,
-      "summary": "Politico newsletter item about Trump at the G20. The headline shows no Capital One focus.",
-      "whyItMatters": "Likely a passing mention at most; not about the company.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-16T19:56:32.297Z"
-    },
-    {
-      "id": "ee514680523bba25",
-      "title": "Best Cash Back Credit Cards of December 2026",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WTmdVZ2NWMDBuVGZqYnBLVGtOQjNIdHdYYWZFQjRxSUp0ZDY2enNzVGZjUUQxRnNtdzdtUHFXeFVFa2VpTzlLRmMyRzBqVzJxV3lwVGgyQUNNSkVUS2FXZEU1NTMxU2M?oc=5",
-      "source": "CNBC",
-      "paywalled": false,
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-16T19:56:32.297Z",
-      "relevant": true,
-      "summary": "CNBC roundup ranking the best cash back credit cards for December 2026, likely including Capital One cards.",
-      "whyItMatters": "Consumer product roundup with minor relevance to the team.",
-      "priority": "low",
-      "category": "Products & Technology",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-16T19:56:32.297Z"
-    },
-    {
-      "id": "09d751f679b1aa6b",
-      "title": "Russia hit 4 vessels in Black Sea used for Ukraine military needs, defence ministry says",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHFreUt4dkljZFFfN1ZNaElWOWhOZkg4ampURU9ueTZrMlMyS3JvNG1HUjRMZ3dTWHBYUW9OMXFQT1JVMU5yTmd1R001cEhVTF8zZVZGdjlFT2FJS1EtclNOZEdMdFpVNkwzcEl6N05yLXZxdTRsV3QzZ2Z6RmpsdGczY1ZnNnA3bTdCWjVTelMwZlJUbW5jRFFTbWktUGVjcVdNRE50Y0tKcUc3NW1jUnBxWFlJVG1PRW0yWmQ2aw?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-14T06:21:05.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-14T11:13:01.657Z",
-      "relevant": false,
-      "summary": "Reuters reports Russia's defence ministry says it struck four vessels in the Black Sea that it claims were used for Ukraine's military needs. The headline gives no indication of any connection to Capital One.",
-      "whyItMatters": "Unrelated to Capital One or its policy interests, so no action is needed.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-14T11:13:01.657Z"
     }
   ]
 }

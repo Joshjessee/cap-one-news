@@ -1,13 +1,30 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-28T01:04:48.067Z",
+  "updatedAt": "2026-12-28T11:13:51.548Z",
   "briefing": [
-    "President Trump said he will let an export-control bill become law without his signature; the summary does not detail the bill's contents, though export controls often cover advanced technology such as AI chips, so the team should check the text for AI implications. (CNBC)",
-    "An AI-powered hack hit more than 50 Chinese payment firms, according to Caixin as reported by Reuters, a reminder of AI-enabled cyber risk to payment and financial infrastructure that could inform U.S. supervisory and Treasury attention. (Reuters)",
-    "One bank's 2027 predictions, including a speculative AI attack on a central bank, are circulating; this is forecasting rather than a policy event but reflects growing industry focus on AI-driven financial-sector threats. (CNBC)"
+    "President Trump will let a bill tightening chip export controls on China become law without his signature, a move that could strain the U.S.-China trade truce. CNBC's report doesn't detail the bill's contents, though export controls often cover advanced technology such as AI chips. (Bloomberg, CNBC)",
+    "Caixin reports that an AI-powered hack hit more than 50 Chinese payment firms. There is no U.S. policy action attached, but it is a data point on AI-enabled cyber risk to payments and financial infrastructure that is relevant to financial services. (Reuters)"
   ],
-  "briefingUpdatedAt": "2026-12-28T01:04:48.067Z",
+  "briefingUpdatedAt": "2026-12-28T11:13:51.548Z",
   "articles": [
+    {
+      "id": "1af8acfc5a6a1a97",
+      "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2026-12-28T08:12:53.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-28T11:13:51.548Z",
+      "relevant": true,
+      "summary": "Bloomberg reports that President Trump will let a bill tightening chip export controls on China become law without his signature, a move that could strain the current U.S.-China trade truce.",
+      "whyItMatters": "New export controls on AI-related chips shape the federal AI policy and trade environment the team tracks, even though the story is not directly about financial services.",
+      "priority": "high",
+      "category": "Administration",
+      "storyId": "c36b0fb9f27ef9b8",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-28T11:13:51.548Z"
+    },
     {
       "id": "c36b0fb9f27ef9b8",
       "title": "Trump says he will let export-control bill become law without his signature",
@@ -2503,23 +2520,6 @@
       "storyId": "3431740920dc16ac",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-15T07:43:07.858Z"
-    },
-    {
-      "id": "71356abd56fb8c4c",
-      "title": "The people who really write the rules on AI",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlRPNkVQTVdoUWQydWFqQThjTldZSy1rdm4zTEdNMHlIRE0yRnk2WV80Q1lnbENrbU5hNTRqdlgzN0RhSDVHWHZuZ1NDdEg4dU9fcjlpUzhFdk1fMU5aSVZpbGU4cDhBcHAxZHYtUHZFcFFtNjhCbVB3ZmhIeldGclBHR3U?oc=5",
-      "source": "Financial Times",
-      "paywalled": true,
-      "publishedAt": "2026-12-14T05:00:56.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-16T04:46:48.626Z",
-      "relevant": true,
-      "summary": "FT piece on who really writes the rules on AI.",
-      "whyItMatters": "Commentary on AI rulemaking influence offers context but no concrete action.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-16T04:46:48.626Z"
     }
   ]
 }
