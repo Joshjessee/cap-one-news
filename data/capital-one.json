@@ -1,12 +1,12 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-27T18:29:18.744Z",
+  "updatedAt": "2026-12-28T01:04:26.530Z",
   "briefing": [
-    "Capital One agreed to buy online car marketplace Cars.com for about $993 million, a major push into auto lending and auto finance that could draw regulatory and antitrust attention as it follows the Discover deal. (Reuters, Bloomberg, CNBC, Banking Dive, The Wall Street Journal, American Banker)",
-    "The Cars.com deal comes as Americans borrow more, and for longer terms, to buy vehicles, which frames the policy backdrop for Capital One's expanded auto lending footprint. (Associated Press, American Banker)",
-    "Consumer-finance roundups from CNBC, including a guide to the best Discover credit cards of December 2026, touch on Capital One products only in passing; Discover is now part of Capital One. (CNBC)"
+    "Capital One agreed to buy online car marketplace Cars.com for about $993 million, a major expansion of its auto lending and auto-finance business that could draw regulatory review. (Reuters, Bloomberg, CNBC, Banking Dive, Associated Press, American Banker, The Wall Street Journal)",
+    "The AP ties the deal to Americans borrowing more, and for longer terms, to buy vehicles, a backdrop that may matter for consumer-lending policy discussions. (Associated Press)",
+    "Low-priority consumer-finance roundups from CNBC, including a guide to Discover credit cards, may touch on Capital One products, but they carry no policy news. (CNBC)"
   ],
-  "briefingUpdatedAt": "2026-12-27T00:45:56.826Z",
+  "briefingUpdatedAt": "2026-12-28T01:04:26.530Z",
   "articles": [
     {
       "id": "de2a6805b2eaa83b",
@@ -41,6 +41,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-27T00:45:56.826Z"
+    },
+    {
+      "id": "76cdc94c4fe6e1c9",
+      "title": "Best unsecured credit cards for bad credit in 2027",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92Um00YlhaZmJsR1ZNZEVGRm96VGRLbW80bWZZRmttVnpmOGNWcEFaZEdheUJjOXNhWU12amV5LVNqSEJMWkhWck04V2htRzhpZnQ0dEVqeEtxUkF1RzIzR3M1WEpaazhJa19xdVFxS2Rhcy1uYnfSAXtBVV95cUxQdnEtOTFmaUwwUFFBRXhaUmt6TW9wRW9JM0M2NzZYWTZQemRGZklDMTl2dWFSMS1DUTdnWXdWZU00VG92X1Fna09ILW0zQm5DWVpPY0FTX0Zic1h4dEJGcUhLbWNKVDBJc3drMXlvZlg0amc0RmhBQUhRVG8?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-28T01:04:26.530Z",
+      "relevant": true,
+      "summary": "CNBC published a consumer-finance roundup ranking the best unsecured credit cards for people with bad credit. The headline doesn't say whether Capital One is featured, but such lists commonly include its cards.",
+      "whyItMatters": "Low-value for policy work: it is a consumer product roundup, and any Capital One mention is likely in a list of issuers.",
+      "priority": "low",
+      "category": "Products & Technology",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-28T01:04:26.530Z"
     },
     {
       "id": "f9a353c8d85ee24d",

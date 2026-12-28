@@ -1,15 +1,47 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-27T18:29:36.101Z",
+  "updatedAt": "2026-12-28T01:04:48.067Z",
   "briefing": [
-    "Congress cleared AI chip export control legislation: the Senate passed it Dec. 21 amid the Nvidia scandal and the House followed, reportedly unanimously, sending it to President Trump. (Reuters, CNBC, Bloomberg, The New York Times, The Wall Street Journal)",
-    "Trump is now expected to sign the bill but may seek to limit its reach, after signaling doubts and reportedly warning it could risk a 'large-scale trade war'; Reuters has an explainer on the bill's provisions. (The Washington Post, Reuters, Bloomberg, CNBC)",
-    "The U.S. and China extended their trade truce by six months despite chip tensions, while Bloomberg reports China is weighing retaliation over the curbs. (Reuters, CNBC, The Washington Post, Bloomberg)",
-    "A White House AI task force said existing laws and tools are already sufficient to protect Americans from AI threats, signaling a preference for current authorities over new AI legislation. (Reuters, The Hill, Axios)",
-    "Of note for financial services: American Banker reports on how banks manage model drift and get results from AI agents, and Reuters reports an AI-powered hack hit more than 50 Chinese payment firms. (American Banker, Reuters)"
+    "President Trump said he will let an export-control bill become law without his signature; the summary does not detail the bill's contents, though export controls often cover advanced technology such as AI chips, so the team should check the text for AI implications. (CNBC)",
+    "An AI-powered hack hit more than 50 Chinese payment firms, according to Caixin as reported by Reuters, a reminder of AI-enabled cyber risk to payment and financial infrastructure that could inform U.S. supervisory and Treasury attention. (Reuters)",
+    "One bank's 2027 predictions, including a speculative AI attack on a central bank, are circulating; this is forecasting rather than a policy event but reflects growing industry focus on AI-driven financial-sector threats. (CNBC)"
   ],
-  "briefingUpdatedAt": "2026-12-27T18:29:36.101Z",
+  "briefingUpdatedAt": "2026-12-28T01:04:48.067Z",
   "articles": [
+    {
+      "id": "c36b0fb9f27ef9b8",
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GczhCX01UeWRUam9GUUNxU1dqT0dSdDhoU1JrVlRFbVJ2ano2NjVNSTZaeWZLeDEzSkZWYXFTbncyNHpSaWpOQ0ZkbEF2bGtZajNrTTRsV1M0dzU0MkRIeHdhYVVxODFFaTlZaXRqWWtXT2ZCSkHSAXtBVV95cUxNbkVfd1dwSkVKQl9UWDVCX09xTjc5bTlZa1lLV3FJNDFHU19aS2prMTVCa1NzRS1MOUdKYTRQYkRucHFOY0RFeXpxVmNVWDYwNXhFWF92ZHlzcWlHdGoyZlJ5VkptWFdwOEVneWtDWXctZmk1dU1CQUlrNkk?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-12-27T22:40:57.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-28T01:04:48.067Z",
+      "relevant": true,
+      "summary": "President Trump said he will let an export-control bill become law without his signature. The headline does not specify the bill's contents, but export controls often cover advanced technology such as AI chips.",
+      "whyItMatters": "A new export-control law could affect AI chip and technology trade rules, with possible compliance implications for financial and tech sectors.",
+      "priority": "high",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-28T01:04:48.067Z"
+    },
+    {
+      "id": "ee7e6e3359d1dd36",
+      "title": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2026-12-27T21:00:27.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-28T01:04:48.067Z",
+      "relevant": false,
+      "summary": "Bloomberg year-end roundup of notable and unusual market trades of 2026.",
+      "whyItMatters": "Market trading anecdotes with no evident AI policy or government action angle.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-28T01:04:48.067Z"
+    },
     {
       "id": "ff5846000063ef4b",
       "title": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’",
@@ -2488,57 +2520,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-16T04:46:48.626Z"
-    },
-    {
-      "id": "32335194d2e1537e",
-      "title": "Watch AI Trade Doubts Lift Treasury Demand as Growth Cools",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFQ3YzBtRGUyZEl4OHhraG5zMVpWSlF6X09FVTNDM3lTanlBbTJyRV9nMTlETkY2Tm04V0RQMFFDT2pDSFBfZFRUZkJKVnk2djlZeTJBdUFMcXRqbGNXcFVHeEZhQmNXdzJIZFBaS2pNVWpFc3J4TklZSVBleW83MnBQVFhBcHJkNTR1TlZfU1l2cVdWdmQ2SU9NbGxRZ0NJQjltOGppTEFhVHM?oc=5",
-      "source": "Bloomberg",
-      "paywalled": true,
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-14T04:23:44.741Z",
-      "relevant": false,
-      "summary": "Bloomberg piece on how doubts about the AI trade are boosting Treasury demand as growth cools.",
-      "whyItMatters": "Market commentary on bonds and AI stocks, not AI policy or government action.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-14T04:23:44.741Z"
-    },
-    {
-      "id": "970d9669f0e3c6b2",
-      "title": "Trump stokes drama with G20 invite list: 5 things to know",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck9xeWM0aEpLNFIyclRXZXJRcDFqd3dHNVpHUDNjeHdsYTRVUk1TNzFNZi1KOHhMNW9XR3lRZjdMR0w0Wm1GcGhOb1ljZlJhUlU4YjY3T3E5MG9Ua1hsMmt3akNMaVJhREViZWlla05mcWNYank0WF9ka0NFSFB1eNIBhgFBVV95cUxOajIyS3B6emFacUM1eGVhcDdnZjNuSmdZNFN5bjg4S2ZOUGVNNHVDN3BjSzZoSDFKdFRrdUZnV1RWcW0tSWducmNyWUlvMDdma2NGQVZ3c1F4aFZ0VXVXQ2o5M2tyTW4xWW9KRlhZZVhvVkp5d3BsSlNFbU5nOGFLVHZ4MG1tZw?oc=5",
-      "source": "The Hill",
-      "paywalled": false,
-      "publishedAt": "2026-12-13T22:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-15T07:43:07.858Z",
-      "relevant": false,
-      "summary": "Overview of the controversy over Trump's G20 invite list.",
-      "whyItMatters": "It is general political news with no AI policy angle.",
-      "priority": "low",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-15T07:43:07.858Z"
-    },
-    {
-      "id": "8c3ecf45f5afb788",
-      "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZktxUE5LZTBicHI3SHZ4WjBSQmZ3RlNBeDVMNHlPZVVyb3VvTGVXLWdTcU4zRlRpSExmLWFEOUxvWnhWSTdBVzJZNFFHWHdOOFpVS3VaTWxGOW81TnM1c015cnZFTzUxNmgtN3A1dU81c0NkRmtDWVJQMmltVE1TbGkxMXUwM0lfcEt0WnF6ZTVFRlNsLVJ5cV9iMExUd0FnN2ZCcTZrWGo5c3VIU0NkcGoyVGN1WXNnWkFja2JB?oc=5",
-      "source": "Bloomberg",
-      "paywalled": true,
-      "publishedAt": "2026-12-13T20:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-14T04:23:44.741Z",
-      "relevant": false,
-      "summary": "Bloomberg looks at the renewed link between Treasury bonds and stocks and how AI shapes it.",
-      "whyItMatters": "Market analysis with no federal AI policy angle.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-14T04:23:44.741Z"
     }
   ]
 }
