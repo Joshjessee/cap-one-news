@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-28T11:13:36.555Z",
+  "updatedAt": "2026-12-28T20:51:25.975Z",
   "briefing": [
     "Capital One agreed to buy online car marketplace Cars.com for about $993 million, a major expansion of its auto lending and auto-finance business that could draw regulatory review. (Reuters, Bloomberg, CNBC, Banking Dive, Associated Press, American Banker, The Wall Street Journal)",
     "The AP ties the deal to Americans borrowing more, and for longer terms, to buy vehicles, a backdrop that may matter for consumer-lending policy discussions. (Associated Press)",
@@ -1973,40 +1973,6 @@
       "category": "Products & Technology",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-17T22:08:50.606Z"
-    },
-    {
-      "id": "fe993cb0a7fb39eb",
-      "title": "Trump drops Jamie Dimon from JPMorgan suit, accuses bank of defamation",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFd5Zzdhalp1WTNnaUtJQWlyc2s5dlkwOVhlUUl1UnM5UXdfbnVGM3B6YW92dV8xVHJ1aFgzWlVEd1VNeENNLWowYmJCSzVpZHBEWFpKLWoyUDQzajVPb2FuT1lYT2NucmEyX0Z0Y0FBVWlXTHEwYnFlc0pUN29IY2luVXBDay1IUlBSVnRIYUhXMEpKY3ZmXzJ3ekFkd0ZjZmtpRFJucFoxbTVOZ1hlZ3BTMzVSdXhseHc?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-14T19:00:01.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-15T07:42:59.665Z",
-      "relevant": false,
-      "summary": "Trump dropped Jamie Dimon as a defendant in his suit against JPMorgan and accused the bank of defamation. The headline does not mention Capital One.",
-      "whyItMatters": "The story is about JPMorgan, not Capital One, so it is likely outside this team's scope unless debanking policy is a focus.",
-      "priority": "low",
-      "category": "Legal",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-15T07:42:59.665Z"
-    },
-    {
-      "id": "f8cba538540f5b2e",
-      "title": "New data reveals car buyers in favor of stronger identity verification",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNG1EUl9raXVPaFlnejZYT2c5cnhZQVlkNVZRUFBwVlRCUFEyTHk0clNhcTU1SjV4UkhxNjllYWpTa3dYMEJWYWNOVko2a0hCOGZIZENKbzZveG5LSTlhcEp0X0lYUzdZTnItWm5jUjlsRkpuQkNXV2tydWFJcEFZNVhHb3VuR29yS3VNTzlobVhpajJpcHpJSk9fRGlyUzAtNUhMVA?oc=5",
-      "source": "Axios",
-      "paywalled": false,
-      "publishedAt": "2026-12-14T17:40:24.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-15T07:42:59.665Z",
-      "relevant": false,
-      "summary": "New data shows car buyers favor stronger identity verification during vehicle purchases. The headline does not mention Capital One.",
-      "whyItMatters": "No evident Capital One connection from the headline, so it likely needn't be read.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-15T07:42:59.665Z"
     }
   ]
 }
