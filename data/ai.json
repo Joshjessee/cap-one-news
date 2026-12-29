@@ -1,13 +1,29 @@
 {
   "topic": "ai",
-  "updatedAt": "2026-12-29T04:15:07.529Z",
+  "updatedAt": "2026-12-29T11:13:35.453Z",
   "briefing": [
-    "Congress has passed legislation tightening chip export controls on China, and President Trump said he will let it become law without his signature, a move that could strain the U.S.-China trade truce. (Bloomberg, CNBC, The Wall Street Journal)",
-    "CNBC's summary does not detail the bill's contents, but export controls of this kind often cover advanced technology such as AI chips, so the policy team should check the final text for AI-related provisions and compliance implications.",
-    "Caixin reports, via Reuters, that an AI-powered hack hit more than 50 Chinese payment firms. It is not a U.S. policy action, but it is a data point on AI-enabled cyber risk to payment systems that is relevant to financial services. (Reuters)"
+    "Congress passed China-focused AI chip export control legislation, and President Trump said he will let it become law without his signature, a move Bloomberg says could test the current U.S.-China trade truce. (Reuters, Bloomberg, CNBC, The Wall Street Journal)",
+    "AI is raising cyber risks for financial firms, and Reuters examines what that could mean for consumers, a topic relevant to regulators and banks focused on AI in financial services. (Reuters)"
   ],
-  "briefingUpdatedAt": "2026-12-28T20:51:41.119Z",
+  "briefingUpdatedAt": "2026-12-29T11:13:35.453Z",
   "articles": [
+    {
+      "id": "e3c9619b36dfbc4d",
+      "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2026-12-29T10:44:27.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-29T11:13:35.453Z",
+      "relevant": false,
+      "summary": "A daily markets wrap reporting stocks rising on tech gains while Treasuries and the dollar slipped.",
+      "whyItMatters": "Market movement with no AI policy or government action angle.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-29T11:13:35.453Z"
+    },
     {
       "id": "384e74fe9caac43a",
       "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
@@ -25,6 +41,23 @@
       "storyId": "c36b0fb9f27ef9b8",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-28T20:51:41.119Z"
+    },
+    {
+      "id": "78d9298a6d292d8d",
+      "title": "As AI raises cyber risks for financial firms, what does it mean for consumers?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-28T13:17:07.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-29T11:13:35.453Z",
+      "relevant": true,
+      "summary": "Reuters explains how AI is increasing cyber risks for financial firms and what that could mean for consumers.",
+      "whyItMatters": "It touches AI risk in financial services, which is a core area for this team and could influence regulator attention.",
+      "priority": "high",
+      "category": "Financial Regulators",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-29T11:13:35.453Z"
     },
     {
       "id": "1af8acfc5a6a1a97",
@@ -60,6 +93,24 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-28T01:04:48.067Z"
+    },
+    {
+      "id": "8d2e832f9ef039cc",
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-27T21:39:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-29T11:13:35.453Z",
+      "relevant": true,
+      "summary": "Trump will not sign the China AI chip export-control bill but will let it become law without his signature.",
+      "whyItMatters": "It is a concrete federal AI-related action on chip export controls with trade implications.",
+      "priority": "high",
+      "category": "Administration",
+      "storyId": "c36b0fb9f27ef9b8",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-29T11:13:35.453Z"
     },
     {
       "id": "ee7e6e3359d1dd36",
@@ -111,6 +162,23 @@
       "category": "Congress",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-27T18:29:36.101Z"
+    },
+    {
+      "id": "3899a04525654690",
+      "title": "Opinion | The Year 2026, in 10 Charts",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVQkljRGdQbWhoVjVtcDFxYllPczg5dm1rSnR5c1l5YXJfUmhRRW5TczVydjlsRS14TFJ5LV8yRl9ld2l1WEs0ZEJQUThubUIwNU04OWltYWxWSXVyd3FlQXBzSXV2WUxxcU9Dc2t3VHNRWFFHeGQ0Rl8zUmZsc1k?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-27T06:00:12.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-29T11:13:35.453Z",
+      "relevant": false,
+      "summary": "An opinion piece reviewing the year 2026 through 10 charts.",
+      "whyItMatters": "General year-in-review commentary with no evident AI policy focus.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-29T11:13:35.453Z"
     },
     {
       "id": "26450c0d6753f351",
@@ -2366,23 +2434,6 @@
       "whyItMatters": "Bank regulation changes affect Capital One, though the AI link is not evident from the headline.",
       "priority": "medium",
       "category": "Congress",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-16T04:46:48.626Z"
-    },
-    {
-      "id": "0f449d42d0ecf851",
-      "title": "An AI rift inside Mamdani’s admin?",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0ptQ0IwTGxFT2JuSi0wRVQ5TldPUDhvbnBIR3JDUXdMR1drSlNxU0pWVmxtMTlvY3FuZk03d28tQmJMUTNla0o5dFhxd0hrWU9hdHhpNmVZOVpNRDdxNzRIajRoc3pWX1VONUtxemlhbHZYWkVLZjZMNTE1Z2lka1dyTDd1RzdMNGd2OFZkOTR2THZJbHJSSkgyTTdfbWNmMGk1eTVtcHM4QzQ?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-15T11:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-16T04:46:48.626Z",
-      "relevant": false,
-      "summary": "Politico reports on a possible AI disagreement within NYC Mayor Mamdani's administration.",
-      "whyItMatters": "Local government matter, not federal AI policy.",
-      "priority": "low",
-      "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-16T04:46:48.626Z"
     }

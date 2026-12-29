@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-29T04:14:46.849Z",
+  "updatedAt": "2026-12-29T11:13:16.481Z",
   "briefing": [
     "No major policy, regulatory, or legal developments involving Capital One appear in today's coverage; all items are low-priority and mention the company only tangentially or speculatively.",
     "CNBC ran consumer-finance roundups on the best unsecured credit cards for bad credit and the best credit cards for cell phone protection; Capital One cards may be listed, but the headlines do not confirm it. (CNBC)",
@@ -9,6 +9,23 @@
   ],
   "briefingUpdatedAt": "2026-12-29T04:14:46.849Z",
   "articles": [
+    {
+      "id": "29e8d63b2831f920",
+      "title": "Speed, secrecy and subterfuge: How Trump upended Washington to get his ballroom",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXZJQk5xaWFQVS0zY0tMNnF3ZDV0bjA1TzhYa3VZN0N3TXlWSmtJTk1SX05sTmpKMm5RUlAtXy1DdkhwTHJYYzljV1BEMGxQTHFsRHVKdllXRG5fckxxb1dzYmJkZmRJN25FZHd1R2dhQk9iLUhIRDRwTnZWSnB0Nzl5TUJPcjA0c1hEeFVjUmZ4dFlTZVY3MktTTWVZdjV2cXBtYUQyeGp1VVJkRWZsdEJqVnZaODBiVngzRHlnbnE2UUs2TDFj?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-29T10:01:55.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-29T11:13:16.481Z",
+      "relevant": false,
+      "summary": "The Washington Post piece looks at how President Trump pushed through his White House ballroom project quickly and with little public disclosure. The headline gives no sign that Capital One is involved.",
+      "whyItMatters": "Nothing in the headline ties this to Capital One, so the team likely needn't read it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-29T11:13:16.481Z"
+    },
     {
       "id": "7af07d0dab211c72",
       "title": "Opinion | How more young Americans could embrace parenthood",
@@ -1974,23 +1991,6 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-16T04:46:37.733Z"
-    },
-    {
-      "id": "cc921c15ad3b2080",
-      "title": "11 valuable credit card welcome bonuses ending soon: Earn $1,000+ in travel with the top offers",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95dWtKTHNHMzhDNXo1NkdXLThfWlZfVjJJWTdpMms5MjZVN1hHZ2dydGhIMEdmYnV6TnZmOElXZTc1VjNUSE9xclZpNndtTlFfdndzQ0ktNHJFQ29PUVM0RmZEel95R1I5Tk9JeGMyRWZwTWxrbl9N0gF8QVVfeXFMT09ZaklCTmlNUDlkTHZqcmpyRFZqM21CaHdoR1FnenBrUGx2aVlMdnQxcExkNEFvVkxHRjA2dTVsc3JTMlk1VVpDa2Z5QnNMZHBNNjVVcjNpbHlHRDlQWFJvQUNGV2M1eXdIdDlpbXlFTk90TjFYN1FjcEpmRw?oc=5",
-      "source": "CNBC",
-      "paywalled": false,
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-17T22:08:50.606Z",
-      "relevant": true,
-      "summary": "CNBC roundup of credit card welcome bonuses that are ending soon, likely including Capital One cards among others.",
-      "whyItMatters": "Only a consumer-product roundup, so it is of minimal policy interest.",
-      "priority": "low",
-      "category": "Products & Technology",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-17T22:08:50.606Z"
     }
   ]
 }
