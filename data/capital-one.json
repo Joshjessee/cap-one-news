@@ -1,13 +1,31 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-28T20:51:25.975Z",
+  "updatedAt": "2026-12-29T04:14:46.849Z",
   "briefing": [
-    "Capital One agreed to buy online car marketplace Cars.com for about $993 million, a major expansion of its auto lending and auto-finance business that could draw regulatory review. (Reuters, Bloomberg, CNBC, Banking Dive, Associated Press, American Banker, The Wall Street Journal)",
-    "The AP ties the deal to Americans borrowing more, and for longer terms, to buy vehicles, a backdrop that may matter for consumer-lending policy discussions. (Associated Press)",
-    "Low-priority consumer-finance roundups from CNBC, including a guide to Discover credit cards, may touch on Capital One products, but they carry no policy news. (CNBC)"
+    "No major policy, regulatory, or legal developments involving Capital One appear in today's coverage; all items are low-priority and mention the company only tangentially or speculatively.",
+    "CNBC ran consumer-finance roundups on the best unsecured credit cards for bad credit and the best credit cards for cell phone protection; Capital One cards may be listed, but the headlines do not confirm it. (CNBC)",
+    "CNBC also published a roundup of the best kids' savings accounts for 2027, where Capital One may be a featured provider, though this is unconfirmed. (CNBC)",
+    "Reuters posted a stock-ticker page for Capital One Financial (COF.DF) with no underlying story details available. (Reuters)"
   ],
-  "briefingUpdatedAt": "2026-12-28T01:04:26.530Z",
+  "briefingUpdatedAt": "2026-12-29T04:14:46.849Z",
   "articles": [
+    {
+      "id": "7af07d0dab211c72",
+      "title": "Opinion | How more young Americans could embrace parenthood",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT01KTnZhS2VHa2J2S1BxMzhYbWFvdVlxU3QwODZjdGJleXRqLU9vQ1QzbS1ndmpvbG96OXkwYVhJalU1T1FIeko1Rk9HQlgzX2tLSEE1UEVyc0pXMVFUX1RxSGRtWUZXRGw3VWdOVzBHamFWVFJuVnE1VDR4dXk4ZVJmQmxHbWw0UDl6UGVnWXNqTWJLcnpOR21NWnVDMGNCeWw4aGcwZnI3c0x5TnBIZlN3VDZ6a0FIYWFTRTdfeTlULUUx?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-28T19:54:38.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-29T04:14:46.849Z",
+      "relevant": false,
+      "summary": "A Washington Post opinion piece on how more young Americans could be encouraged to embrace parenthood. The headline gives no indication that Capital One is a subject of the article.",
+      "whyItMatters": "No evident connection to Capital One or its policy interests, so the team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-29T04:14:46.849Z"
+    },
     {
       "id": "de2a6805b2eaa83b",
       "title": "After lying low for Christmas break, Capitals fly high in much-needed home win",
