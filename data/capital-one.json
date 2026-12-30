@@ -1,14 +1,30 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-29T23:42:07.477Z",
+  "updatedAt": "2026-12-30T11:13:22.403Z",
   "briefing": [
-    "No major policy, regulatory, or legal developments involving Capital One appear in today's coverage; all items are low-priority and mention the company only tangentially or speculatively.",
-    "CNBC ran consumer-finance roundups on the best unsecured credit cards for bad credit and the best credit cards for cell phone protection; Capital One cards may be listed, but the headlines do not confirm it. (CNBC)",
-    "CNBC also published a roundup of the best kids' savings accounts for 2027, where Capital One may be a featured provider, though this is unconfirmed. (CNBC)",
+    "No major policy, regulatory, legal or Discover-integration developments involving Capital One appeared in the latest coverage; the items are low-priority consumer-finance content.",
+    "CNBC ran consumer roundups on the best unsecured credit cards for bad credit, savings accounts for kids, and credit cards with cell phone protection; Capital One may be featured, but the headlines do not confirm it. (CNBC)",
     "Reuters posted a stock-ticker page for Capital One Financial (COF.DF) with no underlying story details available. (Reuters)"
   ],
-  "briefingUpdatedAt": "2026-12-29T04:14:46.849Z",
+  "briefingUpdatedAt": "2026-12-30T11:13:22.403Z",
   "articles": [
+    {
+      "id": "5fa15d1359efdd4d",
+      "title": "As D.C. mayor, Bowser weathered tumult and Trump and brought Commanders back",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa05HYWVnbDB4dEY2NVU1VVJ6S3ZiYlFOeUVvRDdQOXBHZkllLVU3cGV0NDNQeTVHdWJmQUR5czlLeDF2Uk1rVmJJMlJydTlLZmNvZ2U1bjJCcWZxaVNXSllDMkNpSU1HZ2pEY2FCVXc5eEtleFdNbGNicm1fRUJNTHJQYkxTZ0x2YUlFZzZkR1NXckRlQ3dCSFFsUVFCUTNMdEM2QlY1MUtud0NCeUM3a1lNZFA4YmpVeXNn?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-30T11:02:33.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-30T11:13:22.403Z",
+      "relevant": false,
+      "summary": "The Washington Post looks back on Muriel Bowser's tenure as D.C. mayor, including handling political turmoil, dealings with President Trump, and bringing the Commanders football team back to the city. No mention of Capital One is evident from the headline.",
+      "whyItMatters": "Nothing in the headline ties this to Capital One, so it likely needs no attention from the policy team.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-30T11:13:22.403Z"
+    },
     {
       "id": "29e8d63b2831f920",
       "title": "Speed, secrecy and subterfuge: How Trump upended Washington to get his ballroom",
@@ -1887,40 +1903,6 @@
       "priority": "high",
       "category": "Regulation & Policy",
       "storyId": "a7ed420495eec5d5",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-16T19:56:32.297Z"
-    },
-    {
-      "id": "33cca8729a645e10",
-      "title": "Analysis | No magic fix for Wizards, coach says. But they can get better on the boards.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSG11Z2gxdDI2RFdMV0pHTE9UTkxHMUdNb0EzQTB4U1QweUdHbDQ1NGY3YnFIc01URDZlbzVOaDVjc0J5M2RuTVV2SnNQZzYxQXRWZEF0VW81TnN3emNKWG5NeEJjN3hramt3eUs1bWdsYW54Rjdtd0lFcVFNNFNHNzBXbjJoOEFkcjgtM3p5bS1NWFczbGNrTGhlLVdHZ3gycXlfUnNoRHFXMTBM?oc=5",
-      "source": "The Washington Post",
-      "paywalled": true,
-      "publishedAt": "2026-12-16T02:04:29.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-16T04:46:37.733Z",
-      "relevant": false,
-      "summary": "Washington Post analysis of the Wizards, with the coach saying rebounding is where the team can improve. Capital One appears only as the likely arena name.",
-      "whyItMatters": "Sports coverage with no connection to Capital One's business or policy issues.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-16T04:46:37.733Z"
-    },
-    {
-      "id": "6a8e539fd53d27aa",
-      "title": "The Old Fashioned Is the Cocktail King of Airport Lounges",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa212RlZoc0dBVWNHTThsd2F3djY3NDFRLXpvYkZpejkxalVtQzdTZFc3ejR4S2trTGJVNUxQQmtGSG02ZHhYZEFJcDV6NktnNmVmdzN2VjVYSExMMm1UMkEzSmFvRDhOVTZiTmFzRHRxczFsckpRTU80WXFIdVc1UnFudlRlUXpD?oc=5",
-      "source": "The Wall Street Journal",
-      "paywalled": true,
-      "publishedAt": "2026-12-16T02:00:14.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-16T19:56:32.297Z",
-      "relevant": false,
-      "summary": "WSJ feature on the Old Fashioned being the most popular cocktail in airport lounges. Capital One is likely mentioned only as an operator of lounges.",
-      "whyItMatters": "Lifestyle piece; little policy relevance.",
-      "priority": "low",
-      "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-16T19:56:32.297Z"
     }
