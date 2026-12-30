@@ -1,6 +1,6 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-30T11:13:22.403Z",
+  "updatedAt": "2026-12-30T17:42:32.009Z",
   "briefing": [
     "No major policy, regulatory, legal or Discover-integration developments involving Capital One appeared in the latest coverage; the items are low-priority consumer-finance content.",
     "CNBC ran consumer roundups on the best unsecured credit cards for bad credit, savings accounts for kids, and credit cards with cell phone protection; Capital One may be featured, but the headlines do not confirm it. (CNBC)",
@@ -8,6 +8,40 @@
   ],
   "briefingUpdatedAt": "2026-12-30T11:13:22.403Z",
   "articles": [
+    {
+      "id": "2c28fc594415b178",
+      "title": "The 43 best things to do in D.C. this weekend and next week",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1ZLaC1ZbkNJQ3hxdFRkdm5JeDUyelJRb1BRNHh6ZGFZTGRSZmI4MHA0alFHQnYyd25QZm1IZzA5d0hselV3czJ4TmNRVy1YUldXWFRwR200MjlneWVkaS1DaUxoVldGYTdQTHphekVzcjZNSnhLVzQySTNycEdXRUR2UThENl9uaFB3Qm4zRmkwUVJ5U0hvUGVVcw?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-30T17:32:25.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-30T17:42:32.009Z",
+      "relevant": false,
+      "summary": "A Washington Post events roundup of things to do in D.C. this weekend and next week. Nothing in the headline ties it to Capital One's business.",
+      "whyItMatters": "Any Capital One mention is likely just a venue name such as Capital One Arena, so it has no policy relevance.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-30T17:42:32.009Z"
+    },
+    {
+      "id": "94236f234faf45fc",
+      "title": "TV ratings for Kennedy Center Honors rebound after tumultuous year",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZkZQWUtNYVBXTnNjWTJVeG9JNlhudXNPcjVRc0Q4Wk9GUTFOTGJSanVXS0pHQ3dMM2txVDZKeEZIYU9DRzBtMjdlWklYTkw4X3cwTDQyWUoxZ0l4TER6WVhWdktpUWVlYmdoMGUzWW94aGctMFo3YlhNcGs5U3o5QTRVNDQ1MW9yYzFJU09lYUdnVUw2SklmWjNxV1JWTTZKWl9YT1lid3F1Z19lQzFfXzZMRGFwSElhLUVN?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-30T16:45:15.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-30T17:42:32.009Z",
+      "relevant": false,
+      "summary": "The Washington Post reports that TV ratings for the Kennedy Center Honors rebounded after a tumultuous year.",
+      "whyItMatters": "The headline has no evident connection to Capital One, so the team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-30T17:42:32.009Z"
+    },
     {
       "id": "5fa15d1359efdd4d",
       "title": "As D.C. mayor, Bowser weathered tumult and Trump and brought Commanders back",
