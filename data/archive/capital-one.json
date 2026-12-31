@@ -2,6 +2,24 @@
   "topic": "capital-one",
   "articles": [
     {
+      "id": "6f024f280272a139",
+      "title": "DOJ blasts JPMorgan, other banks in debanking report",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUG1fNVFuNEdLdVZxTFN3anpTNkVZUmk3NDJIc0dWUHlldGNSZl9UNHFJMzd1d282a2p3Z0tQOTVSak5CZktoVXhSV3ZWaGpjc1M0cmFUYW9KVGpfdzZ3M0dROGNFcFpvN01idk96YWgzU1BEbjZ6Y0VLeFJrN2hTS0dGeUVmd1cyMEdHSDlMMTE3dWtFOEl3TkR4TUlTMXRlVlRkYU5GTldoSDh1d3J2YzNn?oc=5",
+      "source": "Banking Dive",
+      "paywalled": false,
+      "publishedAt": "2026-12-17T17:36:40.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-18T01:30:55.188Z",
+      "relevant": true,
+      "summary": "Banking Dive reports on a DOJ report criticizing JPMorgan and other banks over alleged debanking. This appears to be the same Pirro-led debanking report covered by CNBC and Politico, which named Capital One.",
+      "whyItMatters": "Debanking scrutiny from the DOJ is a live policy and reputational issue for Capital One, even though the report reportedly found no federal laws were broken.",
+      "priority": "high",
+      "category": "Regulation & Policy",
+      "storyId": "a7ed420495eec5d5",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-18T01:30:55.188Z"
+    },
+    {
       "id": "9e656a87ed5e17e3",
       "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaElNVmh4OTUwd1JhUkVRdWFaSmtXS2g4S1ZoVXJ3UGRaR1pWaDByQ0ZwZVR5X01pUXk4aGVkRE93SU9rTk1ta2NBaHI5dGYzbnpCWVZPNDNUU201S3lGaEw0QTRaM2lBeXJHOXZhQ1FaMVVpTFZPYkhxYzlkOUYwWEpIQ0lKVDNFMmx1Ui1CQ3NFMkU4?oc=5",
