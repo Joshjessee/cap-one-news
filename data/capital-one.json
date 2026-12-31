@@ -1,12 +1,12 @@
 {
   "topic": "capital-one",
-  "updatedAt": "2026-12-30T23:40:22.391Z",
+  "updatedAt": "2026-12-31T11:13:12.076Z",
   "briefing": [
-    "No major policy, regulatory, legal or Discover-integration developments involving Capital One appeared in the latest coverage; the items are low-priority consumer-finance content.",
-    "CNBC ran consumer roundups on the best unsecured credit cards for bad credit, savings accounts for kids, and credit cards with cell phone protection; Capital One may be featured, but the headlines do not confirm it. (CNBC)",
-    "Reuters posted a stock-ticker page for Capital One Financial (COF.DF) with no underlying story details available. (Reuters)"
+    "No major policy, regulatory, legal or enforcement developments involving Capital One appear in the articles provided today; coverage is limited to low-priority consumer-finance roundups.",
+    "CNBC's roundup of the best checking and savings account bundles for January 2027 likely lists Capital One among the banks, though only the headline was available, so its placement is unconfirmed. (CNBC)",
+    "CNBC's ranking of the best unsecured credit cards for bad credit in 2027 may include Capital One products, but the headline does not confirm whether the company is featured. (CNBC)"
   ],
-  "briefingUpdatedAt": "2026-12-30T11:13:22.403Z",
+  "briefingUpdatedAt": "2026-12-31T11:13:12.076Z",
   "articles": [
     {
       "id": "2c28fc594415b178",
@@ -75,6 +75,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-29T11:13:16.481Z"
+    },
+    {
+      "id": "1706cf97ce0f07f9",
+      "title": "The best checking and savings account bundles of January 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QUUZmV08xSWRLM1hCZ3YzT1E0Sk5xQW52anFGemQ3dFUxNDZXNFU4UVd0UDVxT19ienZ4X19uTFBqWkY1YUdTT3FTRzRDd3dYQlNub1A2Q19GeTIwd21waEIxSnJmT05ZQUJJV3FvT0xCNmdQQmZsN3B30gF_QVVfeXFMUDlSX0xPMy0teEVVYWlnRTlyQ1g2T1pxTTVwWmhJd01XXzZIRzIzTFozX29Jbk5PTFAxTFZ0MEtJUkE4QUw3bU1iNmtMQ0sxWFZJTXl2YTFLR0NJbE5tQjJfSlR0VWFrb2hLUEVWeHNyUmZfWEJZOXR6MHZCel91OA?oc=5",
+      "source": "CNBC",
+      "paywalled": false,
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-31T11:13:12.076Z",
+      "relevant": true,
+      "summary": "CNBC roundup of the best checking and savings account bundles for January 2027. Capital One is likely among the banks listed, though only the headline was available.",
+      "whyItMatters": "Minor consumer-banking roundup; useful only for seeing how Capital One's deposit products are positioned against competitors.",
+      "priority": "low",
+      "category": "Products & Technology",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-31T11:13:12.076Z"
     },
     {
       "id": "7af07d0dab211c72",
@@ -1767,91 +1784,6 @@
       "storyId": "0f2cf264c08b37e7",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-19T23:52:55.174Z"
-    },
-    {
-      "id": "4310063af68eb558",
-      "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-17T11:13:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-19T23:52:55.174Z",
-      "relevant": false,
-      "summary": "Witkoff reportedly stalls wrongful detention designations for Americans held in Russia.",
-      "whyItMatters": "No evident Capital One connection.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-19T23:52:55.174Z"
-    },
-    {
-      "id": "810f32eb795f9418",
-      "title": "Most Recent",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HS2c4SWx3czZvUmZmM05qVm5WRFF4NG44eXU1YndVdS10YlBiZUl2cXJmbkQ5UUJUbVREM3JHZ3ZERWRvb0xIWks5NFk?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-17T10:45:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-18T16:16:53.135Z",
-      "relevant": false,
-      "summary": "A Politico page titled 'Most Recent' with no specific story visible. No Capital One content is evident from the headline.",
-      "whyItMatters": "No identifiable Capital One angle, so it needs no attention.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-18T16:16:53.135Z"
-    },
-    {
-      "id": "d4cd2faea016914b",
-      "title": "Lutnick takes the hot seat",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMzRlNGt0UmcwcWg0RWpvZFRCRE1IMVFSc0tkSkRaUklRR1NlemRBZWx2ZVJWN1B3ZWI1d29qRDBwOS1nUUFRcUFnYmxTUjFHNUhzMGh6WWppY2R5TkcyYlBHdzh3OXp6MGdleWR5TU1NNU1nZGNyMjhURDQ1SjlaSmd3?oc=5",
-      "source": "Politico",
-      "paywalled": false,
-      "publishedAt": "2026-12-17T10:45:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-19T17:38:03.440Z",
-      "relevant": false,
-      "summary": "Politico item about Commerce Secretary Lutnick facing scrutiny. Nothing in the headline indicates Capital One is a subject.",
-      "whyItMatters": "Likely only a passing mention at most, so little need to read for Capital One.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-19T17:38:03.440Z"
-    },
-    {
-      "id": "a55a06a4628f9736",
-      "title": "US House backs short-term extension of surveillance program",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaUQ5SFRjSTR6MWtucnpyUTBnV24yU1pXbzJSVzBqUUJMQ2Y2bVpqTDFwYzVWUHdDMm91QXdtLUxDYmc5RDVBTDZ2dzZQRVRTcy14TWpRbmxSNEtfUDdvZjVBTHY2NUVqMktJQjhqSkt2bXhJMTA5Y2lXTDZfZjFwWEY2WDFkZHI3LVQ3dXdHRGdXV3d6YTgxT3pOR1BUY3BKLUxtSHZGd19sWUN2S1E?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-17T04:14:00.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-19T23:52:55.174Z",
-      "relevant": false,
-      "summary": "The House backed a short-term extension of a surveillance program.",
-      "whyItMatters": "No evident Capital One connection.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-19T23:52:55.174Z"
-    },
-    {
-      "id": "f569f33ff54c1d6d",
-      "title": "Kayvaun Mulready scores career-high 31, Georgetown tops Sacred Heart",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWtoek5BaHhValJmSjJfT1dNOUpyRmFfX3BzakRGam8xTEY2aldNanBXRDYydnlLX21ySGxVMk1aNk83QTJmaW1rY09oLWFCUzdGbWVqUGJBY3d2T1dOVVBiMEU1S055OU1VX005Y2QwVFJYRG0yOW5HYlYxU2RMMklETnh0SmxoUDNYdkJYMTZMRld5cGFSNm14LXg3MEU2UnRVb3JmZ0hrSFhmcmVUVXpreUo4R0hYOGUzOWxUWmdZckhx?oc=5",
-      "source": "Reuters",
-      "paywalled": true,
-      "publishedAt": "2026-12-17T02:08:33.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-17T11:12:52.623Z",
-      "relevant": false,
-      "summary": "Game recap of a Georgetown vs. Sacred Heart college basketball game in which Kayvaun Mulready scored a career-high 31 points. Nothing in the headline connects it to Capital One.",
-      "whyItMatters": "No evident connection to Capital One; likely a venue-name mention (e.g., Capital One Arena) and not relevant to policy work.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-17T11:12:52.623Z"
     }
   ]
 }
