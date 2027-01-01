@@ -2,6 +2,23 @@
   "topic": "ai",
   "articles": [
     {
+      "id": "57e93e7da25f1fd5",
+      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORldHdzFKUHV4QWtTcE92Nl9fZnRYeVB0bkpKWUxYa3NBeXY4NkcxZDdqREw5bldNQUltXzFwbU45ZEdRdVZ1bHpDbHhRUFVsWUs0T2phMnlxT0ZfckMwSFFja2N1amRRMUJ0SGh0RXRCUWVjcGlaMUthRzlWalhNNEZuSS16V3h6NXc?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-18T23:31:28.000Z",
+      "snippet": "",
+      "firstSeenAt": "2026-12-19T17:38:15.774Z",
+      "relevant": true,
+      "summary": "NYT reports on Nvidia CEO Jensen Huang's lobbying of other presidents on China, a follow-on to its coverage of Nvidia's influence on AI chip rules.",
+      "whyItMatters": "Context on AI chip export policy and industry influence in Washington.",
+      "priority": "low",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2026-12-19T17:38:15.774Z"
+    },
+    {
       "id": "cd5a5a3a91c45bb5",
       "title": "How banks can make agentic commerce trustworthy",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUhtdjllc1pYaEZkclhZZTQ2NERaY2N3UDdzVy1IcGpBcjNXMHRELWF0M0N5QmFfazc3X2thbVJId1B5SjhreGVwSjhOWmxUckZZWVJ4cWR4ZmRNUmJtamxMVVVLU0dhNElPQ2xENXphbWMxR1ZROFpmT2tXbXAyMFF0bnhrTVJURGU0?oc=5",

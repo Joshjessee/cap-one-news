@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updatedAt": "2027-01-01T18:16:14.255Z",
+  "updatedAt": "2027-01-01T23:50:27.602Z",
   "briefing": [
     "House Democrats have summoned Musk, Altman, Zuckerberg and Amodei to testify at a House AI safety hearing in February, amid growing security fears. (New York Times, Associated Press, Politico, Bloomberg, CNBC)",
     "Congress passed China-focused AI chip export-control legislation, and Trump will let it become law without his signature, which Bloomberg says could test the U.S.-China trade truce. (Reuters, Bloomberg, CNBC, Wall Street Journal)",
@@ -195,6 +195,23 @@
       "category": "Other",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-30T11:13:42.907Z"
+    },
+    {
+      "id": "0ea4391c5c828c1d",
+      "title": "Key rate behind mortgages set for highest year-end level in 25 years",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSm1VVXNFY25fVk5fZXBJamFoSDllRUVONkFNZUpVX0RvTzBhRnoyNGtiSTk1eHUwc0R5eUxrMlBjOURQdWREbWR3elBkQ3pDLUpJVzRGYlg2Q19Hdi0zOU1QWnRLU0JRQlpDUmk4SS1aZmozLU8yU1V4d2wzRkVqMHVqYjZpOU05LVBaNVNBYllWUXpMSXBDcUI3dkR3NEJZUEItX2t3?oc=5",
+      "source": "The Washington Post",
+      "paywalled": true,
+      "publishedAt": "2026-12-30T05:09:09.000Z",
+      "snippet": "",
+      "firstSeenAt": "2027-01-01T23:50:27.602Z",
+      "relevant": false,
+      "summary": "The article reports that a key interest rate underlying mortgages is set to end the year at its highest level in 25 years. It appears to be about mortgage and interest rate markets, not AI.",
+      "whyItMatters": "It has no evident AI policy or government AI action angle, so the team can skip it.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2027-01-01T23:50:27.602Z"
     },
     {
       "id": "3652deeba427b8a9",
@@ -1577,40 +1594,6 @@
       "storyId": "c8c6399f18dedc30",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-20T17:46:05.570Z"
-    },
-    {
-      "id": "4b36489d7c7848c2",
-      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdVh4QzRxekhXTmwydG04Z3lOa3ZUMnBfQUtsV3N6X19MRHpjMjBienlKR01USE9qU2R1T2Z2cUw3M0FNdk91emhXZWhfRTJLOUtyY19FSGs2NzZHOWM0aURfaXkwQkxHMGE3SDM5bUIwQlRub0hETXEzOThqWDlaSVptZw?oc=5",
-      "source": "The New York Times",
-      "paywalled": true,
-      "publishedAt": "2026-12-18T23:48:01.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-21T19:51:20.747Z",
-      "relevant": false,
-      "summary": "The U.S. added dozens of companies to its trade blacklist. The headline does not indicate an AI-specific focus.",
-      "whyItMatters": "It is a trade-control action, and without an evident AI link it is only loosely relevant to this team.",
-      "priority": "low",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-21T19:51:20.747Z"
-    },
-    {
-      "id": "57e93e7da25f1fd5",
-      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORldHdzFKUHV4QWtTcE92Nl9fZnRYeVB0bkpKWUxYa3NBeXY4NkcxZDdqREw5bldNQUltXzFwbU45ZEdRdVZ1bHpDbHhRUFVsWUs0T2phMnlxT0ZfckMwSFFja2N1amRRMUJ0SGh0RXRCUWVjcGlaMUthRzlWalhNNEZuSS16V3h6NXc?oc=5",
-      "source": "The New York Times",
-      "paywalled": true,
-      "publishedAt": "2026-12-18T23:31:28.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-19T17:38:15.774Z",
-      "relevant": true,
-      "summary": "NYT reports on Nvidia CEO Jensen Huang's lobbying of other presidents on China, a follow-on to its coverage of Nvidia's influence on AI chip rules.",
-      "whyItMatters": "Context on AI chip export policy and industry influence in Washington.",
-      "priority": "low",
-      "category": "Administration",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-19T17:38:15.774Z"
     }
   ]
 }
