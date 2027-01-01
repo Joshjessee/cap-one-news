@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updatedAt": "2027-01-01T11:12:57.482Z",
+  "updatedAt": "2027-01-01T18:16:14.255Z",
   "briefing": [
     "House Democrats have summoned Musk, Altman, Zuckerberg and Amodei to testify at a House AI safety hearing in February, amid growing security fears. (New York Times, Associated Press, Politico, Bloomberg, CNBC)",
     "Congress passed China-focused AI chip export-control legislation, and Trump will let it become law without his signature, which Bloomberg says could test the U.S.-China trade truce. (Reuters, Bloomberg, CNBC, Wall Street Journal)",
@@ -9,6 +9,23 @@
   ],
   "briefingUpdatedAt": "2027-01-01T11:12:57.482Z",
   "articles": [
+    {
+      "id": "46f9ccbd18522529",
+      "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5",
+      "source": "Bloomberg",
+      "paywalled": true,
+      "publishedAt": "2027-01-01T07:47:00.000Z",
+      "snippet": "",
+      "firstSeenAt": "2027-01-01T18:16:14.255Z",
+      "relevant": false,
+      "summary": "Bloomberg reports that China's AI bill emphasizes safety and vows to counter foreign restrictions on its AI sector. It is a Chinese legislative item rather than U.S. federal action.",
+      "whyItMatters": "Useful background on international AI regulatory divergence, but not a U.S. federal policy action.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2027-01-01T18:16:14.255Z"
+    },
     {
       "id": "a82318a5bb4327f9",
       "title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
@@ -78,6 +95,23 @@
       "analyzedAt": "2026-12-31T23:40:01.769Z"
     },
     {
+      "id": "4f7ee35b249b96c7",
+      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+      "source": "Reuters",
+      "paywalled": true,
+      "publishedAt": "2026-12-31T11:13:48.000Z",
+      "snippet": "",
+      "firstSeenAt": "2027-01-01T18:16:14.255Z",
+      "relevant": false,
+      "summary": "President Trump signed legislation banning Chinese cars through at least 2042. The headline does not indicate an AI policy focus.",
+      "whyItMatters": "Not about AI policy or financial services; little direct relevance to this team.",
+      "priority": "low",
+      "category": "Administration",
+      "analysisVersion": 2,
+      "analyzedAt": "2027-01-01T18:16:14.255Z"
+    },
+    {
       "id": "e135aab580d2389a",
       "title": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FnSV9XVXljUURKN1ZpSlRzZjNRNXVEcHFYaGx3WFlpenBMZUczbzdtRlNMV1BfdXJRN1l0U0JUVzloaEs0VEtMOVhHVXZQVUthUXNPUmRqVjZncVFIUlVDWWxvaTEtajJWN2JfVzJkNEhnQWk2NzBNS3lGSUZaaWhvUGw5U3FKa2wyT2RZSE5waDEtVlpGTmN2VG1NcTRhbFY1b01TS1U3NmNERjBzamtZOA?oc=5",
@@ -93,6 +127,23 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-31T11:13:35.029Z"
+    },
+    {
+      "id": "4413f95b359e9c77",
+      "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMk1xZG9EOG15YWtXcDg3cVRmV3lSNmpEdHJVeFJOallVeUNCUTRTamo0b1UtdTNLTDZoc0dQWGJSQlBKZGtNUXhZN19JMEJOSGJFdmRaZ0JTTWNUSE9vTHI4cXNieERTMFFNMWhGUnNYVGZEVkZaLUI5N0dRMXBaZWI2N09hMk9DME1qZWY3MA?oc=5",
+      "source": "The New York Times",
+      "paywalled": true,
+      "publishedAt": "2026-12-30T20:59:29.000Z",
+      "snippet": "",
+      "firstSeenAt": "2027-01-01T18:16:14.255Z",
+      "relevant": false,
+      "summary": "The site of the 1921 Tulsa Race Massacre has been designated a national monument.",
+      "whyItMatters": "No connection to AI policy or financial services regulation.",
+      "priority": "low",
+      "category": "Other",
+      "analysisVersion": 2,
+      "analyzedAt": "2027-01-01T18:16:14.255Z"
     },
     {
       "id": "9006a406a8e1c0b8",
@@ -1560,57 +1611,6 @@
       "category": "Administration",
       "analysisVersion": 2,
       "analyzedAt": "2026-12-19T17:38:15.774Z"
-    },
-    {
-      "id": "1f3944f7584b29b8",
-      "title": "Slotkin Helps Secure Several Wins for Michigan Farmers and Families in the 2026 Farm Bill",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRkhEVzluekZiR1NBVVd2em44aGlaeF84YjVMbWZuWlJIdjlUN2R5TGVScmlPdWUtYVlFbmV1S0l0OGI1NFVJaHRXSHVFZ3RuSWdRZWlSQWx1dXBFMzlkWE9MWkRUZnNaaTFrWDRLUXRDeEh5LWRXaTFFdzJqODFkOVgtb0tfLWs2RU83UzdHVk1YUDZ4QUJycXFjZ21Gb1piMEhLYW5id1NseEloNlowZ09RMngxVmhDQk1EQmFFN1FNUkZFUTBRLUhVWmo?oc=5",
-      "source": "U.S. Senate",
-      "paywalled": false,
-      "publishedAt": "2026-12-18T18:15:06.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-18T20:38:00.907Z",
-      "relevant": false,
-      "summary": "Sen. Slotkin announces Michigan-related provisions she secured in the 2026 Farm Bill, with nothing indicating an AI angle.",
-      "whyItMatters": "Agriculture legislation with no evident AI policy content, so it needs no attention from this team.",
-      "priority": "low",
-      "category": "Congress",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-18T20:38:00.907Z"
-    },
-    {
-      "id": "cd5a5a3a91c45bb5",
-      "title": "How banks can make agentic commerce trustworthy",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUhtdjllc1pYaEZkclhZZTQ2NERaY2N3UDdzVy1IcGpBcjNXMHRELWF0M0N5QmFfazc3X2thbVJId1B5SjhreGVwSjhOWmxUckZZWVJ4cWR4ZmRNUmJtamxMVVVLU0dhNElPQ2xENXphbWMxR1ZROFpmT2tXbXAyMFF0bnhrTVJURGU0?oc=5",
-      "source": "American Banker",
-      "paywalled": true,
-      "publishedAt": "2026-12-18T17:52:15.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-20T17:46:05.570Z",
-      "relevant": true,
-      "summary": "American Banker piece on how banks can make agentic commerce trustworthy.",
-      "whyItMatters": "Touches AI agents in banking and payments, relevant to financial services AI oversight.",
-      "priority": "medium",
-      "category": "Financial Regulators",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-20T17:46:05.570Z"
-    },
-    {
-      "id": "3a82b199ed09e69d",
-      "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWZaMkM3TzN6Z1lxRkh1MGdXSU5IQlZwTVh5djhPREcxdDZPd0pIX0R4RDN6S1pUeGx6N2dKcWFDU1ZxODlXQjl5aXlKUjRmOG1HN0dqYUhBT1RHa1FWLVRjT0Fxb3hDUmZFTGNDU3RkTFVnUnk1NWpTUW53TlNCaFh4ZGpIVldZSXhzclZ3Rm1KMExBMVY4ZElHUkhLWi1DZzNVRWdfUm41bDIwVXR2TG03bGVBQQ?oc=5",
-      "source": "Bloomberg",
-      "paywalled": true,
-      "publishedAt": "2026-12-18T12:43:13.000Z",
-      "snippet": "",
-      "firstSeenAt": "2026-12-18T16:16:57.455Z",
-      "relevant": false,
-      "summary": "Bloomberg looks at how central banks are ending 2026 cautiously, with risks building into 2027. The headline points to monetary policy, not AI policy.",
-      "whyItMatters": "It is macro monetary news with no evident AI policy angle.",
-      "priority": "low",
-      "category": "Other",
-      "analysisVersion": 2,
-      "analyzedAt": "2026-12-18T16:16:57.455Z"
     }
   ]
 }
